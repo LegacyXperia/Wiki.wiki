@@ -1,0 +1,47 @@
+wip - work in progress 
+
+This page steps you through the installation of LegacyXperia (LX).
+
+## Can you install LX on your phone?
+Only if you have one of the following phones:
+* Xperia active – ST17i, ST17a [Satsuma]
+* Xperia arc – LT15i, LT15a [Anzu]
+* Xperia arc S – LT18i, LT18a [Ayame, but uses Anzu's files]
+* Xperia mini – ST15i, ST15a [Smultron]
+* Xperia mini pro – SK17i, SK17a [Mango]
+* Xperia neo – MT15i, MT15a [Hallon]
+* Xperia neo V – MT11i, MT11a [Haida]
+* Xperia Pro – MK16i, MK16a [Iyokan]
+* Xperia Ray – ST18i, ST18a [Urushi]
+* Live with Walkman – WT19i, WT19a [Coconut]
+
+If your phone is not on the list, you can NOT install LX.
+That goes for Xperia PLAY [Zeus], too. It is a 2011 device, but different from the others.
+
+Remember the [codename] for your phone !
+
+## Choose your weapon
+* LX 11   based on CM 11   based on AOSP 4.4
+* LX 10.2 based on CM 10.2 based on AOSP 4.3
+* LX 10.1 based on CM 10.1 based on AOSP 4.2
+
+Today (early January 2014), LX 11 has big new features and a lot of changes every day, but has some problems. LX 10.2 is better as a daily driver (DD) for most people. LX 10.1 may be slightly more reliable or faster than 10.2, for some people.
+Mike uses 10.2 for his DD.
+
+info: AOSP is the official Google Android ("Android Open Source Project"). CyanogenMod (CM) builds on top of that. LX builds on top of CM. 
+
+## Download the ROM
+1. Go to the LX Project page: 
+1. http://legacyxperia.github.io
+1. Click on the Download link
+1. Choose a version
+1. Download the gapps file (this is google apps like the Play store. This is a lite version because the full gapps package does not fit on our phones. You can install missing apps like gmail later from the Play store).
+1. Click on your phone's codename
+1. Nightlies/Release doesn't really make sense today. Go to the newer one.
+1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
+
+
+## Follow the CyanogenMod installation guide
+Go here: http://wiki.cyanogenmod.org/w/Devices
+Click "Show all devices"
+Enter your codename in the search box
