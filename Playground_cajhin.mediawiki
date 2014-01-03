@@ -3,8 +3,8 @@ This is test #1
 bulleted list:
 * no
 * order
-- here
-- foo
+* here
+* foo
 
       a code block 
       is it using
