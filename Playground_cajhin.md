@@ -6,9 +6,9 @@ bulleted list:
 - here
 - foo
 
-    a code block 
-    is it using
-    four spaces
-    but it doesn't work
+      a code block 
+      is it using
+      four spaces
+      but it doesn't work
 
 
