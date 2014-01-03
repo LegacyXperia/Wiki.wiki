@@ -6,19 +6,19 @@ This will take a while, 2-3 hours.
 
 ## Can you install LX on your phone?
 Only if you have one of the following phones:
-* Xperia active – ST17i, ST17a [Satsuma]
-* Xperia arc – LT15i, LT15a [Anzu]
-* Xperia arc S – LT18i, LT18a [Ayame, but uses Anzu's files]
-* Xperia mini – ST15i, ST15a [Smultron]
-* Xperia mini pro – SK17i, SK17a [Mango]
-* Xperia neo – MT15i, MT15a [Hallon]
-* Xperia neo V – MT11i, MT11a [Haida]
+* Xperia Active – ST17i, ST17a [Satsuma]
+* Xperia Arc – LT15i, LT15a [Anzu]
+* Xperia Arc S – LT18i, LT18a [Ayame, but uses Anzu's files]
+* Xperia Mini – ST15i, ST15a [Smultron]
+* Xperia Mini Pro – SK17i, SK17a [Mango]
+* Xperia Neo – MT15i, MT15a [Hallon]
+* Xperia Neo V – MT11i, MT11a [Haida]
 * Xperia Pro – MK16i, MK16a [Iyokan]
 * Xperia Ray – ST18i, ST18a [Urushi]
 * Live with Walkman – WT19i, WT19a [Coconut]
 
 If your phone is not on the list, you can NOT install LX.
-That goes for Xperia PLAY [Zeus], too. It is a 2011 device, but different from the others.
+That goes for Xperia PLAY [Zeus] and Xperia Neo L [Phoenix], too. They are 2011 devices too, but different from the others.
 
 Remember the [codename] for your phone !
 
