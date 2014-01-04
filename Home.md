@@ -10,8 +10,9 @@ If not: [[LX Installation in a Nutshell|LX Installation in a Nutshell]]
 If you want to go back: [[How to Go Back to Stock|How to Go Back to Stock]]  
 
 ## User Guides
-If you have problems: [[Common Problems|Common Problems]]  
 If you have questions: [[FAQ|FAQ]]  
+If you have problems: [[Common Problems|Common Problems]]  
+How to report problems: [[Reporting Problems|Reporting Problems]]
 
 ## Background Info
 Developer links: [[DEV links|DEV links]]  
