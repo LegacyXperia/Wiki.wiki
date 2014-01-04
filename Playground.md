@@ -1,4 +1,6 @@
 Feel free to modify *this* page
+  
+Click the **Edit Page** button.
 
 This is test #1
 
