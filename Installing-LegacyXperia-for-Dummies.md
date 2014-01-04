@@ -1,6 +1,6 @@
 This page steps you through everything you need to install LegacyXperia (LX).
 
-If you already know what you're doing, see [Installing LX in a Nutshell](Installing LX in a Nutshell)
+If you already know what you're doing, see [LX Installation in a Nutshell](Installing LX in a Nutshell)
 
 The first time, this will take a while, about 2-3 hours.  
 Once you've done that, installing other Android versions is a lot easier.
