@@ -9,7 +9,7 @@ You need basic skills with Windows XP/7 or Linux.
 Windows 8/8.1 cannot be used currently; the Sony drivers don't work.  
 OSX doesn't work, but you can run XP in a VM.
 
-## Before you Start: Checking the Basics
+## Before you Start: Check the Basics
 
 ### Can you install LegacyXperia (LX) on your phone?
 Only if you have one of the following phones:
@@ -25,7 +25,7 @@ Only if you have one of the following phones:
 * Live with Walkman [Coconut]
 
 If your phone is not on the list, you can NOT install LX.  
-That goes for Xperia PLAY [Zeus] and Xperia Neo L [Phoenix], too. They are 2011 devices, but different from the others.
+That goes for Xperia PLAY [Zeus] and Xperia Neo L [Phoenix], too. These are 2011 devices, but different from the others.
 
 Remember the [codename] for your phone !
 
@@ -44,7 +44,7 @@ If you want the latest Android, more control over your phone, and you are willin
    (this is the actual Android system running on top of the Linux kernel. ROM basically means "Android system image")
 
 > INFO What about Root?  
-> Rooting makes you an administrator, so you can do anything you want.  
+> Rooting makes you an administrator, so you can do/damage anything.  
 > The LX Rom is already rooted; you never need to root the phone yourself.
 
 ### Other Installation Guides
