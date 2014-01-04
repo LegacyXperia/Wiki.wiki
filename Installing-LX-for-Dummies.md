@@ -56,7 +56,7 @@ If you run into problems, you can try
 
 
 ## Unlock the Bootloader, Install SDK
-- remember the "fastboot button": if you have a physical menu button, that is the fastboot button; otherwise it is Volume-Up.
+- remember the "fastboot button": if you have a physical **Menu** button, that is the fastboot button; otherwise it is **Volume-Up**.
 - follow the Sony unlock guide:  http://unlockbootloader.sonymobile.com/unlocking-boot-loader
 
 > INFO  
@@ -102,15 +102,15 @@ to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
 1. Connect the phone in fastboot mode  
-  1.1. Shut down the phone
-  1.1. Press the fastboot button (**Menu** or **Vol-Up**)
-  1.1. Connect USB
-  1.1. Release the fastboot button
-  1.1. The status LED lights blue. If not, troubleshoot.
+  1. Shut down the phone
+  1. Press the fastboot button (**Menu** or **Vol-Up**)
+  1. Connect USB
+  1. Release the fastboot button
+  1. The status LED lights blue. If not, troubleshoot.
 1. Find fastboot.exe on your PC (...\Android-SDK\platform-tools\)
 1. Open a command prompt and navigate to your fastboot.exe directory
-1. Enter ``fastboot devices`` to check fastboot works. Result should be like  
-   ``123ABC456  fastboot``  
+1. Enter ``fastboot devices`` to check that fastboot works. Result should be like  
+  ``123ABC456  fastboot``  
    If the result is an empty line, troubleshoot fastboot.
 1. Enter ``fastboot flash boot boot.img``  
    Flashing the kernel takes a few seconds.
@@ -118,23 +118,23 @@ to install a stock ICS .587 image on your phone.
 1. When the boot image appears, press **Vol-Down** every second.  
    The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
 1. If the phone is not booting
-  1.1. Reboot to bootloader again
-  1.1. Enter ``fastboot erase system``
-  1.1. Enter ``fastboot erase userdata``
+  1. Reboot to bootloader again
+  1. Enter ``fastboot erase system``
+  1. Enter ``fastboot erase userdata``
 
 ## Install the LX Rom
 1. Boot into the Recovery tool
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
 1. Only if you install KitKat for the first time:
-  1.1 Go to **mounts and storage**
-  1.1 Format /system, then /data, then /cache
+  1. Go to **mounts and storage**
+  1. Format /system, then /data, then /cache
 1. Select **Wipe Data / Factory Reset**  
    This will erase all your data, apps and settings. Usually, you only have to do that when you switch to other Roms; when you only install a newer build of the same Rom (like LX11 build 5 to LX11 build 7), only do a factory reset when the developer says so, or when you don't care about losing data.
 1. Flash the Rom zip that you have put on your SD card before
-  1.1 Select **Install zip**
-  1.1 Select **Choose zip from /Storage/SDcard0**
-  1.1 Select the Rom zip ("cm-11-20140101-...zip")
+  1. Select **Install zip**
+  1. Select **Choose zip from /Storage/SDcard0**
+  1. Select the Rom zip ("cm-11-20140101-...zip")
 1. Repeat the last step to flash the gapps zip.  
    Flashing gapps is optional; it is required for the Play store.
 1. Return to the main menu and **Reboot System**
