@@ -2,6 +2,8 @@ Feel free to modify *this* page
 
 This is test #1
 
+### Chapter level 3
+
 Empty line for paragraphs
 
 Two blanks after line for simple line breaks  
@@ -20,3 +22,7 @@ four spaces no work
 ```
 
 An inline ``code block`` with two ticks
+
+>BACKGROUND INFO  
+> a blockquote  
+> if I ever need one
