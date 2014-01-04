@@ -45,4 +45,4 @@ fastboot erase userdata
 
 More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
 
-If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps.
+If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boots.
