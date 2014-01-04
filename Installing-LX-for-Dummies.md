@@ -9,11 +9,11 @@ You need basic skills with Windows XP/7 or Linux.
 Windows 8/8.1 cannot be used currently; the Sony drivers don't work.  
 OSX doesn't work, but you can run XP in a VM.
 
-**If you have questions**  
-Go to the right Q&A thread:
-LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426
-LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097
-LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859
+**IF YOU HAVE QUESTIONS**  
+Go to the right Q&A thread:  
+LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426  
+LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097  
+LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
 
 **NEVER ASK FOR HELP ON DEV THREADS**
 
