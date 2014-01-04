@@ -100,6 +100,13 @@ If you're not sure, start with 10.2.
 1. Open the Rom zip and extract the kernel (boot.img) to your PC
 1. Copy the Rom zip and the gapps zip to the root directory of your SD card
 
+## Save all your Data
+Assume that **the following steps will reset your phone to factory state**, including the SD card if things go wrong.  
+Save everything you will still need, like pictures, local contacts and local documents.
+
+To store app settings like game progress, use a backup tool. Titanium Backup is an XDA favorite.  
+Personally, I don't do that. I like to start from scratch, and install everything from the Play store; my data is on Dropbox and Google.
+
 ## KitKat: Reset the Internal Storage Partitions
 This step is only needed when you flash KitKat for the first time.  
 
@@ -124,13 +131,15 @@ to install a stock ICS .587 image on your phone.
 1. Enter ``fastboot reboot``
 1. When the boot image appears, press **Vol-Down** every second.  
    The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
-1. If the phone is not booting
+
+If the phone is not booting at all
   1. Reboot to bootloader again
   1. Enter ``fastboot erase system``
-  1. Enter ``fastboot erase userdata``
+  1. Enter ``fastboot erase userdata``  
+This will erase all data and settings.
 
 ## Install the LX Rom
-1. Boot into the Recovery tool
+1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
 1. Only if you install KitKat for the first time:
