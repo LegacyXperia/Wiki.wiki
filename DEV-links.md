@@ -1,0 +1,22 @@
+WIP
+
+A collection of interesting links for developers and techies
+
+### General
+- LX Project home http://legacyxperia.github.io
+- Google Android dev page: http://developer.android.com/index.html
+- Sony dev page, incl. Rom sources: http://developer.sonymobile.com
+- CM news https://plus.google.com/+CyanogenMod/posts
+- Xperia blog http://www.xperiablog.net
+
+### Code
+- CM gerrit http://review.cyanogenmod.org/#/q/status:merged+branch:cm-11.0,n,z
+
+### KitKat
+- How to build LX11: http://forum.xda-developers.com/showthread.php?t=2543328
+- Galaxy S ION KK http://forum.xda-developers.com/showthread.php?t=2526478
+- Galaxy S+ ION KK http://forum.xda-developers.com/showthread.php?t=2579431
+- HTC Explorer ION KK http://forum.xda-developers.com/showthread.php?t=2535682
+
+S+ and Explorer have a similar platform (MSM7x30) and similar problems. S only has similar problems.
+
