@@ -10,6 +10,7 @@ A collection of interesting links for developers and techies
 - Xperia blog http://www.xperiablog.net
 
 ### Code
+- LX gerrit http://legacyxperia.us.to:8080/#/q/status:merged,n,z
 - CM gerrit http://review.cyanogenmod.org/#/q/status:merged+branch:cm-11.0,n,z
 
 ### KitKat
@@ -19,4 +20,3 @@ A collection of interesting links for developers and techies
 - HTC Explorer ION KK http://forum.xda-developers.com/showthread.php?t=2535682
 
 S+ and Explorer have a similar platform (MSM7x30) and similar problems. S only has similar problems.
-
