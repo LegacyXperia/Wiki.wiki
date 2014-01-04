@@ -1,4 +1,4 @@
-This is the LegacyXperia Wiki
+This is the LX Docu Wiki
 
 If you find something wrong or missing, please fix it.
 
@@ -16,4 +16,4 @@ How to report problems: [[Reporting Problems|Reporting Problems]]
 
 ## Background Info
 Developer links: [[DEV links|DEV links]]  
-
+A test page where you can try editing this wiki: [[Playground|Playground]]
