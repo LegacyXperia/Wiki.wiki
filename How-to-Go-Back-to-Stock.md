@@ -1,0 +1,12 @@
+Use this method to go back to stock Sony Android anytime.
+
+Installing stock ICS is also required/recommended before you upgrade to KitKat, to make sure that the partitions sizes are standard.
+
+1. Download and install the Xperia Flashtool: http://www.flashtool.net
+1. Find a stock .ftf image for your device. Build .587 is the standard Sony ICS Rom. See here:  
+  - http://www.flashtool.net/firmwares.php
+  - http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494
+1. Use Flashtool to flash the .ftf  
+   Hint:  
+   your fastboot button is **Vol-Up** or **Back**  
+   your flashmode button is **Vol-Down** or ???
