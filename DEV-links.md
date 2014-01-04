@@ -1,6 +1,4 @@
-WIP
-
-A collection of interesting links for developers and techies
+A collection of related links for developers and techies
 
 ### General
 - LX Project home http://legacyxperia.github.io
