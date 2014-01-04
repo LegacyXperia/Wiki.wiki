@@ -4,7 +4,7 @@ A collection of interesting links for developers and techies
 
 ### General
 - LX Project home http://legacyxperia.github.io
-- Google Android dev page: http://developer.android.com/index.html
+- Google Android dev page: http://developer.android.com
 - Sony dev page, incl. Rom sources: http://developer.sonymobile.com
 - CM news https://plus.google.com/+CyanogenMod/posts
 - Xperia blog http://www.xperiablog.net
@@ -12,6 +12,8 @@ A collection of interesting links for developers and techies
 ### Code
 - LX gerrit http://legacyxperia.us.to:8080/#/q/status:merged,n,z
 - CM gerrit http://review.cyanogenmod.org/#/q/status:merged+branch:cm-11.0,n,z
+- CAF sources https://www.codeaurora.org/xwiki/bin/QAEP/release
+- AOSP http://source.android.com
 
 ### KitKat
 - How to build LX11: http://forum.xda-developers.com/showthread.php?t=2543328
