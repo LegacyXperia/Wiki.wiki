@@ -1,3 +1,5 @@
+Feel free to modify *this* page
+
 This is test #1
 
 bulleted list:
@@ -9,6 +11,6 @@ bulleted list:
       a code block 
       is it using
       four spaces
-      but it doesn't work
+      but no work
 
-
+I don't really grok the MediaWiki and other Edit modes
