@@ -1,6 +1,7 @@
 wip - work in progress 
 
 This page steps you through everything you need to install LegacyXperia (LX).
+If you already know what you're doing, see [Installing LX in a Nutshell](Installing LX in a Nutshell)
 
 This will take a while, 2-3 hours. 
 You need basic skills with Windows XP/7 or Linux. 
