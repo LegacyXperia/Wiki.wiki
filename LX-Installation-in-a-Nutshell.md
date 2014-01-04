@@ -6,7 +6,7 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 - get Rom and matching gapps here: http://legacyxperia.github.io
 - extract kernel (boot.img) from Rom
 - copy Rom to SD
-- flash kernel
+- flash kernel with fastboot (not inside CWM)
 - wipe Cache + Dalvik cache + Data  
   (this is usually not needed when you only install a newer build over the same LX version)
 - flash Rom
