@@ -17,7 +17,9 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 ### Watch out for the Partitions
 LX 11 changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
 
-To make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full ftf (Arc uses Arc S ftf, Neo uses Neo V ftf). This page links to downloads: http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494
+To make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full ftf (Arc uses Arc S ftf, Neo uses Neo V ftf).  
+Get it here http://www.flashtool.net/firmwares.php  
+or here http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494  
 
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
