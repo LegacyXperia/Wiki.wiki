@@ -22,7 +22,7 @@ If you are sure you never changed partitions since you were running stock ICS, y
 
 ### Installation
 1. backup (Titanium or Helium; not nandroid/CWM or anything that stores entire partiton images)
-1. get Rom and matching gapps here: http://legacyxperia.github.io
+1. get Rom and matching lite gapps here: http://legacyxperia.github.io
 1. extract kernel (boot.img) from Rom
 1. copy Rom to SD
 1. flash kernel
@@ -31,8 +31,8 @@ If you are sure you never changed partitions since you were running stock ICS, y
 -     fastboot erase userdata
 1. wipe Cache + Dalvik cache + Data (this is usually not needed when you only install a newer build over an existing LX installation)
 1. when you install LX11 for the first time, you MUST format /Data /System /Cache. (You must also reformat when you go back from LX11 to Jellybean).
-1. flash Rom http://legacyxperia.github.io/
-1. flash matching lite gapps
+1. flash Rom
+1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
 
 More info here: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
