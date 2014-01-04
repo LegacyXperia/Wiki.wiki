@@ -1,4 +1,3 @@
-
 ## Copied from Mike's Q&A Thread
 
 ### How to report issues to the bug tracker
@@ -32,9 +31,9 @@ Any issue that does not include the above info will be set to invalid and closed
 * Terminal emulator app
 
 #### How To
-* Android log: adb logcat -d or use an app like [[CatLog|https://play.google.com/store/apps/details?id=com.nolanlawson.logcat]]
-* Last kernel log: adb shell su -c 'cat /proc/last_kmsg' (see also the remark below)
-* Current kernel log: adb shell su -c 'dmesg' or use an app like [[dmesgLog|https://play.google.com/store/apps/details?id=t0mm13b.dmesglog]]
+* Android log: ``adb logcat -d`` or use an app like [[CatLog|https://play.google.com/store/apps/details?id=com.nolanlawson.logcat]]
+* Last kernel log: ``adb shell su -c 'cat /proc/last_kmsg'`` (see also the remark below)
+* Current kernel log: ``adb shell su -c 'dmesg'`` or use an app like [[dmesgLog|https://play.google.com/store/apps/details?id=t0mm13b.dmesglog]]
 * Battery usage: BetterBatteryStats: Menu > Dump to File
 * Paste the logs on [[pastebin|http://pastebin.com/]] or a similar service, like [[gist|https://gist.github.com/]]
 * Create/update an issue on the [[bug tracker|https://github.com/LegacyXperia/local_manifests/issues?state=open]] and provide the link to the pasted log
