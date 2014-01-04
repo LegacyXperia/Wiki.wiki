@@ -5,8 +5,8 @@ If you find something wrong or missing, please fix it.
 Status info is on the project home page: http://legacyxperia.github.io
 
 ## Installation Guides
-If you're new around here: [[Installing LX for Dummies|Installing LX for Dummies]]  
-If not: [[Installing LX in a Nutshell|Installing LX in a Nutshell]]   
+If you're new around here: [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]  
+If not: [[LX Installation in a Nutshell|LX Installation in a Nutshell]]   
 If you want to go back: [[How to Go Back to Stock|How to Go Back to Stock]]  
 
 ## User Guides
