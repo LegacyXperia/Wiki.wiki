@@ -14,10 +14,14 @@
 
 ## High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
-- WiFi
-- GPS (or similar, triggered by Google location services)  
+- WiFi  
+  Try **Settings > Wifi > Advanced > Keep Wifi on during sleep : never**
+- GPS  
   Better do **not** turn off GPS manually; or reboot after turning off. It works better if GPS turns itself off when no app uses it.
 - Bluetooth
+- Google Location Services  
+  Set **Settings > Accounts/Google > Location settings : off" and see if it solves the battery drain  
+  Change GPS/Wifi in **Settings > Location access** and see what happens
 - bad apps
 
 If the built-in battery tool does not help, try the BetterBatteryStats (BBS) app.  
