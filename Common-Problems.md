@@ -1,10 +1,27 @@
-## does not boot after flashing
-- make sure you flashed the Rom .zip
+## Does not boot into Recovery
+- check the installation guide [Installing LX in a Nutshell](Installing LX in a Nutshell)  
+  and try fastboot erase system + userdata
+
+## Bootloop / does not boot into Android
+- make sure you flashed the right Rom .zip for your device
+- make sure the Rom download is complete and the zip is not corrupted
 - did you flash the kernel (boot.img) from the Rom? Other kernels are not supported.
 
 ## no Playstore
 - flash gapps
 
 ## high battery drain
-- ...
+±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
+- WiFi
+- GPS (triggered by Google location services)
+- Bluetooth
+- bad apps
+
+If the built-in battery tool does not help, try the BetterBatteryStats (BBS) app.
+3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
+
+## Running out of data / storage full
+- use **Settings > Apps** to move apps to the SD card
+- use the Link2sd app to move more files to SD
+- experiment with int2ext and related scripts: http://forum.xda-developers.com/showthread.php?t=1716124
 
