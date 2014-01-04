@@ -3,6 +3,10 @@ wip - work in progress
 This page steps you through everything you need to install LegacyXperia (LX).
 
 This will take a while, 2-3 hours. 
+You need basic skills with Windows XP/7 or Linux. 
+Windows 8/8.1 cannot be used currently; the Sony drivers don't work.
+OSX doesn't work, but you can run XP in a VM.
+
 
 ## Can you install LX on your phone?
 Only if you have one of the following phones:
@@ -32,6 +36,14 @@ Mike uses 10.2 for his DD.
 
 info: AOSP is the official Google Android ("Android Open Source Project"). CyanogenMod (CM) builds on top of that. LX builds on top of CM. 
 
+
+## Unlock the bootloader
+- remember the "fastboot button": if you have a physical menu button, that is the fastboot button; otherwise it is Volume-Up.
+- follow the Sony unlock guide:  http://unlockbootloader.sonymobile.com/unlocking-boot-loader
+
+info: during this guide, you install the Android SDK. This gives you the adb and fastboot tools, and the required drivers.
+
+
 ## Download the ROM
 1. Go to the LX Project page: http://legacyxperia.github.io
 1. Click on the Download link
@@ -42,11 +54,12 @@ info: AOSP is the official Google Android ("Android Open Source Project"). Cyano
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
 
 
-## Follow the CyanogenMod installation guide
+## (Follow the CyanogenMod installation guide)
 1. Go here: http://wiki.cyanogenmod.org/w/Devices
 1. Click "Show all devices"
 1. Enter your codename in the search box
-
+1. Click the link How to Install CyanogenMod on the Xperia [...]
+1. Follow that guide, but use the LX rom instead of a CM rom
 
 ## First setup
 - cm wizard
