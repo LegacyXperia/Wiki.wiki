@@ -35,11 +35,6 @@ Remember the [codename] for your phone !
 If you value trouble-free reliability over everything else, better stay with stock Android.  
 If you want the latest Android, more control over your phone, and you are willing to tinker with your phone and live with some bugs, try LX. You can always go back to stock if you don't like it.
 
-### Do WE want you to install LX?
-If you have some skills and help to make LX better, yes!  
-If you're just a nice guy, have a brain and show a minimum of respect, yes.  
-If you're a spoiled whiney person who thinks we all owe you something bcaus U SOO EMPORTENT: no.
-
 ### Outline: the Major Steps
 1. Unlock the bootloader  
    (this gives you more boot options than "load Android", for example, boot to fastboot mode or recovery. This is like the Windows F8 boot menu)
@@ -53,6 +48,11 @@ If you're a spoiled whiney person who thinks we all owe you something bcaus U SO
 > INFO What about Root?  
 > Rooting makes you an administrator, so you can do anything you want.  
 > The LX Rom is already rooted; you never need to root the phone yourself.
+
+### Other Installation Guides
+If you run into problems, you can try
+- CyanogenMod: http://wiki.cyanogenmod.org/w/Devices
+- Mike's post: http://forum.xda-developers.com/showthread.php?t=2545359&page=2
 
 
 ## Unlock the Bootloader, Install SDK
@@ -91,14 +91,54 @@ If you're not sure, start with 10.2.
 1. Click on your phone's codename
 1. Nightlies/Release doesn't really make sense today. Go to the newer one.
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
+1. Open the Rom zip and extract the kernel (boot.img) to your PC
+1. Copy the Rom zip and the gapps zip to the root directory of your SD card
 
+## KitKat: Reset the Internal Storage Partitions
+This step is only needed when you flash KitKat for the first time.  
 
-## (Follow the CyanogenMod installation guide)
-1. Go here: http://wiki.cyanogenmod.org/w/Devices
-1. Click "Show all devices"
-1. Enter your codename in the search box
-1. Click the link How to Install CyanogenMod on the Xperia [...]
-1. Follow that guide, but use the LX rom instead of a CM rom
+Follow these instructions [How to Go Back to Stock](How to Go Back to Stock)  
+to install a stock ICS .587 image on your phone.
+
+## Install the LX Kernel
+1. Connect the phone in fastboot mode  
+  1.1. Shut down the phone
+  1.1. Press the fastboot button (**Menu** or **Vol-Up**)
+  1.1. Connect USB
+  1.1. Release the fastboot button
+  1.1. The status LED lights blue. If not, troubleshoot.
+1. Find fastboot.exe on your PC (...\Android-SDK\platform-tools\)
+1. Open a command prompt and navigate to your fastboot.exe directory
+1. Enter ``fastboot devices`` to check fastboot works. Result should be like  
+   ``123ABC456  fastboot``  
+   If the result is an empty line, troubleshoot fastboot.
+1. Enter ``fastboot flash boot boot.img``  
+   Flashing the kernel takes a few seconds.
+1. Enter ``fastboot reboot``
+1. When the boot image appears, press **Vol-Down** every second.  
+   The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
+1. If the phone is not booting
+  1.1. Reboot to bootloader again
+  1.1. Enter ``fastboot erase system``
+  1.1. Enter ``fastboot erase userdata``
+
+## Install the LX Rom
+1. Boot into the Recovery tool
+   Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
+   If the buttons don't work, try **Menu** and **Power**.
+1. Only if you install KitKat for the first time:
+  1.1 Go to **mounts and storage**
+  1.1 Format /system, then /data, then /cache
+1. Select **Wipe Data / Factory Reset**  
+   This will erase all your data, apps and settings. Usually, you only have to do that when you switch to other Roms; when you only install a newer build of the same Rom (like LX11 build 5 to LX11 build 7), only do a factory reset when the developer says so, or when you don't care about losing data.
+1. Flash the Rom zip that you have put on your SD card before
+  1.1 Select **Install zip**
+  1.1 Select **Choose zip from /Storage/SDcard0**
+  1.1 Select the Rom zip ("cm-11-20140101-...zip")
+1. Repeat the last step to flash the gapps zip.  
+   Flashing gapps is optional; it is required for the Play store.
+1. Return to the main menu and **Reboot System**
+
 
 ## First setup
 - cm wizard
