@@ -1,3 +1,5 @@
+This is the short version. If you're new to custom ROMs, see [Installing LX for Dummies](Installing LX for Dummies)
+
 ## Jellybean
 
 - backup
