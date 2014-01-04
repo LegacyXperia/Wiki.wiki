@@ -42,6 +42,7 @@ fastboot erase userdata
 1. flash Rom
 1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
+1. Did you flash the kernel from the zip file you just downloaded? Step 5 above? If not, you failed.
 
 More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
 
