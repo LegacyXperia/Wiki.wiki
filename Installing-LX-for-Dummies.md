@@ -48,3 +48,13 @@ info: AOSP is the official Google Android ("Android Open Source Project"). Cyano
 1. Enter your codename in the search box
 
 
+## First setup
+- cm wizard
+- brightness
+
+## Advanced setup
+- dev settings
+- adb root
+- location
+- wifi
+- usb
