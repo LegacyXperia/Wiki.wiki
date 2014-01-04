@@ -35,5 +35,5 @@ An inline ``code block`` with two ticks
 > a blockquote  
 > if I ever need one
 
-Link style [linktext](Playground)  does not work on the Home page
+Link style [linktext](Playground)  does not work on the Home page.  
 Link style [[linktext|Playground]] does.
