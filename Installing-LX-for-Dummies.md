@@ -1,5 +1,3 @@
-WIP - Work In Progress 
-
 This page steps you through everything you need to install LegacyXperia (LX).
 
 If you already know what you're doing, see [Installing LX in a Nutshell](Installing LX in a Nutshell)
@@ -137,16 +135,14 @@ to install a stock ICS .587 image on your phone.
   1. Select the Rom zip ("cm-11-20140101-...zip")
 1. Repeat the last step to flash the gapps zip.  
    Flashing gapps is optional; it is required for the Play store.
-1. Return to the main menu and **Reboot System**
+1. Return to the main menu and **Reboot system now**
 
 
-## First setup
-- cm wizard
-- brightness
-
-## Advanced setup
-- dev settings
-- adb root
-- location
-- wifi
-- usb
+## Basic Setup
+- If the brightness is too low: go to **Settings > Display & Lights > Brightness**  
+  and disable auto-brightness; or adjust how the automatic brightness works.
+- Show Developer and Performance settings:  
+  Go to **Settings > About phone** and press **Build number** seven times.
+- Give root to adb:
+  **Settings > Developer options > Root access : apps and adb**  
+  This lets you access the system from your PC
