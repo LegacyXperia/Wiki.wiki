@@ -1,0 +1,7 @@
+- experimental 
+- various problems 
+- eats up /Data partition
+- if you try it, do it before you install many apps
+- not faster
+- it's probably the future (Android 5 or so)
+- but today it's only useful for devs to check their apps
