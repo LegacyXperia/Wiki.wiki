@@ -15,7 +15,8 @@
 ## High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
 - WiFi
-- GPS (triggered by Google location services)
+- GPS (or similar, triggered by Google location services)  
+  Better do **not** turn off GPS manually; or reboot after turning off. It works better if GPS turns itself off when no app uses it.
 - Bluetooth
 - bad apps
 
