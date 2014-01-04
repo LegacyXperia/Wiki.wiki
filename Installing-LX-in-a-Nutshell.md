@@ -13,7 +13,7 @@ This is the short version. If you're new to custom ROMs, see [Installing LX for 
 
 ## KitKat
 
-### Prerequisites
+### Watch out for the Partitions
 LX 11 changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
 
 To make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full ftf (Arc uses Arc S ftf, Neo uses Neo V ftf). This page links to downloads: http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494
@@ -21,15 +21,20 @@ To make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 ful
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
 ### Installation
-1. backup
+1. backup (Titanium or Helium; not nandroid/CWM or anything that stores entire partiton images)
 1. get Rom and matching gapps here: http://legacyxperia.github.io
 1. extract kernel (boot.img) from Rom
 1. copy Rom to SD
 1. flash kernel
 1. If the device is not booting, reboot to bootloader again and run:  
-     fastboot erase system
-     fastboot erase userdata
+-     fastboot erase system
+-     fastboot erase userdata
 1. wipe Cache + Dalvik cache + Data (this is usually not needed when you only install a newer build over an existing LX installation)
 1. when you install LX11 for the first time, you MUST format /Data /System /Cache. (You must also reformat when you go back from LX11 to Jellybean).
-1. flash Rom
-1. flash gapps
+1. flash Rom http://legacyxperia.github.io/
+1. flash matching lite gapps
+1. do NOT restore nandroid backups that were made with another partition layout
+
+More info here: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
+
+If you want to try out ART (you don't want it on a daily driver), switch before you install gapps and apps.
