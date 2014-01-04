@@ -7,7 +7,8 @@ This is the short version. If you're new to custom ROMs, see [Installing LX for 
 - extract kernel (boot.img) from Rom
 - copy Rom to SD
 - flash kernel
-- wipe Cache + Dalvik cache + Data (this is usually not needed when you only install a newer build over the same LX version)
+- wipe Cache + Dalvik cache + Data  
+  (this is usually not needed when you only install a newer build over the same LX version)
 - flash Rom
 - flash gapps
 
@@ -26,11 +27,16 @@ If you are sure you never changed partitions since you were running stock ICS, y
 1. extract kernel (boot.img) from Rom
 1. copy Rom to SD
 1. flash kernel
-1. If the device is not booting, reboot to bootloader again and run:  
--     fastboot erase system
--     fastboot erase userdata
-1. wipe Cache + Dalvik cache + Data (this is usually not needed when you only install a newer build over an existing LX installation)
-1. when you install LX11 for the first time, you MUST format /Data /System /Cache. (You must also reformat when you go back from LX11 to Jellybean).
+1. go to recovery
+  1. In case the device is not booting, reboot to bootloader again and run:
+```
+fastboot erase system
+fastboot erase userdata
+```
+1. wipe Cache + Dalvik cache + Data  
+  (this is usually not needed when you only install a newer build over an existing LX 11 installation)
+1. when you install LX11 for the first time, you MUST format /Data /System /Cache.  
+  (You must also reformat when you go back from LX11 to Jellybean).
 1. flash Rom
 1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
