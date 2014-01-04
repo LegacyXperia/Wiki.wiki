@@ -6,7 +6,7 @@ Sometimes, it makes sense to share memory between processes; for example, an app
 Back with Gingerbread, every ARM chip maker (Qualcomm, TI, nVidia, Samsung, more?) had their own way of doing shared memory. The Qualcomm way was a system called **PMEM**.
 
 Problem: when a vendor sells a chip to Sony and Samsung, he needs to write two drivers, one for each shared memory system.  
-To reduce maintenance efforts, Google introduced a unified shared memory system, that all vendors use since ICS **ION**
+To reduce maintenance efforts, Google introduced **ION**, a unified shared memory system, that all vendors use since ICS 
 
 Problem: from ICS forward, Qualcomm only provides graphics drivers for ION. PMEM is obsolete.  
 For a while, stuff still worked, but it is getting worse for us - see the Google Maps app for example.
@@ -28,4 +28,3 @@ On the i9001, 8 devs work on 1 device, while on our side, 1 dev works on 8 devic
 The i9001 approach was to migrate 10.1 to ION, then 10.2, then 11; instead of directly doing 11-ION.  
 I hope Mike can do that, it would be a big achievement and probably a big improvement; after the 3.x kernel, that would be the next big step forward.  
 I also hope that maybe other experienced kernel hackers join in.
-
