@@ -1,4 +1,4 @@
-WIP - work in progress 
+WIP - Work In Progress 
 
 This page steps you through everything you need to install LegacyXperia (LX).
 
@@ -69,10 +69,18 @@ If you're a spoiled whiney person who thinks we all owe you something bcaus U SO
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
 
-Today (early January 2014), LX 11 has big new features and a lot of changes every day, but has some problems. LX 10.2 is better as a daily driver (DD) for most people. LX 10.1 may be slightly more reliable or faster than 10.2, for some people.
-Mike uses 10.2 for his DD.
+You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
-info: AOSP is the official Google Android ("Android Open Source Project"). CyanogenMod (CM) builds on top of that. LX builds on top of CM. 
+
+LX 11 has big new features and a lot of changes every day, but still has some problems.  
+LX 10.2 is better as a daily driver (DD) for most people.  
+LX 10.1 may be slightly more reliable or faster than 10.2, for some people.  
+If you're not sure, start with 10.2.
+
+> INFO  
+> AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones. 
+> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and supports more phones. 
+> LX builds on top of CM, to support the 2011 Xperias (CM support for our phones ends with v4.1).
 
 
 ## Download the ROM
