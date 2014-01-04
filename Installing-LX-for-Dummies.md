@@ -28,6 +28,13 @@ That goes for Xperia PLAY [Zeus] and Xperia Neo L [Phoenix], too. They are 2011 
 
 Remember the [codename] for your phone !
 
+## Unlock the bootloader
+- remember the "fastboot button": if you have a physical menu button, that is the fastboot button; otherwise it is Volume-Up.
+- follow the Sony unlock guide:  http://unlockbootloader.sonymobile.com/unlocking-boot-loader
+
+info: during this guide, you install the Android SDK. This gives you the adb and fastboot tools, and the required drivers.
+
+
 ## Choose your weapon
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
@@ -37,13 +44,6 @@ Today (early January 2014), LX 11 has big new features and a lot of changes ever
 Mike uses 10.2 for his DD.
 
 info: AOSP is the official Google Android ("Android Open Source Project"). CyanogenMod (CM) builds on top of that. LX builds on top of CM. 
-
-
-## Unlock the bootloader
-- remember the "fastboot button": if you have a physical menu button, that is the fastboot button; otherwise it is Volume-Up.
-- follow the Sony unlock guide:  http://unlockbootloader.sonymobile.com/unlocking-boot-loader
-
-info: during this guide, you install the Android SDK. This gives you the adb and fastboot tools, and the required drivers.
 
 
 ## Download the ROM
