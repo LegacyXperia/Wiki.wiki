@@ -84,9 +84,9 @@ LX 10.1 may be slightly more reliable or faster than 10.2, for some people.
 If you're not sure, start with 10.2.
 
 > INFO  
-> AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones. 
-> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and supports more phones. 
-> LX builds on top of CM, to support the 2011 Xperias (CM support for our phones ends with v4.1).
+> AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
+> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and supports more phones.  
+> LX builds on top of CM, to support the 2011 Xperias (CM support for our phones ends with v4.1).  
 
 
 ## Download the ROM
