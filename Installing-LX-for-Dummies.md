@@ -118,6 +118,7 @@ to install a stock ICS .587 image on your phone.
 1. Enter ``fastboot devices`` to check that fastboot works. Result should be like  
   ``123ABC456  fastboot``  
    If the result is an empty line, troubleshoot fastboot.
+1. Move the kernel you extracted earlier to the fastboot.exe directory
 1. Enter ``fastboot flash boot boot.img``  
    Flashing the kernel takes a few seconds.
 1. Enter ``fastboot reboot``
