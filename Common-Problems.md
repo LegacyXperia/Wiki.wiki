@@ -7,17 +7,17 @@
 - make sure the Rom download is complete and the zip is not corrupted
 - did you flash the kernel (boot.img) from the Rom? Other kernels are not supported.
 
-## no Playstore
+## No Playstore
 - flash gapps
 
-## high battery drain
+## High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
 - WiFi
 - GPS (triggered by Google location services)
 - Bluetooth
 - bad apps
 
-If the built-in battery tool does not help, try the BetterBatteryStats (BBS) app.
+If the built-in battery tool does not help, try the BetterBatteryStats (BBS) app.  
 3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
 
 ## Running out of data / storage full
