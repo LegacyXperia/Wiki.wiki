@@ -43,6 +43,6 @@ fastboot erase userdata
 1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
 
-More info here: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
+More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
 
-If you want to try out ART (you don't want it on a daily driver), switch before you install gapps and apps.
+If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps.
