@@ -20,7 +20,7 @@
   Better do **not** turn off GPS manually; or reboot after turning off. It works better if GPS turns itself off when no app uses it.
 - Bluetooth
 - Google Location Services  
-  Set **Settings > Accounts/Google > Location settings : off" and see if it solves the battery drain  
+  Set **Settings > Accounts/Google > Location settings : off** and see if it solves the battery drain  
   Change GPS/Wifi in **Settings > Location access** and see what happens
 - bad apps
 
