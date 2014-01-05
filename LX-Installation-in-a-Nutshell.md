@@ -32,7 +32,7 @@ If you are sure you never changed partitions since you were running stock ICS, y
 1. copy Rom to SD
 1. flash kernel using fastboot
 1. go to recovery
-  1. In case the device is not booting, reboot to bootloader again and run:
+  1. In case the device is not booting, reboot to fastboot again and run:
 ```
 fastboot erase system
 fastboot erase userdata
