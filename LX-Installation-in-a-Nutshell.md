@@ -30,7 +30,7 @@ If you are sure you never changed partitions since you were running stock ICS, y
 1. get Rom and matching lite gapps here: http://legacyxperia.github.io
 1. extract kernel (boot.img) from Rom
 1. copy Rom to SD
-1. flash kernel
+1. flash kernel using fastboot
 1. go to recovery
   1. In case the device is not booting, reboot to bootloader again and run:
 ```
