@@ -16,6 +16,6 @@ How to report problems: [[Reporting Problems|Reporting Problems]]
 
 ## Background Info
 About the next big step [[What is ION?|What is ION?]]  
-About Dalvik vs. ART [[What is ART?|What is ART?]]
+About Dalvik vs. ART [[What is ART?|What is ART?]]  
 Developer links: [[DEV links|DEV links]]  
 A test page where you can try editing this wiki: [[Playground|Playground]]
