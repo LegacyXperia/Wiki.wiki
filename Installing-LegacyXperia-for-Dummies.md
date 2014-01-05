@@ -39,7 +39,7 @@ Remember the [codename] for your phone !
 
 ### Do you WANT to install LX?
 If you value trouble-free reliability over everything else, better stay with stock Android.  
-If you want the latest Android, more control over your phone, and you are willing to tinker with your phone and live with some bugs, try LX. You can always go back to stock if you don't like it.
+If you want the latest Android, more control over your phone, and you are willing to tinker with your phone and live with some bugs, try LX. You can always [[go back to stock|How to Go Back to Stock]] if you don't like it.
 
 ### Outline: the Major Steps
 1. Unlock the bootloader  
