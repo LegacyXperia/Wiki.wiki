@@ -23,8 +23,6 @@ The i9001 and the Pico have similar hardware to our 2011 Xperias (msm7x30, 512MB
 Feedback for the ION builds is very positive. Performance is good and it solves some graphics problems like the Google Maps flickering, and it solves the slow browser.
 
 ####ION on LegacyXperia
-Well, it's a lot of work.  
+It would be the next big step after the 3.x kernel, but, it's a lot of work.  
 On the i9001, 8 devs work on 1 device, while on our side, 1 dev works on 8 devices.  
 The i9001 approach was to migrate 10.1 to ION, then 10.2, then 11; instead of directly doing 11-ION.  
-I hope Mike can do that, it would be a big achievement and probably a big improvement; after the 3.x kernel, that would be the next big step forward.  
-I also hope that maybe other experienced kernel hackers join in.
