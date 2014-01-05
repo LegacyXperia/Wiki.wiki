@@ -1,7 +1,6 @@
 This is the LX Docu Wiki
 
-If you find something wrong or missing, please fix it  
-(and please don't feel insulted if your changes are modified later).
+If you find something wrong or missing, please fix it.
 
 Status info is on the project home page: http://legacyxperia.github.io
 
