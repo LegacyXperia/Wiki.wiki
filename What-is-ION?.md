@@ -1,5 +1,5 @@
 #### What is Shared Memory?
-Memory is usually private; an app takes a piece and nobody else can access it.  
+Memory is usually private; an app takes a chunk and nothing else can access it.  
 Sometimes, it makes sense to share memory between processes; for example, an app writes to the screen buffer, while the gfx driver reads that same buffer to put it on the screen. You need a special memory system for that.
 
 ####PMEM vs. ION
@@ -19,7 +19,7 @@ A new solution is to move the kernel to ION, but have a PMEM system on top of IO
 
 Another implementation of an ION/PMEM hybrid was made by galaxyfreak for the HTC Explorer (Pico).
 
-The i9001 and the Pico have similar hardware to our 2011 Xperias (msm7x30, 512MB RAM, similar specs).  
+The i9001 and the Pico have similar hardware to our 2011 Xperias (2011, MSM, 512MB RAM, similar specs).  
 Feedback for the ION builds is very positive. Performance is good and it solves some graphics problems like the Google Maps flickering, and it solves the slow browser.
 
 ####ION on LegacyXperia
