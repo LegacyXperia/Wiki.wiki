@@ -8,7 +8,7 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 - copy Rom to SD
 - flash kernel with fastboot (not inside CWM)
 - if you come from a different Rom: wipe Cache + Dalvik cache + Data  
-  This is usually not needed when you already run CyanogenMod.  
+  This is usually not needed when you already run a LegacyXperia Rom.  
   See here for more details: https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
 - flash Rom
 - flash gapps
