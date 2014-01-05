@@ -2,7 +2,7 @@ This is the LX Docu Wiki
 
 If you find something wrong or missing, please fix it.
 
-Status info is on the project home page: http://legacyxperia.github.io
+Changelog and Downloads: [[LX home page|http://legacyxperia.github.io]]
 
 ## Installation Guides
 If you're new around here: [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]  
