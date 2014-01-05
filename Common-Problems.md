@@ -23,7 +23,7 @@
 - Google Location Services  
   Set **Settings > Accounts/Google > Location settings : off** and see if it solves the battery drain  
   Change GPS/Wifi in **Settings > Location access** and see what happens
-- bad apps
+- Bad apps  
   If the built-in battery tool does not help you find it, try the BetterBatteryStats (BBS) app.
   
 3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
