@@ -12,7 +12,8 @@ A1: The frame rate of 720p video recording is too low to be practically usable i
 A2: Disabling 720p results in 22MB more memory on devices that really can use it
 
 Q: To wipe or not to wipe?  
-A: See here https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
+A: See here https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe  
+Summarized: never wipe, only when you have problems or coming from a ROM with another base (not CyanogenMod) and **never wipe system**.
 
 Q: Can I use another kernel instead of the one included in the zip?  
 A1: No. Only use the included kernel for 100% compatibility, bug reports with non-standard kernel will be ignored.  
