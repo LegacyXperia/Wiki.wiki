@@ -16,7 +16,7 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 ## KitKat
 
 ### Watch out for the Partitions
-LX 11 changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
+LX 11 (build2 and later) changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
 
 To make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full ftf (Arc uses Arc S ftf, Neo uses Neo V ftf).  
 Get it here http://www.flashtool.net/firmwares.php  
@@ -36,9 +36,10 @@ If you are sure you never changed partitions since you were running stock ICS, y
 fastboot erase system
 fastboot erase userdata
 ```
-1. when you install LX11 for the first time, you **must format** /Data /System /Cache.  
-  You must also reformat when you go back from LX11 to Jellybean.
-  Wiping cache and data is not needed when you already run LX11.
+1. when you install LX11 for the first time, you _must_ **format** (not wipe) 3 partitions.  
+  Go to the **mounts and storage** submenu and format /Data /System /Cache.  
+  You must also reformat when you go back from LX11 to Jellybean.  
+  You don't need to **wipe** cache, dalvik and data if you already run LX11.
 1. flash Rom
 1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
