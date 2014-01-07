@@ -17,6 +17,6 @@ A collection of related links for developers and techies
 - How to build LX11: http://forum.xda-developers.com/showthread.php?t=2543328
 - Galaxy S ION KK http://forum.xda-developers.com/showthread.php?t=2526478
 - Galaxy S+ ION KK http://forum.xda-developers.com/showthread.php?t=2579431
-- HTC Explorer ION KK http://forum.xda-developers.com/showthread.php?t=2535682
+- HTC Explorer ION (msm 7x27a) KK http://forum.xda-developers.com/showthread.php?t=2535682
 
-S+ and Explorer have a similar platform (MSM7x30) and similar problems. S only has similar problems.
+S+ have a similar platform (MSM7x30) and similar problems. S only has similar problems. 
