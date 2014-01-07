@@ -21,7 +21,8 @@ LX 11 (build2 and later) changes the internal partition sizes (the /Cache partit
 If you install LX11 for the first time:  
 to make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full .ftf (Arc uses Arc S .ftf, Neo uses Neo V .ftf).  
 Get it here http://forum.xda-developers.com/showthread.php?t=2023504  
-here http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494 or here http://forum.android.com.pl/f308/oprogramowanie-dla-sony-ericsson-xperiaa-arc-s-147007/
+here http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494
+or here http://forum.android.com.pl/f308/oprogramowanie-dla-sony-ericsson-xperiaa-arc-s-147007/
 
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
