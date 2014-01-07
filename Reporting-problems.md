@@ -20,7 +20,7 @@ If you create a new issue, always include:
 - The device name
 - Log files
 
-Any issue that does not include the above info will be set to invalid and closed without further notice.
+Any issue that does not include the above info will be set to invalid and **closed without further notice**.
 
 
 ### How to get logs
