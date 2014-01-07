@@ -1,4 +1,4 @@
-## Copied from Mike's Q&A Thread
+#### (Copied from Mike's Q&A Thread)
 
 ### How to report issues to the bug tracker
 
