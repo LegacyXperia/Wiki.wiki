@@ -3,14 +3,14 @@
   and try fastboot erase system + userdata
 
 ### Bootloop / does not boot into Android
-- make sure you flashed the right Rom .zip for your device
-- make sure the Rom download is complete and the zip is not corrupted
-- did you flash the kernel (boot.img) from the Rom? Other kernels are not supported.
-- did you **really** extract boot.img from the zip you installed last, and flash it with fastboot?  
-  You cannot run a kernel from an older build. You must flash the kernel every time you flash a new Rom.
+- make sure you flashed the right ROM .zip for your device
+- make sure the ROM download is complete and the .zip is not corrupted
+- did you flash the kernel (boot.img) from the ROM? Other kernels are not supported.
+- did you **really** extract boot.img from the .zip you installed last, and flash it with fastboot?  
+  You cannot run a kernel from an older build. You must flash the kernel every time you flash a new ROM.
 
 ### No Playstore
-- flash gapps
+- flash GApps
 
 ### High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
