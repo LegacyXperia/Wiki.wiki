@@ -3,14 +3,14 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 ## Jellybean
 
 - backup
-- get Rom and matching gapps here: http://legacyxperia.github.io
-- extract kernel (boot.img) from Rom
-- copy Rom to SD
+- get ROM and matching gapps here: http://legacyxperia.github.io
+- extract kernel (boot.img) from ROM archive
+- copy ROM to SD
 - flash kernel with fastboot (not inside CWM)
-- if you come from a different Rom: wipe Cache + Dalvik cache + Data  
-  This is usually not needed when you already run a LegacyXperia Rom.  
+- if you come from a different ROM: wipe Cache + Dalvik cache + Data  
+  This is usually not needed when you already run a LegacyXperia ROM.  
   See here for more details: https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
-- flash Rom
+- flash ROM
 - flash gapps
 
 ## KitKat
@@ -19,17 +19,17 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 LX 11 (build2 and later) changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
 
 If you install LX11 for the first time:  
-to make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full ftf (Arc uses Arc S ftf, Neo uses Neo V ftf).  
-Get it here http://www.flashtool.net/firmwares.php  
-or here http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494  
+to make sure you start with standard partitions, flash stock ICS 4.1.B.0.587 full .ftf (Arc uses Arc S .ftf, Neo uses Neo V .ftf).  
+Get it here http://forum.xda-developers.com/showthread.php?t=2023504  
+here http://talk.sonymobile.com/t5/Software-Updates/Android-4-0-4-Build-Number-4-1-B-587-4-1-B-0-431-Manual-Update/td-p/169494 or here http://forum.android.com.pl/f308/oprogramowanie-dla-sony-ericsson-xperiaa-arc-s-147007/
 
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
 ### Installation
 1. backup (Titanium or Helium; not nandroid/CWM or anything that stores entire partiton images)
-1. get Rom and matching lite gapps here: http://legacyxperia.github.io
-1. extract kernel (boot.img) from Rom
-1. copy Rom to SD
+1. get ROM and matching lite gapps here: http://legacyxperia.github.io
+1. extract kernel (boot.img) from ROM
+1. copy ROM to SD
 1. flash kernel using fastboot
 1. go to recovery
   - In case the device does not boot to recovery, reboot to fastboot again and run:
@@ -38,17 +38,17 @@ fastboot erase system
 fastboot erase userdata
 ```
 1. when you install LX11 for the first time, you _must_ **format** (not wipe) 3 partitions.  
-  Go to the **mounts and storage** submenu and format /Data /System /Cache.  
+  Go to the **mounts and storage** sub-menu and format /Data /System /Cache.  
   This will wipe and resize your internal storage.  
   You must also reformat when you go back from LX11 to Jellybean.  
 1. if you already run LX11, you don't need to wipe anything
-1. flash Rom
+1. flash ROM
 1. flash gapps
 1. do NOT restore nandroid backups that were made with another partition layout
-1. Did you flash the kernel from the zip file you just downloaded? Step 5 above? If not, you failed.
+1. Did you flash the kernel from the .zip file you just downloaded? Step 5 above? If not, you failed.
 
 More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
 
-If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boots.
+If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boot.
 
 New to LX?  Check [[Basic Setup|https://github.com/LegacyXperia/Wiki/wiki/Installing-LegacyXperia-for-Dummies#basic-setup]]
