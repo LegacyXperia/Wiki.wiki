@@ -3,15 +3,15 @@ This is the short version. If you're new to custom ROMs, see [Installing LegacyX
 ## Jellybean
 
 - backup
-- get ROM and matching gapps here: http://legacyxperia.github.io
+- get ROM and matching GApps here: http://legacyxperia.github.io
 - extract kernel (boot.img) from ROM archive
-- copy ROM to SD
+- copy ROM and GApps to SD
 - flash kernel with fastboot (not inside CWM)
 - if you come from a different ROM: wipe Cache + Dalvik cache + Data  
   This is usually not needed when you already run a LegacyXperia ROM.  
   See here for more details: https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
 - flash ROM
-- flash gapps
+- flash GApps
 
 ## KitKat
 
@@ -27,10 +27,10 @@ or here http://forum.android.com.pl/f308/oprogramowanie-dla-sony-ericsson-xperia
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
 ### Installation
-1. backup (Titanium or Helium; not nandroid/CWM or anything that stores entire partiton images)
-1. get ROM and matching lite gapps here: http://legacyxperia.github.io
-1. extract kernel (boot.img) from ROM
-1. copy ROM to SD
+1. backup (Titanium or Helium; not NANDroid/CWM or anything that stores entire partiton images)
+1. get ROM and matching lite GApps here: http://legacyxperia.github.io
+1. extract kernel (boot.img) from ROM archive
+1. copy ROM and GApps to SD
 1. flash kernel using fastboot
 1. go to recovery
   - In case the device does not boot to recovery, reboot to fastboot again and run:
@@ -44,12 +44,12 @@ fastboot erase userdata
   You must also reformat when you go back from LX11 to Jellybean.  
 1. if you already run LX11, you don't need to wipe anything
 1. flash ROM
-1. flash gapps
-1. do NOT restore nandroid backups that were made with another partition layout
+1. flash GApps
+1. do NOT restore NANDroid backups that were made with another partition layout
 1. Did you flash the kernel from the .zip file you just downloaded? Step 5 above? If not, you failed.
 
 More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&postcount=1
 
-If you want to try out ART (you don't want it on a daily driver), switch _before_ you install gapps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boot.
+If you want to try out ART (you don't want it on a daily driver), switch _before_ you install GApps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boot.
 
 New to LX?  Check [[Basic Setup|https://github.com/LegacyXperia/Wiki/wiki/Installing-LegacyXperia-for-Dummies#basic-setup]]
