@@ -6,7 +6,8 @@ The first time, this will take a while, about 2-3 hours.
 Once you've done that, installing other Android versions is a lot easier.
  
 You need basic skills with Windows XP/7 or Linux.  
-Windows 8/8.1 cannot be used currently; the Sony drivers don't work.  
+Windows 8 can be used after disabling Driver Signature Verification (this is the only way to install flashtool/adb drivers). For additional help look here http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/ 
+Windows 8.1 cannot be used currently; the Sony drivers are not compatible.  
 OSX doesn't work, but you can run XP in a VM.
 
 **IF YOU HAVE QUESTIONS**  
