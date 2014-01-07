@@ -22,7 +22,7 @@ Q: Can I use **another kernel** instead of the one included in the zip?
 A1: No. Only use the included kernel for 100% compatibility, bug reports with non-standard kernel will be ignored.  
 A2: See here https://plus.google.com/+SteveKondik/posts/S1c2HQJPhJU
 
-Q: Can I safely use the "lite" version of **gapps** in download directory?  
+Q: Can I safely use the "lite" version of **GApps** in download directory?  
 A: Yes, the only difference is that Gmail, Google launcher, Hangouts & Google+ apps are removed and CMWallpapers are moved to /data/app.
 
 Q: Where can I find the settings for **MTP/Mass storage mode**?  
@@ -45,9 +45,9 @@ See here http://www.androidgadgematic.com/2012/12/fix-custom-rom-installation-st
 Q: How to **force a reboot** when the device is unresponsive/stuck?  
 A: Press home and power button together -> the phone will do a hard reboot. Warning: Use this feature only when necessary, it can cause data corruption because the reboot is forced.
 
-Q: I installed **wrong google apps**, how can I repair this?  
+Q: I installed **wrong Google apps**, how can I repair this?  
 A: See here  https://github.com/M66B/cm-xtended/wiki/How-to-fix-wrong-Google-apps  
-   Use only the recommended gapps from the OP of development thread.
+   Use only the recommended GApps from the OP of development thread.
 
 Q: How to set minimum **auto brightness** values?  
 A: Settings / Display & lights / Brightness /  
