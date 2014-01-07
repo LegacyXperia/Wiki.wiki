@@ -1,14 +1,14 @@
 This is mostly a copy of Mike's 2nd post on the Q&A threads.
 
 
-Q: When will you release a new build?  
+Q: **When** will you release a **new build**?  
 A: Don't ask for ETA. Developers hate that question. This is a hobby, not a paid fulltime job with deadlines.
 
-Q: What is working and what's not working in this ROM?  
-A: See **Working/not working** on the LX project page http://legacyxperia.github.io
+Q: What is working and what's not **working in this ROM**?  
+A: See Working/not working on the LX project page http://legacyxperia.github.io
 
 Q: Where are **Developer settings** / **Performance settings**?
-A: Go to **System settings > About phone**. Tap Build number 7 times, you will get a message that the development settings are enabled
+A: Go to System settings > About phone. Tap Build number 7 times, you will get a message that the development settings are enabled
 
 Q: Why is **720p HD recording** disabled?  
 A1: The frame rate of 720p video recording is too low to be practically usable in JB+ roms  
