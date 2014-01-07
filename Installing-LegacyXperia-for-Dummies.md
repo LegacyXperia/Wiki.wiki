@@ -93,12 +93,12 @@ If you're not sure, start with 10.2.
 1. Go to the LX Project page: http://legacyxperia.github.io
 1. Click on the Download link
 1. Choose a version
-1. Download the gapps file (this is google apps like the Play store. This is a lite version because the full gapps package does not fit on our phones. You can install missing apps like gmail later from the Play store. Every LX version needs its own gapps package).
+1. Download the GApps file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package).
 1. Click on your phone's codename
 1. Nightlies/Release doesn't really make sense today. Go to the newer one.
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
-1. Open the Rom zip and extract the kernel (boot.img) to your PC
-1. Copy the Rom zip and the gapps zip to the root directory of your SD card
+1. Open the ROM .zip and extract the kernel (boot.img) to your PC
+1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 
 ## Save all your Data
 Assume that **the following steps will reset your phone to factory state**, including the SD card if things go wrong.  
@@ -116,13 +116,13 @@ to install a stock ICS .587 image on your phone.
 ## Install the LX Kernel
 1. Connect the phone in fastboot mode  
   1. Shut down the phone
-  1. Press the fastboot button (**Menu** or **Vol-Up**)
+  1. Press and hold the fastboot button (**Menu** or **Vol-Up**)
   1. Connect USB
   1. Release the fastboot button
-  1. The status LED lights blue. If not, troubleshoot.
+  1. The status LED should turn blue. If not, try again.
 1. Find fastboot.exe on your PC (...\Android-SDK\platform-tools\)
-1. Open a command prompt and navigate to your fastboot.exe directory
-1. Enter ``fastboot devices`` to check that fastboot works. Result should be like  
+1. Open a command prompt as an administrator and navigate to your fastboot.exe directory using cd command
+1. Enter ``fastboot devices`` to check if fastboot is working. This command should print something like:  
   ``123ABC456  fastboot``  
    If the result is an empty line, troubleshoot fastboot.
 1. Move the kernel you extracted earlier to the fastboot.exe directory
@@ -138,7 +138,7 @@ If the phone is not booting at all
   1. Enter ``fastboot erase userdata``  
 This will erase all data and settings.
 
-## Install the LX Rom
+## Install the LX ROM
 1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
@@ -146,13 +146,13 @@ This will erase all data and settings.
   1. Go to **mounts and storage**
   1. Format /system, then /data, then /cache
 1. Select **Wipe Data / Factory Reset**  
-   This will erase all your data, apps and settings. Usually, you only have to do that when you switch to other Roms; when you only install a newer build of the same Rom (like LX11 build 5 to LX11 build 7), only do a factory reset when the developer says so, or when you don't care about losing data.
-1. Flash the Rom zip that you have put on your SD card before
-  1. Select **Install zip**
-  1. Select **Choose zip from /Storage/SDcard0**
-  1. Select the Rom zip ("cm-11-20140101-...zip")
-1. Repeat the last step to flash the gapps zip.  
-   Flashing gapps is optional; it is required for the Play store.
+   This will erase all your data, apps and settings. Usually, you only have to do that when you switch to other ROMs; when you only install a newer build of the same ROM (like LX11 build 5 to LX11 build 7), only do a factory reset when the developer says so, or when you don't care about losing data.
+1. Flash the ROM .zip that you have put on your SD card before
+  1. Select **Install .zip**
+  1. Select **Choose .zip from /Storage/SDcard0**
+  1. Select the ROM .zip ("cm-11-20140101-...zip")
+1. Repeat the last step to flash the GApps .zip  
+   Flashing GApps is optional; it is required for the Play store.
 1. Return to the main menu and **Reboot system now**
 
 
