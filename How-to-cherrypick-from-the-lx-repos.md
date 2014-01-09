@@ -1,6 +1,6 @@
-(loose comments by mike; everybody, please improve if you can)
+(loose comments by mike)
 
-yes, or add the cherry-picks in the end of updates.sh script  
+[write a 2nd update script], or add the cherry-picks in the end of updates.sh script  
 you need to use the classic way of cherry-picking, repopick can only pick from CM gerrit
 
 example:
