@@ -9,6 +9,7 @@ A collection of related links for developers and techies
 
 ### Code
 - LX gerrit http://legacyxperia.us.to:8080/#/q/status:merged,n,z
+- How to [[cherrypick from the LX repos|How to cherrypick from the LX repos]]
 - CM gerrit http://review.cyanogenmod.org/#/q/status:merged+branch:cm-11.0,n,z
 - CAF sources https://www.codeaurora.org/xwiki/bin/QAEP/release
 - AOSP http://source.android.com
