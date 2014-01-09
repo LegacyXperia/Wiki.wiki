@@ -1,4 +1,4 @@
-This is the LX Docu Wiki
+This is the LegacyXperia Docs Wiki
 
 If you find something wrong or missing, please fix it.
 
