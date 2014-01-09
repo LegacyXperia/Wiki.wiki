@@ -12,3 +12,8 @@ git fetch http://legacyxperia.us.to:8080/LegacyXperia/android_device_semc_msm7x3
 ```
 
 note that you need to update refs/changes/*/*/x number to point to the patchset you want to pick if you push new patchsets on gerrit
+
+
+UPDATE
+new update script
+http://legacyxperia.us.to:8080/#/c/18/
