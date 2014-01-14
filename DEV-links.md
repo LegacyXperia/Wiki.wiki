@@ -2,6 +2,7 @@ A collection of related links for developers and techies
 
 ### General
 - LX Project home http://legacyxperia.github.io
+- LX developer discussion http://forum.xda-developers.com/showthread.php?t=2610653
 - Google Android dev page: http://developer.android.com
 - Sony dev page, incl. Rom sources: http://developer.sonymobile.com
 - CM news https://plus.google.com/+CyanogenMod/posts
