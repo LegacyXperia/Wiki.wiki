@@ -1,5 +1,10 @@
 #### (Copied from Mike's Q&A Thread)
 
+### Some Rules:
+1. You always have to flash the kernel accompanying every build.
+2. Always follow rule #1
+3. Don't file bugs mentioning "Wifi is not working". Wifi is always tested and working before the release, except if I state that it's broken. If it's not working for you, you didn't follow rules #1 & #2.
+
 ### How to report issues to the bug tracker
 
 If you have issues with the builds, you can report them in the bug tracker so we can look at them and possibly fix them. If you don't report something in the bug tracker and simply post it here in xda, we won't fix it for sure. There are hundreds of posts and it's not easy to keep track of them.
