@@ -5,11 +5,10 @@ If you already know what you're doing, see [LX Installation in a Nutshell](LX In
 The first time, this will take a while, about 2-3 hours.  
 Once you've done that, installing other Android versions is a lot easier.
  
-You need basic skills with Windows XP/7 or Linux.  
-Windows 8 can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). For additional help look here http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/ 
-Windows 8.1 cannot be used currently; the Sony drivers are not compatible.  
+You need basic skills with Windows XP/7 or Linux.
 
-Note : For someone using Windows 8.1, the only viable solution is to install 3rd party USB 3.0 driver (not Microsoft) and only use the 3.0 port. Download the respective driver from the manufacturer website. ( Intel, Renesas, etc ). With this way, Windows will properly identified the phone in fastboot mode. The next step is to disable Driver Signature Enforcement. 
+**Windows 8** can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/  
+**Windows 8.1** is difficult; the Sony drivers are not compatible. The only viable solution is to install 3rd party USB 3.0 drivers (not Microsoft) and only use the USB 3 port. Download the respective driver from the manufacturer website. (Intel, Renesas, etc.). With this, Windows will properly identifiy the phone in fastboot mode. The next step is to disable Driver Signature Enforcement.
 
 OSX doesn't work, but you can run XP in a VM.
 
