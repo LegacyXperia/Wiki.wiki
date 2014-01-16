@@ -39,7 +39,7 @@ fastboot erase system
 fastboot erase userdata
 ```
 1. when you install LX11 for the first time, you _must_ **format** (not wipe) 3 partitions.  
-  Go to the **mounts and storage** sub-menu and format /Data /System /Cache.  
+  Go to the **mounts and storage** sub-menu and format /System /Data /Cache.  
   This will wipe and resize your internal storage.  
   You must also reformat when you go back from LX11 to Jellybean.  
 1. if you already run LX11, you don't need to wipe anything
