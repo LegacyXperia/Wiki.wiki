@@ -32,3 +32,7 @@
 - use **Settings > Apps** to move apps to the SD card
 - use the Link2sd app to move more files to SD
 - experiment with int2ext and related scripts: http://forum.xda-developers.com/showthread.php?t=1716124
+
+### Some games just display a blank screen
+- try adding this line to build.prop:
+    ro.opengles.surface.rgb565=true
