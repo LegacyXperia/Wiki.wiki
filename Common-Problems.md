@@ -35,4 +35,5 @@
 
 ### Some games just display a blank screen
 - try adding this line to build.prop:
-    ro.opengles.surface.rgb565=true
+
+        ro.opengles.surface.rgb565=true
