@@ -2,7 +2,7 @@ This is mostly a copy of Mike's 2nd post on the Q&A threads.
 
 
 Q: **When** will you release a **new build**?  
-A: Don't ask for ETA. Developers hate that question. This is a hobby, not a paid fulltime job with deadlines.
+A: New builds always need testing and unexpected things may break inbetween releases. Don't ask for ETA, developers hate that question. This is a hobby, not a paid fulltime job with deadlines.
 
 Q: What is working and what's not **working in this ROM**?  
 A: See Working/not working on the LX project page http://legacyxperia.github.io
@@ -64,3 +64,8 @@ and 8192-infinity lux = 100%
 You can add / modify / delete other steps if you want (long press on step).  
 
 Remember you can't increase a level over next one, and preview curve is in settings icon (three square) top right of the window
+
+Q: What **scheduler** and **governor** should I use?   
+A: There is no best/right scheduler/governor. They all have their strengths and weaknesses. 
+   A good article to help you find the most suitable combination of both can be found here: http://forum.xda-developers.com/galaxy-s2/general/ref-kernel-governors-modules-o-t1369817
+
