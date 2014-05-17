@@ -8,7 +8,8 @@ Once you've done that, installing other Android versions is a lot easier.
 You need basic skills with Windows XP/7 or Linux.
 
 **Windows 8** can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/  
-**Windows 8.1** is difficult; the Sony drivers are not compatible. The only viable solution is to install 3rd party USB 3.0 drivers (not Microsoft) and only use the USB 3 port. Download the respective driver from the manufacturer website. (Intel, Renesas, etc.). With this, Windows will properly identifiy the phone in fastboot mode. The next step is to disable Driver Signature Enforcement.
+**Windows 8.1** Microsoft has released the new update for Sony Driver. Install this to remedy the problem
+http://support.microsoft.com/kb/2917929
 
 OSX doesn't work, but you can run XP in a VM.
 
