@@ -35,7 +35,7 @@ Any issue that does not include the above info will be set to invalid and **clos
 * Market apps that collect the logs (see below) or
 * Terminal emulator app
 
-_Additionally for reporting battery problems_
+_Additionally to report battery problems_
 * Install BetterBatteryStats (BBS) from [here](http://forum.xda-developers.com/showthread.php?t=1179809)
 
 #### How To
