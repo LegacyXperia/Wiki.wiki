@@ -35,6 +35,9 @@ Any issue that does not include the above info will be set to invalid and **clos
 * Market apps that collect the logs (see below) or
 * Terminal emulator app
 
+_Additionally for reporting battery problems_
+* Install BetterBatteryStats (BBS) from [here](http://forum.xda-developers.com/showthread.php?t=1179809)
+
 #### How To
 * Android log: ``adb logcat -d`` or use an app like [[CatLog|https://play.google.com/store/apps/details?id=com.nolanlawson.logcat]]
 * Last kernel log: ``adb shell su -c 'cat /proc/last_kmsg'`` (see also the remark below)
@@ -44,6 +47,8 @@ Any issue that does not include the above info will be set to invalid and **clos
 * Battery usage: BetterBatteryStats: Menu > Dump to File
 * Paste the logs on [[pastebin|http://pastebin.com/]] or a similar service, like [[gist|https://gist.github.com/]]
 * Create/update an issue on the [[bug tracker|https://github.com/LegacyXperia/local_manifests/issues?state=open]] and provide the link to the pasted log
+
+
 
 If you had a kernel crash (reboot), try to capture the log in recovery before starting Android again: adb shell cat /proc/last_kmsg
 
