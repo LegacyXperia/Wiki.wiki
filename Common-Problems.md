@@ -25,8 +25,11 @@
   Change GPS/Wifi in **Settings > Location access** and see what happens
 - Bad apps  
   If the built-in battery tool does not help you find it, try the BetterBatteryStats (BBS) app.
+The following two links can help you find the source of your battery problems:
+  - [How to Find the Root Cause of Your Android Battery Problems, How-To Geek](http://www.howtogeek.com/139592/how-to-find-the-root-cause-of-your-android-battery-problems/)
+  - [\[GUIDE\] The Total Newb's Guide to Wakelocks, XDA-Developers](http://forum.xda-developers.com/showthread.php?t=1827676)
   
-3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
+  3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
 
 ### Running out of data / internal storage full
 - use **Settings > Apps** to move apps to the SD card
