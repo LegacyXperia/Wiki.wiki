@@ -97,7 +97,7 @@ If you're not sure, start with 10.2.
 1. Go to the LX Project page: http://legacyxperia.github.io
 1. Click on the Download link
 1. Choose a version
-1. Download the GApps file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package).
+1. Download the GApps file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package). Download from here: http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857
 1. Click on your phone's codename
 1. Nightlies/Release doesn't really make sense today. Go to the newer one.
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
