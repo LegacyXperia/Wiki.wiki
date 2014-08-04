@@ -13,7 +13,7 @@ All credits go to their respective authors.
 - Modern computer (Linux, OS X, or Windows) w/a reasonable amount of RAM
 - About ~35 GB of free storage.
 - Decent Internet connection (you will be downloading a lot of data).
-- Basic command line concepts such as cd for “change directory”, the concept of directory hierarchies, that in Linux they are separated by /, etc. 
+- Basic command line concepts such as ``cd`` for “change directory”, the concept of directory hierarchies, that in Linux they are separated by ``/``, etc. 
 
 ## Prepare the Build Environment
 
@@ -25,10 +25,11 @@ Several "build packages" are needed to build CyanogenMod. You can install these 
 
 The following packages are needed:
 ```
-bison build-essential curl flex git gnupg gperf libesd0-dev libncurses5-dev libsdl1.2-dev
-libwxgtk2.8-dev libxml2 libxml2-utils lzop openjdk-6-jdk openjdk-6-jre phablet-tools pngcrush
-schedtool squashfs-tools xsltproc zip zlib1g-dev g++-multilib gcc-multilib lib32ncurses5-dev
-lib32readline-gplv2-dev lib32z1-dev
+bison build-essential curl flex git gnupg gperf libesd0-dev libncurses5-dev
+libsdl1.2-dev libwxgtk2.8-dev libxml2 libxml2-utils lzop openjdk-6-jdk
+openjdk-6-jre phablet-tools pngcrush schedtool squashfs-tools xsltproc zip
+zlib1g-dev g++-multilib gcc-multilib lib32ncurses5-dev lib32readline-gplv2-dev 
+lib32z1-dev
 ```
 An example to install a package would look like this:
 ```
