@@ -1,6 +1,6 @@
 ## Introduction
 
-_"The only difference between an less experienced user and an advanced one is the ability to successfully use the internet to solve problems."_ 
+_"The only difference between a less experienced user and an advanced one is the ability to successfully use the internet to solve problems."_ 
 
 The following guide is a compilation of the necessary steps needed to set up the build environment and compile CyanogenMod 11 for the Sony Ericsson Xperia 2011 Smartphone line.
 
