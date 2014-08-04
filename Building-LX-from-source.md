@@ -15,6 +15,8 @@ All credits go to their respective authors.
 - Decent Internet connection (you will be downloading a lot of data).
 - Basic command line concepts such as ``cd`` for “change directory”, the concept of directory hierarchies, that in Linux they are separated by ``/``, etc. 
 
+You will be building the ROM using Linux. You can either install a Linux distribution such as Ubuntu on your PC or set up a Virtual Machine (VM) on your Windows PC and have the VM run a Linux distribution. 
+
 ## Prepare the Build Environment
 
 You only need to do these steps the first time you build. If you previously prepared your build environment and have downloaded the CyanogenMod source code for another device, skip to Prepare the device-specific code. 
