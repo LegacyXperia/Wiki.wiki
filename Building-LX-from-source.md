@@ -25,7 +25,7 @@ _You will be building the ROM using Linux. You can either install a Linux distri
 
 ## Prepare the Build Environment
 
-You only need to do these steps the first time you build. If you previously prepared your build environment and have downloaded the CyanogenMod source code continue [[here|Building-LX-from-source###The next times you want to build, you only need to do the following]].
+You only need to do these steps the first time you build. If you previously prepared your build environment and have downloaded the CyanogenMod source code continue [[here|Building-LX-from-source#The next times you want to build, you only need to do the following]].
 
 ### Install the Build Packages
 
