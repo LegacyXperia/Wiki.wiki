@@ -14,6 +14,11 @@ If you have questions: [[FAQ|FAQ]]
 If you have problems: [[Common Problems|Common Problems]]  
 How to report problems: [[Reporting Problems|Reporting Problems]]
 
+## Advanced Guides
+_The following guides are intended for devs and advanced users only!_
+
+How to build LX from source: [[Building LX from source|Building LX from source]]
+
 ## Background Info
 About the next big step [[What is ION?|What is ION?]]  
 About Dalvik vs. ART [[What is ART?|What is ART?]]  
