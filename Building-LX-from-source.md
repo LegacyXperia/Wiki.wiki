@@ -1,25 +1,31 @@
-#### Disclaimer
+## Introduction
 
-This guide merely puts all the relevant information for building CyanogenMod 11 from source for the Sony Ericsson Xperia 2011 line into one place.
+_"The only difference between an less experienced user and an advanced one is the ability to successfully use the internet to solve problems."_ 
 
-The following is a compilation of the following guides:
+The following guide is a compilation of the necessary steps needed to set up the build environment and compile CyanogenMod 11 for the Sony Ericsson Xperia 2011 Smartphone line.
+
+> The following posts/guides were used:
 - Mike's XDA thread: [\[GUIDE\]\[DEV\] How I build my own CM11.0 test build](http://forum.xda-developers.com/showthread.php?t=2543328)
-- CynogenMod's build guide: [How To Build CyanogenMod Android for Sony Ericsson Xperia Mini ("smultron")](http://wiki.cyanogenmod.org/w/Build_for_smultron)
+- CyanogenMod's build guide: [How To Build CyanogenMod Android for Sony Ericsson Xperia Mini ("smultron")](http://wiki.cyanogenmod.org/w/Build_for_smultron)
 
-All credits go to their respective authors.
+> All credits go to their respective authors.
 
-## What you'll need
+### What you'll need
 
 - Modern computer (Linux, OS X, or Windows) w/a reasonable amount of RAM
-- About ~35 GB of free storage.
-- Decent Internet connection (you will be downloading a lot of data).
-- Basic command line concepts such as ``cd`` for “change directory”, the concept of directory hierarchies, that in Linux they are separated by ``/``, etc. 
+- About ~40 GB of free storage. (For **one** device)
+- Decent Internet connection (you will be downloading a **lot** of data).
+- Basic command line concepts such as ``cd`` for “change directory”, the concept of directory hierarchies, which in Linux are separated by ``/``, etc. 
 
-You will be building the ROM using Linux. You can either install a Linux distribution such as Ubuntu on your PC or set up a Virtual Machine (VM) on your Windows PC and have the VM run a Linux distribution. 
+_You will be building the ROM using Linux. You can either install a Linux distribution such as Ubuntu on your PC or set up a Virtual Machine (VM) on your Windows PC and have the VM run a Linux distribution._
+
+**NOTE:** I won't cover the necessary steps to set up a Linux environment, there are plenty of guides for this on the internet.
+
+**NOTE 2:** I recommend installing the [Android SDK](https://developer.android.com/sdk/index.html) which includes many useful tools such as **adb** and **fastboot**.
 
 ## Prepare the Build Environment
 
-You only need to do these steps the first time you build. If you previously prepared your build environment and have downloaded the CyanogenMod source code for another device, skip to Prepare the device-specific code. 
+You only need to do these steps the first time you build. If you previously prepared your build environment and have downloaded the CyanogenMod source code continue [[here|Building-LX-from-source###The next times you want to build, you only need to do the following]].
 
 ### Install the Build Packages
 
@@ -79,20 +85,21 @@ cd ~/android/system/vendor/cm
 ```
 _Setup the environment & prepare the device-specific code._
 
- If you wish to build for another device change the codename references from ``smultron`` to your codename of choice.
 ```
 cd ~/android/system
 . build/envsetup.sh
 breakfast smultron
 ```
+**NOTE:** If you wish to build for another device change the codename references from ``smultron`` to your codename of choice (i.e. ``breakfast anzu`` for the Xperia Arc/Arc S).
+
 _Build the ROM (takes long time)_
 ```
 brunch smultron
 ```
-If the build finishes successfully, you will find the build here (change DATE into the date):
-~/android/system/out/target/product/smultron/cm-11.0-DATE-UNOFFICIAL-smultron.zip
+If the build finishes successfully, you will find the build here (with DATE being the current date):
+~/android/system/out/target/product/smultron/cm-11-DATE-UNOFFICIAL-LegacyXperia-smultron.zip
 
-### The next times you want to build, you only need to do the following:
+### The next times you want to build, you only need to do the following
 
 _Sync the repositories & make sure you are using the latest local_manifest._
 
@@ -116,13 +123,14 @@ _Build the ROM_
 brunch smultron
 ```
 If the build finishes successfully, you will find the build here (change DATE into the date):
-~/android/system/out/target/product/smultron/cm-11.0-DATE-UNOFFICIAL-smultron.zip
+~/android/system/out/target/product/smultron/cm-11-DATE-UNOFFICIAL-LegacyXperia-smultron.zip
 
-### Steps to build only the kernel:
+### Steps to build only the kernel
 
 _Sync the repositories._
 ```
 cd ~/android/system/
+curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/semc.xml > ~/android/system/.repo/local_manifests/semc.xml
 repo sync
 ```
 
