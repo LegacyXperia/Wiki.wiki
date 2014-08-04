@@ -57,6 +57,7 @@ cd ~/android/system/
 repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0
 ```
 ### Get the required local manifest
+
 ```
 mkdir -p ~/android/system/.repo/local_manifests
 curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/semc.xml > ~/android/system/.repo/local_manifests/semc.xml
@@ -77,6 +78,8 @@ cd ~/android/system/vendor/cm
 ./get-prebuilts
 ```
 _Setup the environment & prepare the device-specific code._
+
+ If you wish to build for another device change the codename references from ``smultron`` to your codename of choice.
 ```
 cd ~/android/system
 . build/envsetup.sh
