@@ -10,7 +10,7 @@
   You cannot run a kernel from an older build. You must flash the kernel every time you flash a new ROM.
 
 ### No Playstore
-- flash minimal version GApps here: http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857
+- flash minimal version GApps [here](http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857)
 
 ### High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
@@ -34,7 +34,7 @@ The following two links can help you find the source of your battery problems:
 ### Running out of data / internal storage full
 - use **Settings > Apps** to move apps to the SD card
 - use the Link2sd app to move more files to SD
-- experiment with int2ext and related scripts: http://forum.xda-developers.com/showthread.php?t=1716124
+- experiment with int2ext and related scripts [here](http://forum.xda-developers.com/showthread.php?t=1716124) 
 
 ### Some games just display a blank screen
 - try adding this line to build.prop:
@@ -43,6 +43,6 @@ The following two links can help you find the source of your battery problems:
 
 ### Headset does not work properly
 - test the headset with some other newer devices
-  - if its working properly then this article will explain: http://en.wikipedia.org/wiki/Phone_connector_(audio)#TRRS_standards
+  - if its working properly then this [article](http://en.wikipedia.org/wiki/Phone_connector_(audio)#TRRS_standards) will explain 
     - solutions: get a OMTP CTIA converter cable or self rewiring on audio jack (exchange wire between mic and ground) or get a OMTP connector standard headset. 
   - if its still not working properly, your headset might be broken.
