@@ -52,7 +52,6 @@ A: See here  https://github.com/M66B/cm-xtended/wiki/How-to-fix-wrong-Google-app
 Q: How to set minimum **auto brightness** values?  
 A: Settings / Display & lights / Brightness /  
 - select Auto then parameters icon on the right  
-- Brightness adjustment: set to maximum  
 - Check Adjust to sunrise and sunset  
 - Adjustment sensibility: Very high  
 
