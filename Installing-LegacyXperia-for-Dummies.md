@@ -96,12 +96,12 @@ If you're not sure, start with 10.2.
 ## Download the ROM
 1. Go to the LX Project page: http://legacyxperia.github.io
 1. Click on the Download link
-1. Choose a version
-1. Download the GApps file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package). Download from here: http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857
 1. Click on your phone's codename
-1. Nightlies/Release doesn't really make sense today. Go to the newer one.
+1. Choose an Android version
+1. Pick the newest build for your desired Android version. _Nightlies/Release doesn't really make sense today. Go to the newer one. The date is within the file's name._
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
 1. Open the ROM .zip and extract the kernel (boot.img) to your PC
+1. Download the GApps Minimal file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package). Download from [XDA-Developers](http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857)
 1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 
 ## Save all your Data
@@ -114,10 +114,10 @@ Personally, I don't do that. I like to start from scratch, and install everythin
 ## KitKat: Reset the Internal Storage Partitions
 This step is only needed when you flash KitKat for the first time.  
 
-Follow these instructions [How to Go Back to Stock](How to Go Back to Stock)  
-to install a stock ICS .587 image on your phone.
+Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
+1. Make sure USB-Debugging is enabled
 1. Connect the phone in fastboot mode  
   1. Shut down the phone
   1. Press and hold the fastboot button (**Menu** or **Vol-Up**)
@@ -133,8 +133,8 @@ to install a stock ICS .587 image on your phone.
 1. Enter ``fastboot flash boot boot.img``  
    Flashing the kernel takes a few seconds.
 1. Enter ``fastboot reboot``
-1. When the boot image appears, press **Vol-Down** every second.  
-   The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
+1. When the boot image appears, press **Vol-Down** or **Back** every second.  
+   The LED turns purple and you enter the CWM ClockWorkMod Recovery tool.  
 
 If the phone is not booting at all
   1. Reboot to bootloader again
