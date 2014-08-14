@@ -117,7 +117,7 @@ This step is only needed when you flash KitKat for the first time.
 Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
-1. Make sure USB-Debugging is enabled
+1. Make sure Android-/USB-Debugging is enabled
 1. Connect the phone in fastboot mode  
   1. Shut down the phone
   1. Press and hold the fastboot button (**Menu** or **Vol-Up**)
@@ -134,7 +134,7 @@ Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to
    Flashing the kernel takes a few seconds.
 1. Enter ``fastboot reboot``
 1. When the boot image appears, press **Vol-Down** or **Back** every second.  
-   The LED turns purple and you enter the CWM ClockWorkMod Recovery tool.  
+   The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
 
 If the phone is not booting at all
   1. Reboot to bootloader again
