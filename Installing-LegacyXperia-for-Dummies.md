@@ -95,13 +95,15 @@ If you're not sure, start with 10.2.
 
 ## Download the ROM
 1. Go to the LX Project page: http://legacyxperia.github.io
-1. Click on the Download link
+1. Clicking on "Downloads" will take you to the BasketBuild download page
 1. Click on your phone's codename
 1. Choose an Android version
 1. Pick the newest build for your desired Android version. _Nightlies/Release doesn't really make sense today. Go to the newer one. The date is within the file's name._
 1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
 1. Open the ROM .zip and extract the kernel (boot.img) to your PC
-1. Download the GApps Minimal file (this is Google apps like the Play store. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Every LX version needs its own GApps package). Download from [XDA-Developers](http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857)
+1. Download the Google Apps, also know as GApps (this is Google apps like the Play store).
+ * For CM10.1 and CM10.2: The respective GApps files have been added to the BasketBuild download page and can be found inside the gapps folder. 
+ * For CM11: Get GApps Minimal. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Download from [XDA-Developers](http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857)
 1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 
 ## Save all your Data
