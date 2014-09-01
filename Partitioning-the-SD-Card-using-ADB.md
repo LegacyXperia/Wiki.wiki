@@ -213,4 +213,4 @@ Success!
 
 ## Credits
 
-Thanks to Taylor Wimberly at www.androidandme.com for the original guide, I kindly borrowed without his permission. I was for a good cause however.
+Thanks to Taylor Wimberly at www.androidandme.com for the original guide, I kindly borrowed without his permission. It was for a good cause however.
