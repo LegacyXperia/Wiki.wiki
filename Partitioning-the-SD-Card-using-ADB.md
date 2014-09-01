@@ -210,3 +210,7 @@ Number  Start   End     Size    Type     File system     Flags
 Now you can ``exit`` and reboot your phone.
 
 Success!
+
+## Credits
+
+Thanks to Taylor Wimberly at www.androidandme.com for the original guide, I kindly borrowed without his permission. I was for a good cause however.
