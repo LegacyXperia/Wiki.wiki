@@ -18,6 +18,7 @@ How to report problems: [[Reporting Problems|Reporting Problems]]
 _The following guides are intended for devs and advanced users only!_
 
 How to build LX from source: [[Building LX from source|Building LX from source]]
+How to partition your SD Card using ADB: [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]]
 
 ## Background Info
 About the next big step [[What is ION?|What is ION?]]  
