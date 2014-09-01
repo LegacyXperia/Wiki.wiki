@@ -20,7 +20,7 @@ By partitioning your SD Card and installing a "linking" App such as Mounts2SD, L
 
 * Cyanogen Recovery Image v1.4 or greater  
 * Phone with SD-Card inserted  
-* ADB Drivers (These come bundled in the Android SDK) See the [[Installing LX|Installing-LegacyXperia-for-Dummies#unlock-the-bootloader-install-sdk]] guide.
+* ADB and ADB Drivers (These come bundled in the Android SDK) See the [[Installing LX|Installing-LegacyXperia-for-Dummies#unlock-the-bootloader-install-sdk]] guide.
 
 #### Preparation
 
