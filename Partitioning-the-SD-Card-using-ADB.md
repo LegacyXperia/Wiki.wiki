@@ -47,7 +47,7 @@ Once in the recovery type the following to start the shell:
 ```
 adb shell
 ```
-_Your screen should look like this_
+_Your screen should look something like this (Obviously the path may be different)_
 ```
 D:\Xperia Arc S\Tools\adb_fastboot\adb shell
 /# _
