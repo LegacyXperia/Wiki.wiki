@@ -1,7 +1,5 @@
 ## Introduction
 
-_"The only difference between a less experienced user and an advanced one is the ability to successfully use the internet to solve problems."_ 
-
 The following guide is a compilation of the necessary steps needed to set up the build environment and compile CyanogenMod 11 for the Sony Ericsson Xperia 2011 Smartphone line.
 
 > The following posts/guides were used:
@@ -45,6 +43,8 @@ sudo apt-get install lzop
 ```
 
 The ``sudo`` upfront means that you are going to be running the command as "superuser" or admin.
+
+**NOTE:** If the _Java 1.6 packages_ ``openjdk-6-jdk``and ``openjdk-6-jre`` fail to download you will have to grab them from another software repository. This issue is quite common and you will find many posts about how to slove this on the internet. Just make sure you install OpenJDK 6 and not Sun Java 6.
 
 ### Create the directories
 You will need to set up some directories in your build environment.
@@ -147,3 +147,26 @@ make -j4 bootimage
 
 If the build finishes successfully, you will find the boot image here:
 ~/android/system/out/target/product/smultron/boot.img
+
+## Help \& Troubleshooting
+
+### Cherry-Pick failed
+
+If you get a error like the following one while syncing
+```
+1  Applying change number 66213 ...
+2  --> Subject: "libstagefright: Allow using camera recording buffer as input for encoder"
+3  --> Project path: frameworks/av
+4  --> Change number: 66213 (Patch Set 3)
+5  --> Author: ZoliN <zltnngy@gmail.com> 2014-06-01 20:03:15
+6  --> Committer: Michael Bestas <mikeioannina@gmail.com> 2014-09-10 22:04:53
+7  From git://github.com/CyanogenMod/android_frameworks_av
+8  * branch refs/changes/13/66213/3 -> FETCH_HEAD
+9  error: 'cherry-pick' is not possible because you have unmerged files.
+10  hint: Fix them up in the work tree,
+11 hint: and then use 'git add/rm <file>' as
+12 hint: appropriate to mark resolution and make a commit,
+13 hint: or use 'git commit -a'.
+14 fatal: cherry-pick failed
+```
+Check the path displayed in the ``Project path`` line (line 3) and delete that folder. In this case we want to delete the ``/android/system/frameworks/av`` folder.
