@@ -1,7 +1,39 @@
-BT Stack:
-Your choice of Bluetooth stack will affect which FM apps can work. For the stock FM app I believe you have to run the Broadcom proprietary BT stack. For the CM FM app you must run the open source Bluez BT stack.
-
-My FM app can work like the CM app when BT is on, using the Bluez stack that supports hcitool or direct BT sockets via a daemon. When BT is off my app can write directly to the HCI UART for Broadcom devices. This allows it to work on devices with the proprietary stack, or with BT off.
-
-
-Any way to implement this in FM driver of LegacyXperia?
+-Feel free to modify *this* page
+-  
+-Click the **Edit Page** button.
+-
+-This is test #1
+-
+-### Chapter level 3
+-
+-Empty line for paragraphs
+-
+-Two blanks after line for simple line breaks  
+-(this is not a new para)
+-
+-bulleted list:
+-- no
+-- order
+-  - here
+-    - foo
+-
+-1. ordered
+-1. yah
+-  1. subordinate
+-  1. yahyah
+-1. level 1
+-
+-```
+-a code block 
+-is it using three backticks
+-four spaces no work
+-```
+-
+-An inline ``code block`` with two ticks
+-
+->BACKGROUND INFO  
+-> a blockquote  
+-> if I ever need one
+-
+-Link style [linktext](Playground)  does not work on the Home page.  
+-Link style [[linktext|Playground]] does
