@@ -152,7 +152,7 @@ mkpartfs primary linux-swap 7820 7948
 #### Step 6
 
 Check if everything went well. Type ``print`` again and you should see your newly created partitions.
-Typing ``exit`` will return you to the shell. If you don't wish to continue with the optional filesystem upgrade you can now reboot your phone.
+Typing ``quit`` will return you to the shell. If you don't wish to continue with the optional filesystem upgrade you can now reboot your phone.
 
 Your partitions are ready to be used with any sd-ext linking App. Remember that ext2,ext3 and ext4 partitions are "invisible" to Windows, so you only will see the fat32 partition when you plug in your phone. In my case Windows will tell me it's 7GB in size because the other 1GB belongs to ext4.
 
@@ -179,7 +179,7 @@ e2fsck -fpDC0 /dev/block/mmcblk0p2
 
 Check your work. From the shell open parted again and use the ``print`` command to list your SD Card details. Type:
 ```
-parted
+parted /dev/block/mmcblk0
 ```
 then
 ```
@@ -207,7 +207,7 @@ Number  Start   End     Size    Type     File system     Flags
 
 (parted) _
 ```
-Now you can ``exit`` and reboot your phone.
+Now you can ``quit`` and reboot your phone.
 
 Success!
 
