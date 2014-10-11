@@ -170,7 +170,7 @@ to upgrade to ext4 type this:
 ```
 tune2fs -O extents,uninit_bg,dir_index /dev/block/mmcblk0p2
 ```
-Just to make sure run ``e2fschk`` to make sure the filesystem was upgraded and is without errors. Type the following:
+Just to make sure run ``e2fsck`` to make sure the filesystem was upgraded and is without errors. Type the following:
 ```
 e2fsck -fpDC0 /dev/block/mmcblk0p2
 ```
