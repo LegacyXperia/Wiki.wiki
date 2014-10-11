@@ -10,10 +10,6 @@ A: See Working/not working on the LX project page http://legacyxperia.github.io
 Q: Where are **Developer settings** / **Performance settings**?
 A: Go to System settings > About phone. Tap Build number 7 times, you will get a message that the development settings are enabled
 
-Q: Why is **720p HD recording** disabled?  
-A1: The frame rate of 720p video recording is too low to be practically usable in JB+ roms  
-A2: Disabling 720p results in 22MB more memory on devices that really can use it
-
 Q: To **wipe** or not to wipe?  
 A: See here https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe  
 Summarized: never wipe, only when you have problems or coming from a ROM with another base (not CyanogenMod) and **never wipe system**.
@@ -21,9 +17,6 @@ Summarized: never wipe, only when you have problems or coming from a ROM with an
 Q: Can I use **another kernel** instead of the one included in the zip?  
 A1: No. Only use the included kernel for 100% compatibility, bug reports with non-standard kernel will be ignored.  
 A2: See here https://plus.google.com/+SteveKondik/posts/S1c2HQJPhJU
-
-Q: Can I safely use the "lite" version of **GApps** in download directory?  
-A: Yes, the only difference is that Gmail, Google launcher, Hangouts & Google+ apps are removed and CMWallpapers are moved to /data/app.
 
 Q: Where can I find the settings for **MTP/Mass storage mode**?  
 A: Go to **Settings > Storage > open Options Menu > USB computer connection.
