@@ -10,7 +10,7 @@
   You cannot run a kernel from an older build. You must flash the kernel every time you flash a new ROM.
 
 ### No Playstore
-- flash minimal version GApps [here](http://forum.xda-developers.com/google-nexus-5/themes-apps/standard-minimal-gapps-t2012857)
+- flash minimal version of from GApps [here](http://forum.xda-developers.com/showthread.php?p=53319258). Do NOT flash "Minimal X" GApps.
 
 ### High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
