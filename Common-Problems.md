@@ -15,7 +15,8 @@
 ### High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
 - WiFi  
-  Try **Settings > Wifi > Advanced > Keep Wifi on during sleep : never**
+  - Try **Settings > Wifi > Advanced > Keep Wifi on during sleep : never**  
+  - Some WiFi-routers are poorly optimized for mobile devices and send wake-up requests all the time, leading to high awake times and therefore high battery drain.
 - GPS  
   Better do **not** turn off GPS manually; or reboot after turning off. It works better if GPS turns itself off when no app uses it.
 - Bluetooth
