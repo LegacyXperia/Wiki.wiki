@@ -45,5 +45,9 @@ The following two links can help you find the source of your battery problems:
 ### Headset does not work properly
 - test the headset with some other newer devices
   - if its working properly then this [article](http://en.wikipedia.org/wiki/Phone_connector_(audio)#TRRS_standards) will explain 
-    - solutions: get a OMTP CTIA converter cable or self rewiring on audio jack (exchange wire between mic and ground) or get a OMTP connector standard headset. 
+    - solutions: get a OMTP CTIA converter cable or self rewiring on audio jack (exchange wire between mic and ground) or get a OMTP standard connector headset. 
+    - convert your CTIA standard headset to a normal earphone (no microphone function, so does the button) with only 1cm copper wire, tutorial to be coming up soon[xange].
   - if its still not working properly, your headset might be broken.
+
+### Boot Time so long~~ and if that's annoying you.
+- one and the only one solution: DO NOT reboot your phone.
