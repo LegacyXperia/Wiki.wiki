@@ -16,7 +16,7 @@ If you have issues with the builds, you can report them in the bug tracker so we
 1. Don't report issues if you have flashed any mod or use any script.
 1. Don't report issues if you don't have the needed logs.
 
-CM11.0 is a work in progress. Looking at the wrong things cost precious time.
+LegacyXperia is a work in progress. Looking at the wrong things cost precious time.
 
 If you create a new issue, always include:
 - CyanogenMod version
