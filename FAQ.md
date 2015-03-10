@@ -28,12 +28,8 @@ A2: I compared the output of different Android versions, and found only small di
 Q: Why is **ANT+** not working?  
 A: ANT+ developers do not support our wifi chip (wl1271) beyond JB 4.1. ANT+ will never work except if we write the needed source code changes from scratch.
 
-Q: I tried flashing **Walkman Mod/Bravia engine/Xloud/**etc... but it's not working properly, what should I do?
+Q: I tried flashing **Walkman Mod/Bravia engine/Xloud/**etc... but it's not working properly, what should I do?  
 A: External mods are not supported by LegacyXperia. If you use such mods, this is not the right thread to ask for help, better ask in the original mod thread.
-
-Q: How to fix **Status 7 Error** when flashing the ROM?  
-A: You should never format your /system partition, updater script in the zip has the right commands to automatically format /system.  
-See here http://www.androidgadgematic.com/2012/12/fix-custom-rom-installation-status-7.html
 
 Q: How to **force a reboot** when the device is unresponsive/stuck?  
 A: Press home and power button together -> the phone will do a hard reboot. Warning: Use this feature only when necessary, it can cause data corruption because the reboot is forced.
@@ -42,7 +38,7 @@ Q: I installed **wrong Google apps**, how can I repair this?
 A: See here  https://github.com/M66B/cm-xtended/wiki/How-to-fix-wrong-Google-apps  
    Use only the recommended GApps from the OP of development thread.
 
-Q: How to set minimum **auto brightness** values?  
+Q: How to set minimum **auto brightness** values? (cm-10.1/10.2/11.0)  
 A: Settings / Display & lights / Brightness /  
 - select Auto then parameters icon on the right  
 - Check Adjust to sunrise and sunset  
