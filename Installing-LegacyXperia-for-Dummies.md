@@ -31,13 +31,14 @@ Only if you have one of the following phones:
 * Xperia Mini [Smultron]
 * Xperia Mini Pro [Mango]
 * Xperia Neo [Hallon]
+* Xperia Neo L [Phoenix]
 * Xperia Neo V [Haida]
+* Xperia Play [Zeus]
 * Xperia Pro [Iyokan]
 * Xperia Ray [Urushi]
 * Live with Walkman [Coconut]
 
 If your phone is not on the list, you can NOT install LX.  
-That goes for Xperia PLAY [Zeus] and Xperia Neo L [Phoenix], too. These are 2011 devices, but different from the others.
 
 Remember the [codename] for your phone !
 
