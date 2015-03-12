@@ -50,7 +50,7 @@ _Additionally to report battery problems_
 
 
 
-If you had a kernel crash (reboot), try to capture the log in recovery before starting Android again: ``adb shell cat /proc/last_kmsg``
+If you had a kernel crash (reboot), try to capture the log in recovery before starting Android again: ``adb shell cat /proc/last_kmsg``  
 If you have network issues, you need to provide the radio log along with the android log
 
 If you want to get the logs on your device, open a terminal, type the ``su`` command and:
