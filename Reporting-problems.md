@@ -1,5 +1,3 @@
-#### (Copied from Mike's Q&A Thread)
-
 ### Some Rules:
 1. You **always** have to flash the kernel accompanying every build.
 2. **Always** follow rule #1
@@ -19,7 +17,7 @@ If you have issues with the builds, you can report them in the bug tracker so we
 LegacyXperia is a work in progress. Looking at the wrong things cost precious time.
 
 If you create a new issue, always include:
-- CyanogenMod version
+- Android version
 - The release date
 - A detailed description of the problem
 - The device name
@@ -43,18 +41,20 @@ _Additionally to report battery problems_
 * Android log: ``adb logcat -d`` or use an app like [[CatLog|https://play.google.com/store/apps/details?id=com.nolanlawson.logcat]]
 * Last kernel log: ``adb shell su -c 'cat /proc/last_kmsg'`` (see also the remark below)
 * Current kernel log: ``adb shell su -c 'dmesg'`` or use an app like [[dmesgLog|https://play.google.com/store/apps/details?id=t0mm13b.dmesglog]]
+* Radio log: ``adb logcat -b radio`` 
 * All-in-one solution, via opensource app, which support Kernel logs (dmsg), Last kernel log (last_kmsg)
   and Android log (Logcat) [SysLog app](https://play.google.com/store/apps/details?id=com.tortel.syslog)
 * Battery usage: BetterBatteryStats: Menu > Dump to File
-* Paste the logs on [[pastebin|http://pastebin.com/]] or a similar service, like [[gist|https://gist.github.com/]]
+* Paste the logs on [[pastebin|http://pastebin.com/]] or a similar service, like [[gist|https://gist.github.com/]]. If the logs are provided as a zip file or can't be viewed live on the internet, the bug report will be closed as invalid.
 * Create/update an issue on the [[bug tracker|https://github.com/LegacyXperia/local_manifests/issues?state=open]] and provide the link to the pasted log
 
 
 
-If you had a kernel crash (reboot), try to capture the log in recovery before starting Android again: adb shell cat /proc/last_kmsg
+If you had a kernel crash (reboot), try to capture the log in recovery before starting Android again: ``adb shell cat /proc/last_kmsg``
+If you have network issues, you need to provide the radio log along with the android log
 
-If you want to get the logs on your device, open a terminal, type the su command and:
+If you want to get the logs on your device, open a terminal, type the ``su`` command and:
 
-* Android log: logcat -d >/sdcard/logcat.txt
-* Last kernel log: cat /proc/last_kmsg >/sdcard/last_kmsg.txt
-* Current kernel log: dmesg >/sdcard/dmsg.txt
+* Android log: ``logcat -d >/sdcard/logcat.txt``
+* Last kernel log: ``cat /proc/last_kmsg >/sdcard/last_kmsg.txt``
+* Current kernel log: ``dmesg >/sdcard/dmsg.txt``
