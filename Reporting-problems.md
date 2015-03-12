@@ -21,7 +21,7 @@ If you create a new issue, always include:
 - The release date
 - A detailed description of the problem
 - The device name
-- Log files
+- Log files (not zipped and available to read live without downloading them)
 
 Any issue that does not include the above info will be set to invalid and **closed without further notice**.
 
