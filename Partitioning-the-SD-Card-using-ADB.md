@@ -1,11 +1,10 @@
 ## Introduction
 
-There are many ways to partition an SD Card, some prefer to use a program or under Ubuntu using Parted/Gparted. Even CWM includes a tool to do the partitioning. The drawback however is that sometimes programs tend to cause dificulties or require a PC with a card reader, etc.  
-A while back, when I partitioned my SD Card I just did not want to install extra stuff on my PC and when trying the method via CWM the feature itself had problems.
+There are many ways to partition an SD Card, some prefer to use a program or under Ubuntu using Parted/Gparted. Even CWM includes a tool to do the partitioning. The drawback however is that sometimes programs tend to cause dificulties or require a PC with a card reader, etc. A while back, when I partitioned my SD Card I just did not want to install extra stuff on my PC and when trying the method via CWM the feature itself had problems.
 
 ### Why should I partition my SD Card?
 
-CyanogedMod 11 (KitKat) takes away a fairly large amount of internal storage from our phones. Additionally Apps tend to get bigger and are often not movable to the SD Card by normal means. Even if you install the Minimal GApps and some extra ones like Search/GMail and decide to go with some Social Media Apps like Facebook/Messenger/Whatsapp your storage will be pretty much gone.
+CyanogedMod 11 (KitKat) takes away a fairly large amount of internal storage from our phones. Additionally apps tend to get bigger and are often not movable to the SD Card by normal means. Even if you install the Minimal GApps there is not much room left for other applications.
 
 By partitioning your SD Card and installing a "linking" App such as Mounts2SD, Link2SD, etc. you can "cheat" your phone into thinking that a part of your physical SD Card is internal storage.
 
@@ -18,8 +17,8 @@ By partitioning your SD Card and installing a "linking" App such as Mounts2SD, L
 
 ### What you will need
 
-* Cyanogen Recovery Image v1.4 or greater  
-* Phone with SD-Card inserted  
+* Custom recovery with ``parted`` and ``mkfs`` (included in LegacyXperia Kernel)  
+* Phone with SD Card inserted  
 * ADB and ADB Drivers (These come bundled in the Android SDK) See the [[Installing LX|Installing-LegacyXperia-for-Dummies#unlock-the-bootloader-install-sdk]] guide.
 
 #### Preparation
@@ -56,7 +55,7 @@ D:\Xperia Arc S\Tools\adb_fastboot\adb shell
 
 #### Step 2
 
-Open parted to start the partitioning tool with the following command:
+Open parted to start the partitioning tool by typing the following command into the shell:
 ```
 parted /dev/block/mmcblk0
 ```
@@ -71,11 +70,12 @@ Welcome to GNU Parted! Type 'help' to view a list of commands.
 
 #### Step 3
 
-Display the SD Card information. Command:
+Display the SD Card information. Shell Command:
 ```
 print
 ```
 _Your screen should look like this_
+
 ```
 /# parted /dev/block/mmcblk0
 GNU Parted 1.8.8.1.179-aef3
@@ -90,6 +90,17 @@ Sector size (logical/physical): 512B/512B
 Partition Table: msdos
 
 Number  Start   End     Size    Type     File system     Flags
+ 1      512B    7948MB  7948MB  primary  fat32           lba
+
+(parted) _
+```
+
+**IMPORTANT:** Write down the exact number of the size of your SD Card. Mine is 7948MB.
+
+**NOTE:** If you come across a SD Card that is already partitioned it should look something like this:
+
+```
+Number  Start   End     Size    Type     File system     Flags
  1      512B    6796MB  6796MB  primary  fat32           lba
  2      6796MB  7820MB  1024MB  primary  ext2
  3      7820MB  7948MB  128MB   primary  linux-swap(v1)
@@ -97,15 +108,6 @@ Number  Start   End     Size    Type     File system     Flags
 (parted) _
 ```
 
-**IMPORTANT:** Write down the exact number of the size of your SD Card. Mine is 7948MB.
-
-**NOTE:** Above is the output for my own SD Card which is already partitioned, your output will most likely look something like this:
-```
-Number  Start   End     Size    Type     File system     Flags
- 1      512B    7948MB  7948MB  primary  fat32           lba
-
-(parted) _
-```
 **NOTE2:** If your SD Card is blank you can skip to [[Step 5|Partitioning-the-SD-Card-using-ADB#Step-5]]
 
 #### Step 4
@@ -154,13 +156,17 @@ mkpartfs primary linux-swap 7820 7948
 Check if everything went well. Type ``print`` again and you should see your newly created partitions.
 Typing ``quit`` will return you to the shell. If you don't wish to continue with the optional filesystem upgrade you can now reboot your phone.
 
-Your partitions are ready to be used with any sd-ext linking App. Remember that ext2,ext3 and ext4 partitions are "invisible" to Windows, so you only will see the fat32 partition when you plug in your phone. In my case Windows will tell me it's 7GB in size because the other 1GB belongs to ext4.
+Your partitions are ready to be used with any sd-ext linking App. Remember that ext2,ext3, ext4 and f2fs partitions are "invisible" to Windows, so you only will see the fat32 partition when you plug in your phone. In my case Windows will tell me it's 7GB in size because the other 1GB belongs to ext2.
 
 Enjoy!
 
-#### Step 7 (Optional)
+## Upgrading the ext2 filesystem (Optional)
 
-To upgrade your ext2 partition to an ext3 and ext4 filesystem you will use the ``tune2fs`` command. Remember to type this command into the **shell** (``/# _``) NOT into the **parted** tool. 
+You can further upgrade your filesystem either to ext3/ext4 or f2fs. Which one you choose is up to you. Migrating from ext4 to f2fs by following the [[instructions|Partitioning-the-SD-Card-using-ADB#Upgrade-ext2-to-f2fs]] for ext2 to f2fs should be also possible. (Untested)
+
+#### Upgrade ext2 to ext4
+
+To upgrade your ext2 partition to an ext3 and ext4 filesystem you will use the ``tune2fs`` command. Remember to type this command into the **shell** (``/# _``) via **ADB** and NOT into the **parted** tool. 
 
 The command to upgrade to ext3 looks as follows:
 ```
@@ -175,9 +181,9 @@ Just to make sure run ``e2fsck`` to make sure the filesystem was upgraded and is
 e2fsck -fpDC0 /dev/block/mmcblk0p2
 ```
 
-#### Step 8 (Optional)
+**Check your work**
 
-Check your work. From the shell open parted again and use the ``print`` command to list your SD Card details. Type:
+From the shell open parted again and use the ``print`` command to list your SD Card details. Type:
 ```
 parted /dev/block/mmcblk0
 ```
@@ -208,6 +214,18 @@ Number  Start   End     Size    Type     File system     Flags
 (parted) _
 ```
 Now you can ``quit`` and reboot your phone.
+
+Success!
+
+### Upgrade ext2 to f2fs
+
+As an alternative you can create a f2fs partition by formatting the created ext2 filesystem to f2fs. To do this you simply need to open a **shell** via **ADB** and type:
+
+```
+mkfs.f2fs /dev/block/mmcblk0p2
+```
+
+Wait for it to finish, type ``quit`` and reboot your phone.
 
 Success!
 
