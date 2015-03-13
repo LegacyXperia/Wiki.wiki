@@ -57,3 +57,11 @@ Q: What **scheduler** and **governor** should I use?
 A: There is no best/right scheduler/governor. They all have their strengths and weaknesses. 
    A good article to help you find the most suitable combination of both can be found here: http://forum.xda-developers.com/galaxy-s2/general/ref-kernel-governors-modules-o-t1369817
 
+Q: How do I enable the navigation keys (Android softkeys)?  
+A: Go to the ~/system/ folder with any file manager and find the build.prop file. Add this line:  
+   ```
+   qemu.hw.mainkeys=0
+   ```
+   Save and reboot your device.
+
+
