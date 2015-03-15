@@ -149,7 +149,7 @@ mkpartfs primary ext2 6796 7820
 mkpartfs primary linux-swap 7820 7948
 ```
 
-**NOTE:** The start at **512B** for my fat32 partition was set automatically by parted.
+**NOTE:** The order in which you type the commants is important! First create the fat32 - partition then ext2 and finally linux-swap.
 
 #### Step 6
 
