@@ -72,10 +72,13 @@ _Download the source code_
 ```
 repo sync
 ```
+_Setup the build environment_
+```
+. build/envsetup.sh
+```
 _Download some commits from CyanogenMod gerrit which are not accepted yet_
 ```
-curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/updates.sh > ~/android/system/updates.sh
-chmod a+x updates.sh
+ln -s vendor/extra/updates.sh updates.sh
 ./updates.sh
 ```
 _Get the prebuilts_
@@ -108,15 +111,13 @@ cd ~/android/system/
 curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/semc.xml > ~/android/system/.repo/local_manifests/semc.xml
 repo sync
 ```
-_Download some commits from CyanogenMod gerrit which are not accepted yet_
-```
-curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/updates.sh > ~/android/system/updates.sh
-chmod a+x updates.sh
-./updates.sh
-```
 _Setup the environment_
 ```
 . build/envsetup.sh
+```
+_Download some commits from CyanogenMod gerrit which are not accepted yet_
+```
+./updates.sh
 ```
 _Build the ROM_
 ```
@@ -133,12 +134,14 @@ cd ~/android/system/
 curl https://raw.githubusercontent.com/LegacyXperia/local_manifests/cm-11.0/semc.xml > ~/android/system/.repo/local_manifests/semc.xml
 repo sync
 ```
-
 _Setup the environment_
 ```
 . build/envsetup.sh
 ```
-
+_Download some commits from CyanogenMod gerrit which are not accepted yet_
+```
+./updates.sh
+```
 _Build the kernel_
 ```
 breakfast smultron
