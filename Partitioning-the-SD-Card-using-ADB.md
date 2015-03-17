@@ -67,7 +67,7 @@ Using /dev/block/mmcblk0
 Welcome to GNU Parted! Type 'help' to view a list of commands.
 (parted) _
 ```
-
+**NOTE:** Indepth information about parted can be found [[here|http://www.gnu.org/software/parted/manual/parted.html]].
 #### Step 3
 
 Display the SD Card information. Shell Command:
@@ -97,7 +97,9 @@ Number  Start   End     Size    Type     File system     Flags
 
 **IMPORTANT:** Write down the exact number of the size of your SD Card. Mine is 7948MB.
 
-**NOTE:** If you come across a SD Card that is already partitioned it should look something like this:
+**NOTE:** On bigger SD Cards you can use the command ``unit MiB`` to display everything in MB rather than GB.
+
+**NOTE2:** If you come across a SD Card that is already partitioned it should look something like this:
 
 ```
 Number  Start   End     Size    Type     File system     Flags
@@ -108,7 +110,7 @@ Number  Start   End     Size    Type     File system     Flags
 (parted) _
 ```
 
-**NOTE2:** If your SD Card is blank you can skip to [[Step 5|Partitioning-the-SD-Card-using-ADB#Step-5]]
+**NOTE3:** If your SD Card is blank you can skip to [[Step 5|Partitioning-the-SD-Card-using-ADB#Step-5]]
 
 #### Step 4
 
