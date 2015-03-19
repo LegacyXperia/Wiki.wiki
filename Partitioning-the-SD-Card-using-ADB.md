@@ -224,7 +224,7 @@ Success!
 As an alternative you can create a f2fs partition by formatting the created ext2 filesystem to f2fs. To do this you simply need to open a **shell** via **ADB** and type:
 
 ```
-mkfs.f2fs /dev/block/mmcblk0p2
+mkfs.f2fs -l f2fs /dev/block/mmcblk0p2
 ```
 
 Wait for it to finish, type ``quit`` and reboot your phone.
