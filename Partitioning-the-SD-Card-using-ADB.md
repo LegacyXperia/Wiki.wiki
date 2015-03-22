@@ -4,9 +4,9 @@ There are many ways to partition an SD Card, some prefer to use a program or und
 
 ### Why should I partition my SD Card?
 
-CyanogedMod 11 (KitKat) takes away a fairly large amount of internal storage from our phones. Additionally apps tend to get bigger and are often not movable to the SD Card by normal means. Even if you install the Minimal GApps there is not much room left for other applications.
+CyanogedMod 11 (KitKat) and newer Android versions and derivates (AOSP 5.x and CyanogenMod 12 (Lollipop)) take away a fairly large amount of internal storage from our phones. Additionally apps tend to get bigger and are often not movable to the SD Card by normal means. To overcome this limitation there are ways to expand the internal phone storage by assigning part of the SD Card to the phone internal storage partition.
 
-By partitioning your SD Card and installing a "linking" App such as Mounts2SD, Link2SD, etc. you can "cheat" your phone into thinking that a part of your physical SD Card is internal storage.
+For this to work you first will have to create a special partition on your SD Card. How to do it will be explained in this guide. Once that is done you can use an app like link2Sd or Mount2Sd to expand your storage on CyanogenMod 11. AOSP 5.x and CyanogenMod 12 require a partition like this by default and therefore don't require installing any of the previous mentioned apps.
 
 ### What else do I have to know?
 
@@ -27,7 +27,7 @@ On your phone:
 * Enable Android debugging:  **Settings > Developer options > Android debugging**
 * Give root to ADB: **Settings > Developer options > Root access** : apps and adb
 
-On your PC:  
+Under Windows:  
 Open a command prompt and navigate to the folder where **adb.exe** is located. You do this with the following command: 
 ```
 cd <drive letter>:\<path to adb folder>\
@@ -164,7 +164,7 @@ Enjoy!
 
 ## Upgrading the ext2 filesystem (Optional)
 
-You can further upgrade your filesystem either to ext3/ext4 or f2fs. Which one you choose is up to you. Migrating from ext4 to f2fs by following the [[instructions|Partitioning-the-SD-Card-using-ADB#Upgrade-ext2-to-f2fs]] for ext2 to f2fs should be also possible. (Untested)
+You can further upgrade your filesystem either to ext3/ext4 or f2fs. Which one you choose is up to you. Migrating from ext4 to f2fs by following the [[instructions|Partitioning-the-SD-Card-using-ADB#Upgrade-ext2-to-f2fs]] for ext2 to f2fs is also possible.
 
 #### Upgrade ext2 to ext4
 
