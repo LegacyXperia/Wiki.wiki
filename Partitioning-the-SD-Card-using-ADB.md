@@ -227,6 +227,8 @@ As an alternative you can create a f2fs partition by formatting the created ext2
 mkfs.f2fs -l f2fs /dev/block/mmcblk0p2
 ```
 
+Make sure that /system is mounted because the f2fs - tool is located under /system/bin.
+
 Wait for it to finish, type ``quit`` and reboot your phone.
 
 Success!
