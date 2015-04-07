@@ -1,10 +1,10 @@
 ## Table of Contents
 1. [[ Introduction|Building-LX-from-source#1-introduction]]
 1. [[ Prepare the Build Environment|Building-LX-from-source#2-prepare-the-build-environment]]
-1. [[ Building CyanogenMod 11|Building-LX-from-source#building-cyanogenmod-11]]
-1. [[Building CyanogenMod 12.x|Building-LX-from-source]]
-1. [[Building CyanogenMod AOSP 5.x|Building-LX-from-source]]
-1. [[Help & Troubleshooting|Building-LX-from-source#5-help--troubleshooting]]
+1. [[ Building CyanogenMod 11|Building-LX-from-source#3-building-cyanogenmod-11]]
+1. [[Building CyanogenMod 12.x|Building-LX-from-source#4-building-cyanogenmod-12]]
+1. [[Building AOSP 5.x|Building-LX-from-source#5-building-aosp-5-x]]
+1. [[Help & Troubleshooting|Building-LX-from-source#6-help--troubleshooting]]
 
 
 ## 1. Introduction
