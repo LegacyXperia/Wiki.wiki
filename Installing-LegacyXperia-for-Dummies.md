@@ -79,14 +79,18 @@ If you run into problems, you can try
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
+ 
+**comming soon**  
+* LX 12.x based on CM 12.x based on AOSP 5.x (Lollipop)
 
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX 11 has big new features and a lot of changes every day, but still has some problems.  
-LX 10.2 is better as a daily driver (DD) for most people.  
-LX 10.1 may be slightly more reliable or faster than 10.2, for some people.  
-If you're not sure, start with 10.2.
+LX 12.x has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recomended for experienced users.  
+LX 11 is the recomended version to install.   
+LX 10.2 is no longer supported.  
+LX 10.1 is no longer supported. It may be slightly more reliable or faster than 10.2, for some people.  
+If you're not sure, start with 11.
 
 > INFO  
 > AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
