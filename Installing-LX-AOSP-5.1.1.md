@@ -4,7 +4,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
 ### Step 1: Prepare SD Card
  - speed matters, this will hold the /data partition. UHS-1 / Class 10 strongly recommended.
    Note that Class10 cards can still differ a lot.
- - on Windows, use MiniTool partition wizard. On Linux, see *link*
+ - on Windows, use MiniTool partition wizard and an SD card reader (easy). On Linux, see [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]] (not easy)
  - partition 1: FAT32
  - partition 2: ext4 (4GB recommended, will hold all apps and data)
  - both partitions must be primary, and not active
