@@ -49,6 +49,6 @@ Compiling an apk takes too long, you have to turn off the timeout temporarily.
 Add this line to /system/build.prop:  
 dalvik.vm.dex2oat-flags=--no-watch-dog  
 Thanks to bleuxeon  http://forum.xda-developers.com/showpost.php?p=60602549&postcount=299
-
+(Hint: my preferred way to do it is ES File Explorer in root mode. Otherwise, I do adb pull/push via USB)
 - It is very slow. Maybe it is caused by the timeout problem above; maybe your SD card is too slow.  
   In my test with two Rays side by side, LX 5.1.1 is similar to LX11 (LX5.1.1 runs @1.4GHz and LX11 @1.0GHz, so basically LX5.1.1 seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
