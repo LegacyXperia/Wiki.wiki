@@ -5,16 +5,12 @@ If you already know what you're doing, see [LX Installation in a Nutshell](LX In
 The first time, this will take a while, about 2-3 hours.  
 Once you've done that, installing other Android versions is a lot easier.
  
-You need basic skills with Windows XP/7 or Linux.
-
-**Windows 8** can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/  
-**Windows 8.1** Microsoft has released the new update for Sony Driver. Install this to remedy the problem
-http://support.microsoft.com/kb/2917929
-
-OSX doesn't work, but you can run XP in a VM.
+You need basic skills with Windows or Linux.
 
 **IF YOU HAVE QUESTIONS**  
 Go to the right Q&A thread:  
+LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
+LX 12.0: http://forum.xda-developers.com/xperia-mini/help/faq-2011-legacyxperia-discussion-t3053947  
 LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426  
 LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097  
 LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
@@ -41,6 +37,19 @@ Only if you have one of the following phones:
 If your phone is not on the list, you can NOT install LX.  
 
 Remember the [codename] for your phone !
+
+### Do you have a PC with a supported OS?
+
+Linux works (when in doubt, Ubuntu LTS is the best tested).
+
+Windows XP, Vista, 7 works.
+
+Windows 8 can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/
+  
+Windows 8.1 Microsoft has released the new update for Sony Driver. Install this to remedy the problem
+http://support.microsoft.com/kb/2917929
+
+OSX doesn't work, but you can run another OS in a VM.
 
 ### Do you WANT to install LX?
 If you value trouble-free reliability over everything else, better stay with stock Android.  
@@ -76,26 +85,25 @@ If you run into problems, you can try
 
 
 ## Choose your weapon
+* LX 5.1.1 based on AOSP 5.1.1 (Lollipop, plain AOSP without CyanogenMod)
+* LX 12.0 based on CM 12.0 based on AOSP 5.0 (Lollipop)
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
  
-**comming soon**  
-* LX 12.x based on CM 12.x based on AOSP 5.x (Lollipop)
-
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX 12.x has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recomended for experienced users.  
+LX based on Lollipop has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recomended for experienced users. LX12.0 is currently slow.  
 LX 11 is the recomended version to install.   
 LX 10.2 is no longer supported.  
-LX 10.1 is no longer supported. It may be slightly more reliable or faster than 10.2, for some people.  
+LX 10.1 is no longer supported.
 If you're not sure, start with 11.
 
 > INFO  
 > AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
 > CM (www.CyanogenMod.org) builds on top of AOSP, adds features and supports more phones.  
-> LX builds on top of CM, to support the 2011 Xperias (CM support for our phones ends with v4.1).  
+> LX builds on top of CM, to support the 2011 Xperias (official CM support for our phones ends with v4.1).  
 
 
 ## Download the ROM
@@ -117,6 +125,9 @@ Save everything you will still need, like pictures, local contacts and local doc
 
 To store app settings like game progress, use a backup tool. Titanium Backup is an XDA favorite.  
 Personally, I don't do that. I like to start from scratch, and install everything from the Play store; my data is on Dropbox and Google.
+
+## Lollipop: Prepare an SD card with 2 partitions.  
+See [[Installing LX AOSP 5.1.1|Installing LX AOSP 5.1.1]]
 
 ## KitKat: Reset the Internal Storage Partitions
 This step is only needed when you flash KitKat for the first time.  
