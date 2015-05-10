@@ -1,17 +1,8 @@
 This is the short version. If you're new to custom ROMs, see [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
-## Jellybean
+## Lollipop
+see [[Installing LX AOSP 5.1.1|Installing LX AOSP 5.1.1]]
 
-- backup
-- get ROM and matching GApps here: http://legacyxperia.github.io
-- extract kernel (boot.img) from ROM archive
-- copy ROM and GApps to SD
-- flash kernel with fastboot (not inside CWM)
-- if you come from a different ROM: wipe Cache + Dalvik cache + Data  
-  This is usually not needed when you already run a LegacyXperia ROM.  
-  See here for more details: https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
-- flash ROM
-- flash GApps
 
 ## KitKat
 
@@ -52,4 +43,17 @@ More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&
 
 If you want to try out ART (you don't want it on a daily driver), switch _before_ you install GApps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boot.
 
-New to LX?  Check [[Basic Setup|https://github.com/LegacyXperia/Wiki/wiki/Installing-LegacyXperia-for-Dummies#basic-setup]]
+
+## Jellybean
+
+- backup
+- get ROM and matching GApps here: http://legacyxperia.github.io
+- extract kernel (boot.img) from ROM archive
+- copy ROM and GApps to SD
+- flash kernel with fastboot (not inside CWM)
+- if you come from a different ROM: wipe Cache + Dalvik cache + Data  
+  This is usually not needed when you already run a LegacyXperia ROM.  
+  See here for more details: https://github.com/M66B/cm-xtended/wiki/To-wipe-or-not-to-wipe
+- flash ROM
+- flash GApps
+
