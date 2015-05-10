@@ -2,7 +2,8 @@ This is mostly a copy of Mike's 2nd post on the Q&A threads.
 
 1. 
 Q: **When** will you release a **new build**?  
-A: New builds always need testing and unexpected things may break inbetween releases. Don't ask for ETA, developers hate that question. This is a hobby, not a paid fulltime job with deadlines.
+A: New builds always need testing and unexpected things may break inbetween releases. Don't ask for ETA (Estimated Time of Arrival), developers hate that question.  
+This is a hobby, not a paid fulltime job with deadlines.
 
 1. 
 Q: What is working and what's not **working in this ROM**?  
