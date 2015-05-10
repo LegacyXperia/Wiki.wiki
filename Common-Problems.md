@@ -49,5 +49,7 @@ The following two links can help you find the source of your battery problems:
     - convert your CTIA standard headset to a normal earphone (no microphone function, so does the button) with only 1cm copper wire, tutorial: [here](http://forum.xda-developers.com/xperia-arc/general/diy-convert-ctia-headset-to-earphone-t2997814).
   - if its still not working properly, your headset might be broken.
 
-### Boot Time so long~~ and if that's annoying you.
-- one and the only one solution: DO NOT reboot your phone.
+### Boot Time is very long
+- if "optimizing app 1/n" is shown, see  
+  https://github.com/LegacyXperia/Wiki/wiki/Installing-LX-AOSP-5.1.1#common-problems  
+- if that doesn't help: DO NOT reboot your phone.
