@@ -1,7 +1,7 @@
 This guide assumes you are familiar with flashing ROMs.
 If you are new to this, also read the basics here: [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
-### Prepare SD Card
+### Step 1: Prepare SD Card
  - speed matters, this will hold the /data partition. UHS-1 / Class 10 strongly recommended.
    Note that Class10 cards can still differ a lot.
  - on Windows, use MiniTool partition wizard. On Linux, see *link*
@@ -10,7 +10,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - both partitions must be primary, and not active
  - you will not need tools like link2sd, int2ext. This ROM automatically mounts the 2nd partition as /data.
  
-### Copy installer zips onto the SD card (FAT32 partition): 
+### Step 2: Copy installer zips onto the SD card (FAT32 partition): 
  - AOSP ROM - see XDA thread  
    http://forum.xda-developers.com/showpost.php?p=59403141&postcount=1
  - System formatting tool
@@ -20,7 +20,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - optional: supersu installer (AOSP does not included su)
    https://download.chainfire.eu/696/SuperSU/UPDATE-SuperSU-v2.46.zip?retrieve_file=1
 
-### Flash all the files
+### Step 3: Flash all the files
  - extract boot.img from ROM and flash it using fastboot
  - boot phone into recovery
  - flash ("Apply update") the System formatting tool
@@ -31,7 +31,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - wipe data
  - wipe cache
  - Flash ROM
- - optional: flash GAPPS 5.1.1 (I would boot once without GAPPS to see if the base works)
+ - optional: flash GAPPS 5.1.1 (I would boot once without GAPPS to see if the base ROM works well)
  - optional: flash SU
  - Reboot
 
@@ -42,7 +42,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
 
 - AOSP does not do MSC ("SDcard looks like USB stick to PC")
 
-- AOSP is not Cyanogenmod. Wait for LX 12.1
+- AOSP is not Cyanogenmod. Wait for LX 12.1 if this bothers you
 
 - You see "optimizing 1 of 1..." on every boot.
 Compiling an apk takes too long, you have to turn off the timeout temporarily.  
@@ -51,4 +51,4 @@ dalvik.vm.dex2oat-flags=--no-watch-dog
 Thanks to bleuxeon  http://forum.xda-developers.com/showpost.php?p=60602549&postcount=299
 
 - It is very slow. Maybe it is caused by the timeout problem above; maybe your SD card is too slow.  
-  In my test, it is about as fast as KitKat (AOSP runs @1.4GHz, KitKat @1.0GHz, so basically Lollipop seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
+  In my test with two Rays side by side, LX 5.1.1 is similar to LX11 (LX5.1.1 runs @1.4GHz and LX11 @1.0GHz, so basically LX5.1.1 seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
