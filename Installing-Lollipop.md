@@ -1,3 +1,5 @@
+How to install LX 12.1 (based on CM) and 5.1.1 (based on AOSP)  
+
 This guide assumes you are familiar with flashing ROMs.
 If you are new to this, also read the basics here: [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
