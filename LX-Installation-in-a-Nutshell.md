@@ -1,7 +1,7 @@
 This is the short version. If you're new to custom ROMs, see [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
 ## Lollipop
-see [[Installing LX AOSP 5.1.1|Installing LX AOSP 5.1.1]]
+see [[Installing Lollipop|Installing Lollipop]]
 
 
 ## KitKat
