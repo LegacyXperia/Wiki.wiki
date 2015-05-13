@@ -86,7 +86,7 @@ If you run into problems, you can try
 
 ## Choose your weapon
 * LX 5.1.1 based on AOSP 5.1.1 (Lollipop, plain AOSP without CyanogenMod)
-* LX 12.0 based on CM 12.0 based on AOSP 5.0 (Lollipop)
+* LX 12.1 based on CM 12.1 based on AOSP 5.0 (Lollipop)
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
@@ -94,15 +94,15 @@ If you run into problems, you can try
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX based on Lollipop has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recomended for experienced users. LX12.0 is currently slow.  
-LX 11 is the recomended version to install.   
+LX based on Lollipop has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recommended for experienced users.
+LX 11 is the recommended version to install.   
 LX 10.2 is no longer supported.  
-LX 10.1 is no longer supported.
-If you're not sure, start with 11.
+LX 10.1 is no longer supported.  
+If you're not sure, start with 11.  
 
 > INFO  
 > AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
-> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and supports more phones.  
+> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and bugs, and supports more phones.  
 > LX builds on top of CM, to support the 2011 Xperias (official CM support for our phones ends with v4.1).  
 
 
