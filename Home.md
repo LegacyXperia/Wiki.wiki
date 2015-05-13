@@ -9,7 +9,7 @@ If you're new around here: [[Installing LegacyXperia for Dummies|Installing Lega
 If not: [[LX Installation in a Nutshell|LX Installation in a Nutshell]]   
 If you want to go back: [[How to Go Back to Stock|How to Go Back to Stock]]  
 
-Latest version: [[Installing LX AOSP 5.1.1|Installing LX AOSP 5.1.1]]
+Latest version: [[Installing LX 12.1 / AOSP 5.1.1|Installing LX AOSP 5.1.1]]
 
 ## User Guides
 If you have questions: [[FAQ|FAQ]]  
