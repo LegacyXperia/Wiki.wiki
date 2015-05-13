@@ -10,7 +10,7 @@ You need basic skills with Windows or Linux.
 **IF YOU HAVE QUESTIONS**  
 Go to the right **Q&A thread**:  
 LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
-LX 12.0: http://forum.xda-developers.com/xperia-mini/help/faq-2011-legacyxperia-discussion-t3053947  
+LX 12.1: http://forum.xda-developers.com/xperia-mini/help/faq-2011-legacyxperia-discussion-t3053947  
 LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426  
 LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097  
 LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
