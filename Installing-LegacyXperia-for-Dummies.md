@@ -127,7 +127,7 @@ To store app settings like game progress, use a backup tool. Titanium Backup is 
 Personally, I don't do that. I like to start from scratch, and install everything from the Play store; my data is on Dropbox and Google.
 
 ## Lollipop: Prepare an SD card with 2 partitions.  
-See [[Installing LX AOSP 5.1.1|Installing LX AOSP 5.1.1]]
+See [[Installing Lollipop|Installing Lollipop]]
 
 ## KitKat: Reset the Internal Storage Partitions
 This step is only needed when you flash KitKat for the first time.  
