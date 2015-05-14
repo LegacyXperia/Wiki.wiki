@@ -20,7 +20,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - optional: F2FS data formatter (same link as formatting tool)
  - optional: GAPPS matching the Android version, e.g. for 5.1.1  
    http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172
- - optional: supersu installer (AOSP does not included su)  
+ - optional, only for AOSP: supersu installer (AOSP does not included su)  
    https://download.chainfire.eu/696/SuperSU/UPDATE-SuperSU-v2.46.zip?retrieve_file=1
 
 ### Step 3: Flash all the files
