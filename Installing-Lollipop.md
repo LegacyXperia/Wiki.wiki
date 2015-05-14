@@ -34,7 +34,9 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - wipe data
  - wipe cache
  - Flash ROM
- - optional: flash GAPPS 5.1.1 (I would boot once without GAPPS to see if the base ROM works well)
+ - optional: flash GAPPS 5.1.1  
+   I would boot once without GAPPS to see if the base ROM works well.  
+   Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes, which triggers the 6 minute timeout. This can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
  - optional: flash SU
  - Reboot
 
@@ -46,11 +48,13 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
 - AOSP does not do MSC ("SDcard looks like USB stick to PC")
 
 - You see "optimizing 1 of 1..." on every boot.
-Compiling an apk takes too long, you have to turn off the timeout temporarily.  
+This is usually GMSCore.apk from the GAPPS package, or Facebook; it could be any very large app.  
+Compiling an apk takes too long (>6 minutes), you have to turn off the timeout temporarily.  
 Add this line to /system/build.prop:  
 dalvik.vm.dex2oat-flags=--no-watch-dog  
 Thanks to bleuxeon  http://forum.xda-developers.com/showpost.php?p=60602549&postcount=299  
 (Hint: my preferred way to do it is with ES File Explorer. Otherwise, I do adb pull/push via USB. Or search for "tomi build prop editor")
 
 - Everything is very slow. Maybe it is caused by the timeout problem above; maybe your SD card is too slow.  
-  In my test with two Rays side by side, LX 5.1.1 is similar to LX11 (LX5.1.1 runs @1.4GHz and LX11 @1.0GHz, so basically LX5.1.1 seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
+Set Settings > Developer Options > Show CPU usage to see if anything hogs the CPU.  
+In my test with two Rays side by side, LX 5.1.1 is similar to LX11 (LX5.1.1 runs @1.4GHz and LX11 @1.0GHz, so basically LX5.1.1 seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
