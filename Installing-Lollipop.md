@@ -13,14 +13,15 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - you will not need tools like link2sd, int2ext. This ROM automatically mounts the 2nd partition as /data.
  
 ### Step 2: Copy installer zips onto the SD card (FAT32 partition): 
- - AOSP ROM - see XDA thread  
-   http://forum.xda-developers.com/showpost.php?p=59403141&postcount=1
+ - LX12: https://basketbuild.com/devs/LegacyXperia  
+   or  
+   LX AOSP: http://forum.xda-developers.com/showpost.php?p=59403141&postcount=1  
  - System formatting tool  
    https://basketbuild.com/devs/LegacyXperia/misc
  - optional: F2FS data formatter (same link as formatting tool)
  - optional: GAPPS matching the Android version, e.g. for 5.1.1  
    http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172
- - optional, only for AOSP: supersu installer (AOSP does not included su)  
+ - optional, only for AOSP: supersu installer (AOSP does not include su)  
    https://download.chainfire.eu/696/SuperSU/UPDATE-SuperSU-v2.46.zip?retrieve_file=1
 
 ### Step 3: Flash all the files
@@ -36,8 +37,9 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - Flash ROM
  - optional: flash GAPPS 5.1.1  
    I would boot once without GAPPS to see if the base ROM works well.  
-   Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes, which triggers the 6 minute timeout. This can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
- - optional: flash SU
+   Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes.  
+   On AOSP, this can triggers the 6 minute timeout, and can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
+ - optional: flash SU (only needed for AOSP)
  - Reboot
 
 
@@ -54,6 +56,7 @@ Add this line to /system/build.prop:
 dalvik.vm.dex2oat-flags=--no-watch-dog  
 Thanks to bleuxeon  http://forum.xda-developers.com/showpost.php?p=60602549&postcount=299  
 (Hint: my preferred way to do it is with ES File Explorer. Otherwise, I do adb pull/push via USB. Or search for "tomi build prop editor")
+Note that this is already done for LX 12.1
 
 - Everything is very slow. Maybe it is caused by the timeout problem above; maybe your SD card is too slow.  
 Set Settings > Developer Options > Show CPU usage to see if anything hogs the CPU.  
