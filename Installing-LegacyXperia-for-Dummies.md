@@ -86,7 +86,7 @@ If you run into problems, you can try
 
 ## Choose your weapon
 * LX 5.1.1 based on AOSP 5.1.1 (Lollipop, plain AOSP without CyanogenMod)
-* LX 12.1 based on CM 12.1 based on AOSP 5.0 (Lollipop)
+* LX 12.1 based on CM 12.1 based on AOSP 5.1 (Lollipop)
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
