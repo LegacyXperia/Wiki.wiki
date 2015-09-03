@@ -87,3 +87,13 @@ Also, when partitioning the SD card, proper partitition alignment is crucial. Th
 * https://wiki.gentoo.org/wiki/SDCard
 * https://blogofterje.wordpress.com/2012/01/14/optimizing-fs-on-sd-card/
 * https://wiki.ubuntuusers.de/Installation_auf_Flashmedien
+
+Also, you can check if your sdcard speed is a bottle neck as follows:
+* run adb shell via USB
+* invoke vmstat command and look at [wa] column
+
+If [wa] is high during app usage / app start / whatever, your phone most probably is busy with sd card access.
+
+If [us] or [sy] is high, your CPU is busy.
+
+All of these value range from 0 to 100 while 100 meaning 100% load.
