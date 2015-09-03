@@ -61,3 +61,29 @@ Note that this is already done for LX 12.1
 - Everything is very slow. Maybe it is caused by the timeout problem above; maybe your SD card is too slow.  
 Set Settings > Developer Options > Show CPU usage to see if anything hogs the CPU.  
 In my test with two Rays side by side, LX 5.1.1 is similar to LX11 (LX5.1.1 runs @1.4GHz and LX11 @1.0GHz, so basically LX5.1.1 seems about 1/3 slower; this is a very unscientific back-of-the-envelope estimation).
+
+## Choose a fast SD-Card
+Many SD cards have fast sequential speed (20..90MB/s) but only slow random access performance. But for Android Apps running smoothly, random read / write performance with blocksize 4k is most important. You can check this on Windows with CrystalDiskMark (4k, QD=1) and on Linux with fio. Fio is also included with CM12.1 (/system/xbin/fio). For fio, use parameter sets fsync=1,size=32m,rw=randwrite and fsync=1,size=128m,rw=randread.
+
+Some benchmark results:
+
+    Xperia Pro internal eMMC flash random 4k read,  yaffs2: 4876KB/s
+    Xperia Pro internal eMMC flash random 4k write, yaffs2: 1987KB/s
+
+    Sandisk Ultra 32GB UHC-1 random 4k read,  fat32: 3746KB/s
+    Sandisk Ultra 32GB UHC-1 random 4k read,  ext4 : 2594KB/s
+    Sandisk Ultra 32GB UHC-1 random 4k write, fat32: 2095KB/s
+    Sandisk Ultra 32GB UHC-1 random 4k read,  ext4 :  220KB/s
+
+    Samsung Evo+  32GB UHC-1 random 4k read,  fat32: 7450KB/s
+    Samsung Evo+  32GB UHC-1 random 4k read,  ext4 : 7400KB/s
+    Samsung Evo+  32GB UHC-1 random 4k write, fat32: 4300KB/s
+    Samsung Evo+  32GB UHC-1 random 4k read,  ext4 : 1000KB/s
+
+
+In general, random write is slower on ext4 than on fat32 due to journaling and meta data.
+
+Also, when partitioning the SD card, proper partitition alignment is crucial. This involves making start sectors of all partitions divisible by erasure block size and adding stride / striping parameters on ext4 creation. Here you'll find some tutorials on this topic:
+* https://wiki.gentoo.org/wiki/SDCard
+* https://blogofterje.wordpress.com/2012/01/14/optimizing-fs-on-sd-card/
+* https://wiki.ubuntuusers.de/Installation_auf_Flashmedien
