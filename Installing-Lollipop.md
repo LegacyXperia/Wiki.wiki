@@ -83,12 +83,8 @@ Some benchmark results:
 
 In general, random write is slower on ext4 than on fat32 due to journaling and meta data.
 
-Also, when partitioning the SD card, proper partitition alignment is crucial. This involves making start sectors of all partitions divisible by erasure block size and adding stride / striping parameters on ext4 creation. Here you'll find some tutorials on this topic:
-* https://wiki.gentoo.org/wiki/SDCard
-* https://blogofterje.wordpress.com/2012/01/14/optimizing-fs-on-sd-card/
-* https://wiki.ubuntuusers.de/Installation_auf_Flashmedien
 
-Also, you can check if your sdcard speed is a bottle neck as follows:
+You can check if your sdcard speed is a bottle neck as follows:
 * run adb shell via USB
 * invoke vmstat command and look at [wa] column
 
@@ -97,3 +93,24 @@ If [wa] is high during app usage / app start / whatever, your phone most probabl
 If [us] or [sy] is high, your CPU is busy.
 
 All of these value range from 0 to 100 while 100 meaning 100% load.
+
+
+Also, when partitioning the SD card, proper partitition alignment is crucial. This involves making start sectors of all partitions divisible by erasure block size and adding stride / striping parameters on ext4 creation. Here you'll find some tutorials on this topic:
+* https://wiki.gentoo.org/wiki/SDCard
+* https://blogofterje.wordpress.com/2012/01/14/optimizing-fs-on-sd-card/
+* https://wiki.ubuntuusers.de/Installation_auf_Flashmedien
+
+For a particular Samsung Evo+ 32GB UHC-1 card, erasure block size turned out to be 16MiB, i.e. ``stripe-width=2048``. The following partition layout turned out to be optimal:
+
+    Disk /dev/sdi: 29.8 GiB, 32010928128 bytes, 62521344 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: dos
+    Disk identifier: 0x00000000
+
+    Device     Boot    Start      End  Sectors  Size Id Type
+    /dev/sdi1           8192 54132734 54099967 25.8G  c W95 FAT32 (LBA)
+    /dev/sdi2       54132735 62521343  8388609    4G 83 Linux
+
+According to the rule, start sector for partition 1 should have been 32768, but this resulted in slower fat32 random 4k write performance (3773KB/s instead of 4300KB/s).
