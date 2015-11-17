@@ -116,7 +116,8 @@ If you're not sure, start with 11.
 1. Open the ROM .zip and extract the kernel (boot.img) to your PC
 1. Download the Google Apps, also know as GApps (this is Google apps like the Play store).
  * For CM10.1 and CM10.2: The respective GApps files have been added to the BasketBuild download page and can be found inside the gapps folder. 
- * For CM11: Get GApps Minimal. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Download from [XDA-Developers](http://forum.xda-developers.com/showthread.php?p=53319258)
+ * For CM11: Get Mardon's GApps. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Download from [XDA-Developers](http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-4-4-4-upd-20150513-t3108049)
+* For CM12: Get Mardon's GApps for 5.1.1: [XDA-Developers](http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172)
 1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 
 ## Save all your Data
