@@ -9,13 +9,13 @@ You need basic skills with Windows or Linux.
 
 **IF YOU HAVE QUESTIONS**  
 Go to the right **Q&A thread**:  
-LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
 LX 12.1: http://forum.xda-developers.com/xperia-mini/help/faq-2011-legacyxperia-discussion-t3053947  
 LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426  
 LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097  
 LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
+LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
 
-**NEVER ASK FOR HELP ON DEV THREADS**
+**NEVER ASK FOR HELP ON DEV/Discussion THREADS**
 
 ## Before you Start: Check the Basics
 
@@ -27,12 +27,14 @@ Only if you have one of the following phones:
 * Xperia Mini [Smultron]
 * Xperia Mini Pro [Mango]
 * Xperia Neo [Hallon]
-* Xperia Neo L [Phoenix]
 * Xperia Neo V [Haida]
-* Xperia Play [Zeus]
 * Xperia Pro [Iyokan]
 * Xperia Ray [Urushi]
 * Live with Walkman [Coconut]
+
+These two phones are supported but not as well as the others:
+* Xperia Neo L [Phoenix]
+* Xperia Play [Zeus]
 
 If your phone is not on the list, you can NOT install LX.  
 
@@ -42,7 +44,9 @@ Remember the [codename] for your phone !
 
 Linux works (when in doubt, Ubuntu LTS is the best tested).
 
-Windows XP, Vista, 7 works.
+Windows XP (32 bit) is the easiest to work with.
+
+Windows Vista, 7 works.
 
 Windows 8 can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/
   
@@ -66,7 +70,7 @@ If you want the latest Android, more control over your phone, and you are willin
    (this is the actual Android system running on top of the Linux kernel. ROM basically means "Android system image")
 
 > INFO What about Root?  
-> Rooting makes you an administrator, so you can do/damage anything.  
+> Rooting makes you an administrator, so you can do (and damage) anything.  
 > The LX Rom is already rooted; you never need to root the phone yourself.
 
 ### Other Installation Guides
@@ -85,20 +89,23 @@ If you run into problems, you can try
 
 
 ## Choose your weapon
-* LX 5.1.1 based on AOSP 5.1.1 (Lollipop, plain AOSP without CyanogenMod)
+* unreleased: LX 13   based on CM 13   based on AOSP 6   (Marshmallow)
 * LX 12.1 based on CM 12.1 based on AOSP 5.1 (Lollipop)
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
+
+No longer maintained:
+* LX 12   based on CM 12   based on AOSP 5.0 (Lollipop)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
+* LX 5.1.1 based on AOSP 5.1.1 (Lollipop, plain AOSP without CyanogenMod)
  
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX based on Lollipop has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recommended for experienced users.
-LX 11 is the recommended version to install.   
-LX 10.2 is no longer supported.  
-LX 10.1 is no longer supported.  
-If you're not sure, start with 11.  
+LX based on Marshmallow has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recommended for experienced users.  
+LX 12 is quite stable and reasonably fast. It automatically uses the SD card to extend the internal storage. I recommend LX12 if you want to experience shiny new Android.  
+LX 11 is currently the fastest and most reliable version. You must use link2sd or similar tools to move apps to the SD card. I recommend LX11 if you install LX on your only phone and want it to 'just run' after it settled down.  
+If you're not sure, I would start with 12.  
 
 > INFO  
 > AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
