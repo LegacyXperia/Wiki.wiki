@@ -1,4 +1,5 @@
-How to install LX 12.1 (based on CM) and 5.1.1 (based on AOSP)  
+How to install LX 12.1 (based on CM).
+It also works for AOSP 5.1.1 which is no longer maintained.  
 
 This guide assumes you are familiar with flashing ROMs.
 If you are new to this, also read the basics here: [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
@@ -10,17 +11,17 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - partition 1: FAT32
  - partition 2: ext4 (4GB recommended, will hold all apps and data)
  - both partitions must be primary, and not active
- - you will not need tools like link2sd, int2ext. This ROM automatically mounts the 2nd partition as /data.
+ - you will not need tools like link2sd, int2ext. This ROM automatically mounts partition 2 as /data.
  
 ### Step 2: Copy installer zips onto the SD card (FAT32 partition): 
- - LX12: https://basketbuild.com/devs/LegacyXperia  
-   or  
-   LX AOSP: http://forum.xda-developers.com/showpost.php?p=59403141&postcount=1  
+ - LX12: https://s.basketbuild.com/devs/LegacyXperia  
+   (or LX AOSP: http://forum.xda-developers.com/showpost.php?p=59403141&postcount=1 )
  - System formatting tool  
-   https://basketbuild.com/devs/LegacyXperia/misc
- - optional: F2FS data formatter (same link as formatting tool)
- - optional: GAPPS matching the Android version, e.g. for 5.1.1  
+   download from subfolder /misc
+ - optional: F2FS data formatter (same folder as formatting tool)
+ - optional: GAPPS matching the Android version, e.g. Mardon's build for 12.1 (5.1.1)
    http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172
+   (you can run LX without GAPPS, but then you don't have access to the Google app store)
  - optional, only for AOSP: supersu installer (AOSP does not include su)  
    https://download.chainfire.eu/696/SuperSU/UPDATE-SuperSU-v2.46.zip?retrieve_file=1
 
@@ -36,7 +37,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - wipe cache
  - Flash ROM
  - optional: flash GAPPS 5.1.1  
-   I would boot once without GAPPS to see if the base ROM works well.  
+   I always boot once without GAPPS to see if the base ROM works well.  
    Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes.  
    On AOSP, this can triggers the 6 minute timeout, and can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
  - optional: flash SU (only needed for AOSP)
