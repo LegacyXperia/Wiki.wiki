@@ -24,16 +24,16 @@ If you are sure you never changed partitions since you were running stock ICS, y
 1. copy ROM and GApps to SD
 1. flash kernel using fastboot
 1. go to recovery
-  - In case the device does not boot to recovery, reboot to fastboot again and run:
-```
-fastboot erase system
-fastboot erase userdata
-```
+    - In case the device does not boot to recovery, reboot to fastboot again and run:
+    ```
+    fastboot erase system
+    fastboot erase userdata
+    ```
 1. when you install LX11 for the first time, you _must_ **format** (not wipe) 3 partitions.  
   Go to the **mounts and storage** sub-menu and format /System /Data /Cache.  
   This will wipe and resize your internal storage.  
   You must also reformat when you go back from LX11 to Jellybean.  
-1. if you already run LX11, you don't need to wipe anything
+  If you already run LX11, you don't need to wipe anything
 1. flash ROM
 1. flash GApps
 1. do NOT restore NANDroid backups that were made with another partition layout
@@ -43,8 +43,11 @@ More info on Mike's OP: http://forum.xda-developers.com/showpost.php?p=47895928&
 
 If you want to try out ART (you don't want it on a daily driver), switch _before_ you install GApps and apps. Otherwise, your /data partition will probably fill up with precompiled cache data, and Android no longer boot.
 
+Most people run out of space when they install their apps; use link2sd to move apps to the SD card.
 
 ## Jellybean
+
+LX 10 isn't really recommended anymore; LX 11 is overall better.
 
 - backup
 - get ROM and matching GApps here: http://legacyxperia.github.io
