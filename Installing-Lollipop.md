@@ -7,9 +7,9 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
 ### Step 1: Prepare SD Card
  - speed matters, this will hold the /data partition. UHS-1 / Class 10 strongly recommended.
    Note that Class10 cards can still differ a lot; the orange Samsung EVO cards seem to be good for this use case.
- - on Windows, use MiniTool partition wizard and an SD card reader (easy). On Linux, see [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]] (not easy)
+ - on Windows, use MiniTool partition wizard and an SD card reader (easy). On Linux, use gparted, or see [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]] (not easy)
  - partition 1: FAT32
- - partition 2: ext4 (4GB recommended, will hold all apps and data)
+ - partition 2: ext4 (at least 4GB recommended, this will hold all apps and data)
  - both partitions must be primary, and not active
  - you will not need tools like link2sd, int2ext. This ROM automatically mounts partition 2 as /data.
  
