@@ -15,7 +15,7 @@ LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097
 LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
 LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
 
-**NEVER ASK FOR HELP ON DEV/Discussion THREADS**
+**NEVER ASK FOR HELP ON DEV THREADS**
 
 ## Before you Start: Check the Basics
 
