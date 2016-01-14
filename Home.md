@@ -5,11 +5,12 @@ If you find something wrong or missing, please fix it.
 Status and Downloads: [[LegacyXperia home page|http://legacyxperia.github.io]]
 
 ## Installation Guides
-If you're new around here: [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]  
-If not: [[LX Installation in a Nutshell|LX Installation in a Nutshell]]   
+If this is the first time you install LegacyXperia: [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]  
+If you have the basic knowhow and environment, these are the short versions:  
+* [[Installing Lollipop|Installing Lollipop]]
+* [[Installing KitKat|Installing KitKat ]]   
+* [[Installing Jellybean|Installing Jellybean]]   
 If you want to go back: [[How to Go Back to Stock|How to Go Back to Stock]]  
-
-Latest version: [[Installing Lollipop|Installing Lollipop]]
 
 ## User Guides
 If you have questions: [[FAQ|FAQ]]  
