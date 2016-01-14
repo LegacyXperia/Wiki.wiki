@@ -26,5 +26,6 @@ How to build LX from source: [[Building LX from source|Building LX from source]]
 How to partition your SD Card using ADB: [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]]
 
 ## Background Info
+Lollipop too slow? [[Tuning SD Card Speed|Tuning SD Card Speed]]
 About Dalvik vs. ART [[What is ART?|What is ART?]]  
 A test page where you can try editing this wiki: [[Playground|Playground]]
