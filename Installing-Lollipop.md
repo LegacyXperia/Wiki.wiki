@@ -44,7 +44,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - Reboot
 
 
-## Common Problems
+## Common Problems in Lollipop
 
 - AOSP keyboard does not swype. Install the missing lib, or install Google keyboard.
 
