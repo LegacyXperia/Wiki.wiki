@@ -132,12 +132,11 @@ To store app settings like game progress, use a backup tool. Titanium Backup is 
 Personally, I don't do that. I like to start from scratch, and install everything from the Play store; my data is on Dropbox and Google.
 
 ## Lollipop: Prepare an SD card with 2 partitions.  
-See [[Installing Lollipop|Installing Lollipop]]
+See the corresponding chapter in [[Installing Lollipop|Installing Lollipop]]
 
 ## KitKat: Reset the Internal Storage Partitions
-This step is only needed when you flash KitKat for the first time.  
-
-If you have installed other custom ROMs before, follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
+This step is only needed when you flash LegacyXperia for the first time, and you have installed other custom ROMs before. The other ROMs may have changed the partition layout, which can cause tricky problems.  
+Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
 1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
