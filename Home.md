@@ -18,7 +18,7 @@ If you want to go back: [[How to Go Back to Stock|How to Go Back to Stock]]
 ## User Guides
 If you have questions: [[FAQ|FAQ]]  
 If you have problems: [[Common Problems|Common Problems]]  
-How to report problems: [[Reporting Problems|Reporting Problems]]
+How to report problems: [[Reporting Problems|Reporting Problems]]  
 Lollipop too slow? [[Tuning SD Card Speed|Tuning SD Card Speed]]  
 
 ## Advanced Guides
