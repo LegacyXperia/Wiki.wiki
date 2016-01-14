@@ -100,7 +100,7 @@ No longer maintained:
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX based on Marshmallow has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recommended for experienced users.  
+LX 13 has big new features and a lot of changes every day, but still has some problems. At the current stage it is only recommended for experienced users.  
 LX 12 is quite stable and reasonably fast. It automatically uses the SD card to extend the internal storage. I recommend LX12 if you want to experience shiny new Android.  
 LX 11 is currently the fastest and most reliable version. You must use link2sd or similar tools to move apps to the SD card. I recommend LX11 if you install LX on your only phone and want it to 'just run' after it settled down.  
 If you're not sure, I would start with 12.  
@@ -117,7 +117,7 @@ If you're not sure, I would start with 12.
 1. Click on your phone's codename
 1. Choose an Android version
 1. Pick the newest build for your desired Android version. _Nightlies/Release doesn't really make sense today. Go to the newer one. The date is within the file's name._
-1. CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
+1. If the ROM has just been released, CHECK THE SIZE OF THE FILE! If the file is smaller then the older builds, the upload is not finished. Wait until the file size does not change before you download!
 1. Open the ROM .zip and extract the kernel (boot.img) to your PC
 1. Download the Google Apps, also know as GApps (this is Google apps like the Play store).
  * For CM10.1 and CM10.2: The respective GApps files have been added to the BasketBuild download page and can be found inside the gapps folder. 
@@ -125,7 +125,7 @@ If you're not sure, I would start with 12.
  * For CM12: Get Mardon's GApps for 5.1.1: [XDA-Developers](http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172)
 
 ## Save all your Data
-Assume that **the following steps will reset your phone to factory state**, including the SD card if things go wrong.  
+Assume that **the following steps will erase all data on your phone**, including the SD card if things go wrong.  
 Save everything you will still need, like pictures, local contacts and local documents.
 
 To store app settings like game progress, use a backup tool. Titanium Backup is an XDA favorite.  
@@ -137,7 +137,7 @@ See [[Installing Lollipop|Installing Lollipop]]
 ## KitKat: Reset the Internal Storage Partitions
 This step is only needed when you flash KitKat for the first time.  
 
-Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
+If you have installed other custom ROMs before, follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
 1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
@@ -166,7 +166,7 @@ If the phone is not booting at all
 This will erase all data and settings.
 
 ## Install the LX ROM
-Note: You must install the kernel <i>every time</i> you install a new ROM version.
+Note: You must install the kernel <i>every time</i> you install a new ROM version.  
 1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
@@ -180,15 +180,13 @@ Note: You must install the kernel <i>every time</i> you install a new ROM versio
   1. Select **Choose .zip from /Storage/SDcard0**
   1. Select the ROM .zip ("cm-11-20140101-...zip")
 1. Repeat the last step to flash the GApps .zip  
-   Flashing GApps is optional; it is required for the Play store.
+   Flashing GApps is optional; it is required for the Play store, which you probably want.
 1. Return to the main menu and **Reboot system now**
 
 
 ## Basic Setup
-- If the brightness is too low: go to **Settings > Display & Lights > Brightness**  
-  and disable auto-brightness; or adjust how the automatic brightness works.
-- Show Developer and Performance settings:  
+- Show Developer settings:  
   Go to **Settings > About phone** and press **Build number** seven times.
 - Give root to adb:
   **Settings > Developer options > Root access : apps and adb**  
-  This lets you access the system from your PC
+  This lets you access the file system from your PC
