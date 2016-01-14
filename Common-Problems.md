@@ -1,6 +1,6 @@
 ### Does not boot into Recovery
-- check the installation guide [Installing LX in a Nutshell](Installing LX in a Nutshell)  
-  and try fastboot erase system + userdata
+- check that you followed the installation guide  
+- try fastboot erase system + userdata
 
 ### Bootloop / does not boot into Android
 - make sure you flashed the right ROM .zip for your device
@@ -50,6 +50,6 @@ The following two links can help you find the source of your battery problems:
   - if its still not working properly, your headset might be broken.
 
 ### Boot Time is very long
-- if "optimizing app 1/n" is shown, see  
-  https://github.com/LegacyXperia/Wiki/wiki/Installing-LX-AOSP-5.1.1#common-problems  
+- if "optimizing app 1/n" is shown, see section "Common Problems" here 
+  [[Installing Lollipop|Installing Lollipop]]
 - if that doesn't help: DO NOT reboot your phone.
