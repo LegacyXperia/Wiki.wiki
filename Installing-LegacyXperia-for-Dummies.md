@@ -32,7 +32,7 @@ Only if you have one of the following phones:
 * Xperia Ray [Urushi]
 * Live with Walkman [Coconut]
 
-These two phones are supported but not as well as the others:
+These two phones were supported, but not as well as the others:
 * Xperia Neo L [Phoenix]
 * Xperia Play [Zeus]
 
@@ -50,7 +50,7 @@ Windows Vista, 7 works.
 
 Windows 8 can be used after disabling Driver Signature Enforcement (this is the only way to install flashtool/adb drivers). See http://www.nextofwindows.com/how-to-install-an-un-signed-3rd-party-driver-in-windows-8/
   
-Windows 8.1 Microsoft has released the new update for Sony Driver. Install this to remedy the problem
+Windows 8.1 and Windows 10: Microsoft has released the new update for Sony Driver. Install this to remedy the problem
 http://support.microsoft.com/kb/2917929
 
 OSX doesn't work, but you can run another OS in a VM.
@@ -59,7 +59,7 @@ OSX doesn't work, but you can run another OS in a VM.
 If you value trouble-free reliability over everything else, better stay with stock Android.  
 If you want the latest Android, more control over your phone, and you are willing to tinker with your phone and live with some bugs, try LX. You can always [[go back to stock|How to Go Back to Stock]] if you don't like it.
 
-### Outline: the Major Steps
+### Outline: the Major Steps in this guide
 1. Unlock the bootloader  
    (this gives you more boot options than "load Android", for example, boot to fastboot mode or recovery. This is like the Windows F8 boot menu)
 2. Install the Android SDK on your PC  
@@ -125,7 +125,6 @@ If you're not sure, I would start with 12.
  * For CM10.1 and CM10.2: The respective GApps files have been added to the BasketBuild download page and can be found inside the gapps folder. 
  * For CM11: Get Mardon's GApps. This is a lite version because the full GApps package does not fit on our phones. You can install missing apps like Gmail later from the Play store. Download from [XDA-Developers](http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-4-4-4-upd-20150513-t3108049)
  * For CM12: Get Mardon's GApps for 5.1.1: [XDA-Developers](http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-5-1-t3066172)
-1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 
 ## Save all your Data
 Assume that **the following steps will reset your phone to factory state**, including the SD card if things go wrong.  
@@ -143,7 +142,7 @@ This step is only needed when you flash KitKat for the first time.
 Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
-1. Make sure Android-/USB-Debugging is enabled
+1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 1. Connect the phone in fastboot mode  
   1. Shut down the phone
   1. Press and hold the fastboot button (**Menu** or **Vol-Up**)
@@ -160,7 +159,7 @@ Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to
    Flashing the kernel takes a few seconds.
 1. Enter ``fastboot reboot``
 1. When the boot image appears, press **Vol-Down** or **Back** every second.  
-   The LED turns blue and you enter the CWM ClockWorkMod Recovery tool.  
+   The LED turns blue and you enter the Recovery tool.  
 
 If the phone is not booting at all
   1. Reboot to bootloader again
@@ -169,6 +168,7 @@ If the phone is not booting at all
 This will erase all data and settings.
 
 ## Install the LX ROM
+Note: You must install the kernel <i>every time</i> you install a new ROM version.
 1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
