@@ -10,7 +10,7 @@
   You cannot run a kernel from an older build. You must flash the kernel every time you flash a new ROM.
 
 ### No Playstore
-- flash minimal version of from GApps [here](http://forum.xda-developers.com/showthread.php?p=53319258). Do NOT flash "Minimal X" GApps.
+- flash GApps. See the installation guide, or use what Mardon provides. GApps version always must match the ROM version.
 
 ### High battery drain
 ±10% drain per hour is usually caused by something keeping the CPU awake ("wakelock"). Usual suspects:
@@ -32,7 +32,7 @@ The following two links can help you find the source of your battery problems:
   
   3G data often results in higher drain than 2G, but this is not as bad as wakelocks.
 
-### Running out of data / internal storage full
+### (KitKat) Running out of data / internal storage full
 - use **Settings > Apps** to move apps to the SD card
 - use the Link2sd app to move more files to SD
 - experiment with int2ext and related scripts [here](http://forum.xda-developers.com/showthread.php?t=1716124) 
