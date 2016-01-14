@@ -1,8 +1,5 @@
 This is the short version. If you're new to custom ROMs, see [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
-
-## KitKat
-
 ### Watch out for the Partitions
 LX 11 (build2 and later) changes the internal partition sizes (the /Cache partition is minimized, and later the cache is stored in /Data).
 
