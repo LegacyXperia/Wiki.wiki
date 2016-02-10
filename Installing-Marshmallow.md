@@ -19,7 +19,7 @@ ALL DATA WILL BE LOST. Backup anything you need.
 - usual procedure (boot.img in the ROM.zip, fastboot)
 
 ## Wipe SD card
-All data on the SD card will be deleted.
+All data on the SD card will be deleted.  
 1. Boot to Recovery
 2. Wipe data / Factory reset
 3. Wipe media  
