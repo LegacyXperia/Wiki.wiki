@@ -41,7 +41,7 @@ With an older version you will get "protocol fault (no status)"
 
 NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
 
-NOTE: install _all_ images before you boot for the first time. (Only during the first boot, the installers get special privileges).
+NOTE: install _all_ images before you boot for the first time. (Only before the first boot, the installers get special privileges).
 
 ## Reboot
 - the first boot will take a while
@@ -51,4 +51,4 @@ NOTE: install _all_ images before you boot for the first time. (Only during the 
 - this is 2016 and that little bugger runs cutting edge Android :)
 
 ## Random Notes
-- In Recovery mode, when you have not yet booted LX13 and authorized the PC, any adb command other than sideload results in "unauthorized"  
+- In Recovery mode, initially any adb command other than sideload results in "unauthorized". Once you have booted and authorized the PC, Recovery can read the keys from /data.  
