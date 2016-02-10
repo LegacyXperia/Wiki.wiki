@@ -9,18 +9,21 @@ If everything is unclear, don't install LX13. Wait a week or two until it has be
   http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
 
 ## Partition your SD card with exactly 1 partition
-- file system does not matter, can be unformatted  
-  Exception: if you format to ext4, then wiping data will not format to F2FS later; it will stay ext4.
+ALL DATA WILL BE LOST. Backup anything you need.  
+- Format to ext4 or F2FS
+- or keep unformatted, then it will be formatted with F2FS later  
+(tbd: I think fat32 gets reformatted to F2FS, too, but only 90% sure)
 - use Partition Wizard (Win) or GParted (Linux)
 
 ## Flash LX13 kernel
 - usual procedure (boot.img in the ROM.zip, fastboot)
 
 ## Wipe SD card
+All data on the SD card will be deleted.
 1. Boot to Recovery
 2. Wipe data / Factory reset
 3. Wipe media  
-Note: this will format the card to F2FS, and create /data and /data/media on it.
+Note: this will format the card to F2FS if necessary, and create /data and /data/media on it.
 /data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
 
 ## Flash the images using sideload  
@@ -38,6 +41,8 @@ With an older version you will get "protocol fault (no status)"
 
 NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
 
+NOTE: install _all_ images before you boot for the first time. (Only during the first boot, the installers get special privileges).
+
 ## Reboot
 - the first boot will take a while
  
@@ -46,4 +51,4 @@ NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a 
 - this is 2016 and that little bugger runs cutting edge Android :)
 
 ## Random Notes
-- For me, in Recovery mode, any adb command other than sideload results in "unauthorized"  
+- In Recovery mode, when you have not yet booted LX13 and authorized the PC, any adb command other than sideload results in "unauthorized"  
