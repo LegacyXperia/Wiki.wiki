@@ -41,7 +41,7 @@ With an older version you will get "protocol fault (no status)"
 
 NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
 
-NOTE: install _all_ images before you boot for the first time. (Only before the first boot, the installers get special privileges).
+NOTE: install GAPPS _before_ you boot for the first time. (Only before the first boot, installers get special privileges).
 
 ## Reboot
 - the first boot will take a while
