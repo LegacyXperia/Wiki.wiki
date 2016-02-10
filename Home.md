@@ -9,6 +9,7 @@ If this is the first time you install LegacyXperia:
 [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]  
 
 If you already have the basic knowhow and environment, these are the short versions:  
+* [[Installing Marshmallow|Installing Marshmallow]]
 * [[Installing Lollipop|Installing Lollipop]]
 * [[Installing KitKat|Installing KitKat ]]   
 * [[Installing Jellybean|Installing Jellybean]]   
