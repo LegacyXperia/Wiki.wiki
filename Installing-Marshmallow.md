@@ -5,7 +5,8 @@ If everything is unclear, don't install LX13. Wait a week or two until it has be
 ## Download 
 - LX13 ROM
 - System formatter 
-- Mardon's LX13 GAPPS: http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
+- Mardon's LX13 GAPPS:  
+  http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
 
 ## Partition your SD card with exactly 1 partition
 - file system does not matter, can be unformatted  
@@ -20,15 +21,16 @@ If everything is unclear, don't install LX13. Wait a week or two until it has be
 2. Wipe data / Factory reset
 3. Wipe media  
 Note: this will format the card to F2FS, and create /data and /data/media on it.
-/data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example).
+/data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
 
 ## Flash the images using sideload  
-NOTE: You must have the latest adb version 1.0.32. Check with 'adb version'. With an older version you will get "protocol fault (no status)"  
+NOTE: You _must _have the latest adb version 1.0.32. Check with 'adb version'.  
+With an older version you will get "protocol fault (no status)"  
 
 1. reboot again to recovery
-2. connect usb to PC
+2. connect USB to PC
 3. Select Apply update > Apply from ADB
-4. On the PC, sideload the system formatting tool: 
+4. On the PC, sideload the system formatting tool:  
     adb sideload System-Formatting-tool_signed.zip
 5. Sideload LX13 rom (takes 10 minutes)
 6. Sideload GAPPS (optional)
@@ -40,6 +42,8 @@ NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a 
 - the first boot will take a while
  
 ## Enjoy
+- Instructions unclear, ca3%@//____
+- this is 2016 and that little bugger runs cutting edge Android :)
 
-## Notes
-- For me, in Recovery mode, any adb command other than sideload results in "unauthorized"
+## Random Notes
+- For me, in Recovery mode, any adb command other than sideload results in "unauthorized"  
