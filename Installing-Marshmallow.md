@@ -15,7 +15,7 @@ If everything is unclear, don't install LX13. Wait a week or two until it has be
 ## Flash LX13 kernel
 - usual procedure (boot.img in the ROM.zip, fastboot)
 
-## Reset SD card
+## Wipe SD card
 1. Boot to Recovery
 2. Wipe data / Factory reset
 3. Wipe media  
