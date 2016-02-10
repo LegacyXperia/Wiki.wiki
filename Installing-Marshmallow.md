@@ -4,7 +4,7 @@ If everything is unclear, don't install LX13. Wait a week or two until it has be
 
 ## Download 
 - LX13 ROM
-- System formatter 
+- (System formatting tool - will be obsolete with the next build -> advanced menu)
 - Mardon's LX13 GAPPS:  
   http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
 
