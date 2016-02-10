@@ -1,5 +1,45 @@
-This is a stub. LX 13 has not been released.
+Raw version, this is work in progress.  
+If anything is unclear, check the 12.1 installation guide.  
+If everything is unclear, don't install LX13. Wait a week or two until it has been tested by experienced users.  
 
-- copy LP guide or merge with it
-- sdcard / partition setup
-- toybox
+## Download 
+- LX13 ROM
+- System formatter 
+- Mardon's LX13 GAPPS: http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
+
+## Partition your SD card with exactly 1 partition
+- file system does not matter, can be unformatted  
+  Exception: if you format to ext4, then wiping data will not format to F2FS later; it will stay ext4.
+- use Partition Wizard (Win) or GParted (Linux)
+
+## Flash LX13 kernel
+- usual procedure (boot.img in the ROM.zip, fastboot)
+
+## Reset SD card
+1. Boot to Recovery
+2. Wipe data / Factory reset
+3. Wipe media  
+Note: this will format the card to F2FS, and create /data and /data/media on it.
+/data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example).
+
+## Flash the images using sideload  
+NOTE: You must have the latest adb version 1.0.32. Check with 'adb version'. With an older version you will get "protocol fault (no status)"  
+
+1. reboot again to recovery
+2. connect usb to PC
+3. Select Apply update > Apply from ADB
+4. On the PC, sideload the system formatting tool: 
+    adb sideload System-Formatting-tool_signed.zip
+5. Sideload LX13 rom (takes 10 minutes)
+6. Sideload GAPPS (optional)
+7. Sideload anything else you want (keyboard etc.)
+
+NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
+
+## Reboot
+- the first boot will take a while
+ 
+## Enjoy
+
+## Notes:
+- For me, in Recovery mode, any adb command other than sideload results in "unauthorized"
