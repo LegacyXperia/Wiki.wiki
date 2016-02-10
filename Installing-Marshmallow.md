@@ -24,7 +24,7 @@ Note: this will format the card to F2FS, and create /data and /data/media on it.
 /data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
 
 ## Flash the images using sideload  
-NOTE: You _must _have the latest adb version 1.0.32. Check with 'adb version'.  
+NOTE: You _must_ have the latest ADB version 1.0.32. Check with 'adb version'.  
 With an older version you will get "protocol fault (no status)"  
 
 1. reboot again to recovery
