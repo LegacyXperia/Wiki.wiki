@@ -1,5 +1,5 @@
 Raw version, this is work in progress.  
-If anything is unclear, check the 12.1 installation guide.  
+If anything is unclear, check if the 12.1 installation guide provides more detail.  
 If everything is unclear, don't install LX13. Wait a week or two until it has been tested by experienced users.  
 
 ## Download 
@@ -41,5 +41,5 @@ NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a 
  
 ## Enjoy
 
-## Notes:
+## Notes
 - For me, in Recovery mode, any adb command other than sideload results in "unauthorized"
