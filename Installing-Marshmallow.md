@@ -1,4 +1,4 @@
-Raw version, this is work in progress.  
+_Raw version, this is work in progress_  
 If anything is unclear, check if the 12.1 installation guide provides more detail.  
 If everything is unclear, don't install LX13. Wait a week or two until it has been tested by experienced users.  
 
@@ -19,25 +19,27 @@ ALL DATA WILL BE LOST. Backup anything you need.
 - usual procedure (boot.img in the ROM.zip, fastboot)
 
 ## Wipe SD card
-All data on the SD card will be deleted.  
+All data on the SD card will be deleted.
+
 1. Boot to Recovery
-2. Wipe data / Factory reset
-3. Wipe media  
-Note: this will format the card to F2FS if necessary, and create /data and /data/media on it.
-/data/media is used to emulate an SD card (Android acts like its content is on a seperate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
+1. Wipe data / Factory reset
+1. Wipe media  
+
+NOTE: this will format the card to F2FS if necessary, and create /data and /data/media on it.  
+/data/media is used to emulate an SD card (Android acts like its content is on a separate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
 
 ## Flash the images using sideload  
 NOTE: You _must_ have the latest ADB version 1.0.32. Check with 'adb version'.  
 With an older version you will get "protocol fault (no status)"  
 
 1. reboot again to recovery
-2. connect USB to PC
-3. Select Apply update > Apply from ADB
-4. On the PC, sideload the system formatting tool:  
+1. connect USB to PC
+1. Select Apply update > Apply from ADB
+1. (---will be obsolete in next build) On the PC, sideload the system formatting tool:  
     adb sideload System-Formatting-tool_signed.zip
-5. Sideload LX13 rom (takes 10 minutes)
-6. Sideload GAPPS (optional)
-7. Sideload anything else you want (keyboard etc.)
+1. Sideload LX13 rom (takes 10 minutes)
+1. Sideload GAPPS (optional)
+1. Sideload anything else you want (keyboard etc.)
 
 NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
 
@@ -51,4 +53,4 @@ NOTE: install GAPPS _before_ you boot for the first time. (Only before the first
 - this is 2016 and that little bugger runs cutting edge Android :)
 
 ## Random Notes
-- In Recovery mode, initially any adb command other than sideload results in "unauthorized". Once you have booted and authorized the PC, Recovery can read the keys from /data.  
+- In Recovery mode, initially any adb command other than sideload results in "unauthorized". Once you have booted and authorized the PC for adb access, Recovery can read the keys from /data.  
