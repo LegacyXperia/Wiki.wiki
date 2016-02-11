@@ -166,10 +166,11 @@ This will erase all data and settings.
 
 ## Install the LX ROM
 Note: You must install the kernel <i>every time</i> you install a new ROM version.  
+
 1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
-1. Only if you install KitKat for the first time:
+1. Only if you install KitKat for the first time:  
   1. Go to **mounts and storage**
   1. Format /system, then /data, then /cache
 1. Select **Wipe Data / Factory Reset**  
