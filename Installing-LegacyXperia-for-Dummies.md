@@ -57,7 +57,19 @@ OSX doesn't work, but you can run another OS in a VM.
 If you value trouble-free reliability over everything else, better stay with stock Android.  
 If you want the latest Android, more control over your phone, and you are willing to tinker with your phone and live with some bugs, try LX. You can always [[go back to stock|How to Go Back to Stock]] if you don't like it.
 
-### Outline: the Major Steps in this guide
+###Risks
+LegacyXperia is not a company. It is private developers spending a lot of their free time to give you cool stuff.
+
+YOU have to take the risk. Others may help you if they want, but NOBODY is responsible for YOUR problems except you!
+
+It happens that newcomers "soft brick" their phones: they end up with a broken installation, the phone no longer works, and they don't know how to fix it. This usually gets fixed with some help on the XDA forums, but the phone may be down for a while.
+
+"Hard bricks" are phones that are so broken that they can no longer be fixed.  
+This is very rare (I have never heard of such a case with LegacyXperia, I don't even know how to do it on purpose).
+
+## Outline: the Major Steps in this guide
+This is a summary of what you will do below:  
+
 1. Unlock the bootloader  
    (this gives you more boot options than "load Android", for example, boot to fastboot mode or recovery. This is like the Windows F8 boot menu)
 2. Install the Android SDK on your PC  
