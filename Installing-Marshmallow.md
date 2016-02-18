@@ -12,9 +12,8 @@ If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two u
 
 ## Partition your SD card with exactly 1 partition
 ALL DATA WILL BE LOST. Backup anything you need.  
-- Format to ext4 or F2FS
-- or keep unformatted, then it will be formatted with F2FS later  
-(tbd: I think fat32 gets reformatted to F2FS, too, but only 90% sure)
+- Format to F2FS or ext4 (F2FS is the new standard), or
+- if the partition is unformatted or FAT32, then it will automatically be formatted with F2FS later  
 - use Partition Wizard (Win) or GParted (Linux)
 
 ## Flash LX13 kernel
