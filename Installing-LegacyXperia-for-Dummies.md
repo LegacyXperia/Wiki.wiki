@@ -192,7 +192,7 @@ Note: You must install the kernel <i>every time</i> you install a new ROM versio
   1. Select **Choose .zip from /Storage/SDcard0**
   1. Select the ROM .zip ("cm-11-20140101-...zip")
 1. Repeat the last step to flash the GApps .zip  
-   Flashing GApps is optional; it is required for the Play store, which you probably want.
+   Flashing GApps is optional; it is required for the Play store, which you probably want. Note that the GApps package must match the LX release (you cannot flash a KitKat GApps on Lollipop, for example).
 1. Return to the main menu and **Reboot system now**
 
 
