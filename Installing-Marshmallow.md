@@ -12,6 +12,7 @@ If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two u
 
 ## Partition your SD card with exactly 1 partition
 ALL DATA WILL BE LOST. Backup anything you need.  
+Basically, you need a normal SD card; if you repartitioned for Lollipop, you must revert that.  
 - Format to F2FS or ext4 (F2FS is the new standard), or
 - if the partition is unformatted or FAT32, then it will automatically be formatted with F2FS later  
 - use Partition Wizard (Win) or GParted (Linux)
@@ -55,3 +56,5 @@ NOTE: install GAPPS _before_ you boot for the first time. (Only before the first
 
 ## Random Notes
 - In Recovery mode, initially any adb command other than sideload results in "unauthorized". Once you have booted and authorized the PC for adb access, Recovery can read the keys from /data.  
+- It has initially been quite slow for me, but it improved a lot after an hour or so
+- Speed is similar to Lollipop; except that Lollipop runs the CPU at 1.4GHz and Marshmallow at 1.0GHz. If you want more speed and less battery, use an app like 'No-frills CPU control' to run at 1.4GHz. Don't forget to check 'set at boot' or it will revert to 1.0 at next boot.
