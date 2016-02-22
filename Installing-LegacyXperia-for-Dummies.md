@@ -98,7 +98,7 @@ If you run into problems, you can try
 > Now you have low-level access to your phone, and you can also use the SDK to write Android apps. If you know Java, check the examples; it's quite easy to do a Hello World.  
 
 > INFO  
-> fastboot is a very low-level routine that lets you flash partition images to partitions. Fastboot is never overwritten by LX. As long as fastboot works, you can always recover from a broken installation.
+> fastboot is a very low-level routine that lets you flash partition images to partitions. Fastboot is never overwritten by LX. As long as fastboot works, you can always recover from a broken installation.  
 > adb (Android Debug Bridge) is like a shell that you run on your PC. It allows you to remotely access the Android file system, copy files, read the logs, and so on.
 
 ## Choose your weapon
