@@ -97,6 +97,9 @@ If you run into problems, you can try
 > During the Sony guide, you install the Android SDK. This gives you the adb and fastboot tools, and (hopefully) installs the required adb and fastboot drivers.  
 > Now you have low-level access to your phone, and you can also use the SDK to write Android apps. If you know Java, check the examples; it's quite easy to do a Hello World.
 
+> INFO
+> fastboot is a very low-level routine that lets you flash partition images to partitions. Fastboot is never overwritten by LX. As long as fastboot works, you can always recover from a broken installation.
+> adb (Android Debug Bridge) is like a shell that you run on your PC. It allows you to remotely access the Android file system, copy files, read the logs, and so on.
 
 ## Choose your weapon
 * unreleased: LX 13   based on CM 13   based on AOSP 6   (Marshmallow)
@@ -151,7 +154,7 @@ This step is only needed when you flash LegacyXperia for the first time, and you
 Follow these instructions [[How to Go Back to Stock|How to Go Back to Stock]] to install a stock ICS .587 image on your phone.
 
 ## Install the LX Kernel
-1. Copy the ROM .zip and the GApps .zip to the root directory of your SD card
+1. KitKat and Lollipop: Copy the ROM .zip and the GApps .zip to the root directory of your SD card
 1. Connect the phone in fastboot mode  
   1. Shut down the phone
   1. Press and hold the fastboot button (**Menu** or **Vol-Up**)
@@ -179,6 +182,8 @@ This will erase all data and settings.
 ## Install the LX ROM
 Note: You must install the kernel <i>every time</i> you install a new ROM version.  
 
+Marshmallow uses a different method to install the ROM. Skip this step and instead follow [[Installing Marshmallow|Installing Marshmallow]]
+
 1. Boot into the Recovery tool  
    Navigate the menus with **Vol-Up/Down** to choose, **Home** to confirm, **Back** to go back.  
    If the buttons don't work, try **Menu** and **Power**.
@@ -193,7 +198,9 @@ Note: You must install the kernel <i>every time</i> you install a new ROM versio
   1. Select the ROM .zip ("cm-11-20140101-...zip")
 1. Repeat the last step to flash the GApps .zip  
    Flashing GApps is optional; it is required for the Play store, which you probably want. Note that the GApps package must match the LX release (you cannot flash a KitKat GApps on Lollipop, for example).
-1. Return to the main menu and **Reboot system now**
+1. Return to the main menu and **Reboot system now**  
+
+NOTE: Do NOT reboot and install GApps afterwards, this causes problems with access rights.
 
 
 ## Basic Setup
