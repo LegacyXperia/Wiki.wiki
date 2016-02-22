@@ -38,7 +38,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - wipe cache
  - Flash ROM
  - optional: flash GAPPS 5.1.1  
-   I always boot once without GAPPS to see if the base ROM works well.  
+   You should flash this _before_ you boot into Android the first time.
    Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes.  
    On AOSP, this can triggers the 6 minute timeout, and can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
  - optional: flash SU (only needed for AOSP)
