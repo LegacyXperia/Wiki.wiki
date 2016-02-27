@@ -15,7 +15,13 @@ Basically, you need a normal SD card; if you repartitioned for Lollipop, you mus
 - use Partition Wizard (Win) or GParted (Linux)
 
 ## Flash LX13 kernel
-- usual procedure (boot.img in the ROM.zip, fastboot)
+- follow the usual procedure:
+
+1. make sure you extracted boot.img from the ROM.zip
+1. connect phone in fastboot mode
+1. ``fastboot flash boot boot.img``
+1. ``fastboot reboot``
+1. enter Recovery
 
 ## Wipe SD card
 All data on the SD card will be deleted.
@@ -46,8 +52,10 @@ NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a 
 
 NOTE: install GAPPS _before_ you boot for the first time. (Only before the first boot, installers get special privileges).
 
+NOTE: if you have installed LX13 before, and you enabled ADB debugging and verified your PC, you can also move the images to the phone using ADB, and flash the images from the Recovery. It's easier to just use sideload.
+
 ## Reboot
-- the first boot will take a while
+- the first boot will take a while; all apps are compiled.
  
 ## Enjoy
 - Instructions unclear, ca3%@//____
