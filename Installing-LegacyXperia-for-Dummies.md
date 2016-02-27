@@ -15,8 +15,6 @@ LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097
 LX 10.1: http://forum.xda-developers.com/showthread.php?t=2464859  
 LX AOSP 5.1.1: http://forum.xda-developers.com/xperia-arc/general/faq-2011-legacyxperiaaosp-discussion-t3053181  
 
-**NEVER ASK FOR HELP ON DEV THREADS**
-
 ## Before you Start: Check the Basics
 
 ### Can you install LegacyXperia (LX) on your phone?
@@ -53,7 +51,7 @@ Windows 8 can be used after disabling Driver Signature Enforcement (this is the 
 Windows 8.1 and Windows 10: Microsoft has released the new update for Sony Driver. Install this to remedy the problem
 http://support.microsoft.com/kb/2917929
 
-OSX doesn't work, but you can run another OS in a VM.
+OSX works with some effort, but you can simply run another OS in a VM.
 
 ### Do you WANT to install LX?
 If you value trouble-free reliability over everything else, better stay with stock Android.  
@@ -105,10 +103,10 @@ If you run into problems, you can try
 
 ## Choose your weapon
 * LX 13   based on CM 13   based on AOSP 6   (Marshmallow)
-* LX 12.1 based on CM 12.1 based on AOSP 5.1 (Lollipop)
 * LX 11.0 based on CM 11.0 based on AOSP 4.4 (KitKat)
 
 No longer maintained:
+* LX 12.1 based on CM 12.1 based on AOSP 5.1 (Lollipop)
 * LX 12   based on CM 12   based on AOSP 5.0 (Lollipop)
 * LX 10.2 based on CM 10.2 based on AOSP 4.3 (Jellybean)
 * LX 10.1 based on CM 10.1 based on AOSP 4.2 (Jellybean)
@@ -117,9 +115,9 @@ No longer maintained:
 You can check the "Working/Not Working" lists on the LX project page: http://legacyxperia.github.io
 
 
-LX 13 has big new features, and a lot of changes every day, so it is not as well tested as the others. I recommend LX13 if you want to experience shiny new Android. Google has not designed it to run on 512MB phones, so you have to live with occasional slowdowns. All apps and data are stored on the SD card, so you need a fast one to enjoy it.  
+LX 13 has big new features, and a lot of changes every day, so it is not as well tested as the others. I recommend LX13 if you want to experience shiny new Android. It performs well, but Google has not designed it to run on 512MB phones, so you have to live with occasional slowdowns. All apps and data are stored on the SD card, so you need a fast one to enjoy it.  
 LX 12 is stable, but it is made obsolete by LX 13 (which is more like LX 12 reloaded).  
-LX 11 is currently the fastest and most reliable version; Google designed it to run on 512MB phones. You must use link2sd or similar tools to move apps to the SD card. I recommend LX11 if you install LX on your only phone and want it to 'just run' after it settled down.  
+LX 11 is currently the fastest and most reliable version; Google designed it to run on 512MB phones. This is noticable especially when you switch between several apps. You must use link2sd or similar tools to move apps to the SD card. I recommend LX11 if you install LX on your only phone and want it to 'just run' after it settled down.  
 
 If you're not sure, I would start with 13.  
 
