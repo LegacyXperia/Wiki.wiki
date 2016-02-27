@@ -56,8 +56,6 @@ NOTE: install GAPPS _before_ you boot for the first time. (Only before the first
 ## Random Notes
 - In Recovery mode, initially any adb command other than sideload results in "unauthorized". Once you have booted and authorized the PC for adb access, Recovery can read the keys from /data.  
 - Speed is similar to Lollipop; except that Lollipop runs the CPU at 1.4GHz and Marshmallow at 1.0GHz. If you want more speed but less battery, use an app like 'No-frills CPU control' to run at 1.4GHz. Don't forget to check 'set at boot' or it will revert to 1.0 at next boot.
-- Bluetooth works, or it doesn't; this is a known problem. Try to edit /system/build.prop and add the line  
-  lpa.decode=false
-  (without this, playback to my headphones was playing/pausing constantly)
+- Bluetooth works, or it doesn't, or it does when it feels like it; this is a known problem.
 - The screen may be a bit dark; some prefer to disable Settings > Display & Lights > Adaptive brightness
 
