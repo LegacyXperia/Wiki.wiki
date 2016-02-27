@@ -1,5 +1,3 @@
-_Marshmallow / LX13 has not been released yet_  
-
 _Raw version, this is work in progress_  
 If anything is unclear, check if the LX12.1 (Lollipop) installation guide provides more detail.  
 If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two until it has been tested by experienced users.  
