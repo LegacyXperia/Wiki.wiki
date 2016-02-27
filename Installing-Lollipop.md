@@ -1,6 +1,9 @@
 How to install LX 12.1 (based on CM).
 It also works for AOSP 5.1.1 which is no longer maintained.  
 
+> Marshmallow / LX 13 has been released. This is kind of like Lollipop reloaded, so it does not really make sense to install Lollipop anymore.  
+> For good performance with 512MB RAM, KitKat / LX 11 is still the best.
+
 This guide assumes you are familiar with flashing ROMs.
 If you are new to this, also read the basics here: [Installing LegacyXperia for Dummies](Installing LegacyXperia for Dummies)
 
@@ -39,8 +42,6 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
  - Flash ROM
  - optional: flash GAPPS 5.1.1  
    You should flash this _before_ you boot into Android the first time.  
-   Note: GMSCore.apk (currently app 10/12) is very big, and ART compilation takes ±7 minutes.  
-   On AOSP, this can triggers the 6 minute timeout, and can cause a loop that kills performance. The current workaround is to disable the timeout ("--no-watchdog").
  - optional: flash SU (only needed for AOSP)
  - Reboot
 
