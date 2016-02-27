@@ -6,15 +6,14 @@ If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two u
 
 ## Download 
 - LX13 ROM
-- (System formatting tool - will be obsolete with the next build -> advanced menu)
-- Mardon's LX13 GAPPS:  
+- Mardon's LX13 GAPPS, Mini version, make sure you choose for the right screen (HDPI / hi-res screen vs. MDPI / low-res screen):  
   http://forum.xda-developers.com/android/apps-games/hdpi-google-apps-6-0-1-upd-20160121-t3307611
 
 ## Partition your SD card with exactly 1 partition
 ALL DATA WILL BE LOST. Backup anything you need.  
 Basically, you need a normal SD card; if you repartitioned for Lollipop, you must revert that.  
-- Format to F2FS or ext4 (F2FS is the new standard), or
-- if the partition is unformatted or FAT32, then it will automatically be formatted with F2FS later  
+- format to F2FS; or keep unformatted or FAT32 (then it will be formatted to F2FS later), or
+- format to ext4 (this is no longer standard)
 - use Partition Wizard (Win) or GParted (Linux)
 
 ## Flash LX13 kernel
@@ -22,25 +21,27 @@ Basically, you need a normal SD card; if you repartitioned for Lollipop, you mus
 
 ## Wipe SD card
 All data on the SD card will be deleted.
+Wiping is needed only the first time you install LX13, or when you have problems.
 
 1. Boot to Recovery
-1. Wipe data / Factory reset
-1. Wipe media  
+1. factory reset > full factory reset
+1. Wipe cache
+1. advanced > wipe system partition
 
 NOTE: this will format the card to F2FS if necessary, and create /data and /data/media on it.  
-/data/media is used to emulate an SD card (Android acts like its content is on a separate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader(?)
+/data/media is used to emulate an SD card (Android acts like its content is on a separate SD card, where photos are stored for example). You cannot access /data/media via the plain file system with a card reader.
 
 ## Flash the images using sideload  
 NOTE: You _must_ have the latest ADB version 1.0.32. Check with 'adb version'.  
 With an older version you will get "protocol fault (no status)"  
 
-1. reboot again to recovery
+1. reboot again to recovery (Note: the "reboot recovery" option does not work. Do a normal reboot and press the recovery key instead)
 1. connect USB to PC
 1. Select Apply update > Apply from ADB
-1. (---will be obsolete in next build) On the PC, sideload the system formatting tool:  
-    adb sideload System-Formatting-tool_signed.zip
-1. Sideload LX13 rom (takes 10 minutes)
-1. Sideload GAPPS (optional)
+1. Sideload LX13 rom (takes 10 minutes). Example:   
+   adb sideload cm-13.0-20160224-UNOFFICIAL-LegacyXperia-urushi.zip
+1. again, Select Apply update > Apply from ADB
+1. Sideload GAPPS (this is optional, but you most likely want it)
 1. Sideload anything else you want (keyboard etc.)
 
 NOTE: cm13 includes toybox instead of busybox (a tool to execute scripts). As a result, assume that images for older cm versions will not work.
