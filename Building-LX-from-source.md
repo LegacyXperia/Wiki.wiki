@@ -176,13 +176,17 @@ If the build finishes successfully, you will find the boot image here:
 
 ## 4. Building CyanogenMod 12
 
-< comming soon >
+< coming soon >
 
-## 5. Building AOSP 5.x
+## 5. Building CyanogenMod 13
 
-< comming soon >
+< coming soon >
 
-## 6. Help \& Troubleshooting
+## 6. Building AOSP 5.x
+
+< coming soon >
+
+## 7. Help \& Troubleshooting
 
 ### Cherry-Pick failed
 
