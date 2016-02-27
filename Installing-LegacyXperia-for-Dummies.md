@@ -7,6 +7,7 @@ You need basic skills with Windows or Linux.
 
 **IF YOU HAVE QUESTIONS**  
 Go to the right **Q&A thread**:  
+LX 13.0: http://forum.xda-developers.com/xperia-arc/development/dev-2011-unofficial-cyanogenmod-13-0-t3323975
 LX 12.1: http://forum.xda-developers.com/xperia-mini/help/faq-2011-legacyxperia-discussion-t3053947  
 LX 11.0: http://forum.xda-developers.com/showthread.php?t=2543426  
 LX 10.2: http://forum.xda-developers.com/showthread.php?t=2466097  
