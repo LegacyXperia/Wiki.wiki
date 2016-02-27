@@ -3,7 +3,7 @@
 1. [[ Prepare the Build Environment|Building-LX-from-source#2-prepare-the-build-environment]]
 1. [[ Building CyanogenMod 11|Building-LX-from-source#3-building-cyanogenmod-11]]
 1. [[Building CyanogenMod 12.x|Building-LX-from-source#4-building-cyanogenmod-12]]
-1. [[Building CyanogenMod 13.x|Building-LX-from-source#4-building-cyanogenmod-13]]
+1. [[Building CyanogenMod 13.x|Building-LX-from-source#5-building-cyanogenmod-13]]
 1. [[Building AOSP 5.x|Building-LX-from-source#5-building-aosp-5x]]
 1. [[Help & Troubleshooting|Building-LX-from-source#6-help--troubleshooting]]
 
