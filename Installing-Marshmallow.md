@@ -42,7 +42,7 @@ With an older version you will get "protocol fault (no status)"
 1. connect USB to PC
 1. Select Apply update > Apply from ADB
 1. Sideload LX13 rom (takes 10 minutes). Example:   
-   adb sideload cm-13.0-20160224-UNOFFICIAL-LegacyXperia-urushi.zip
+   ``adb sideload cm-13.0-20160224-UNOFFICIAL-LegacyXperia-urushi.zip``
 1. again, Select Apply update > Apply from ADB
 1. Sideload GAPPS (this is optional, but you most likely want it)
 1. Sideload anything else you want (keyboard etc.)
