@@ -1,5 +1,4 @@
-_Raw version, this is work in progress_  
-If anything is unclear, check if the LX12.1 (Lollipop) installation guide provides more detail.  
+If anything is unclear, check if [[Installing LegacyXperia for Dummies|Installing LegacyXperia for Dummies]]   provides more detail.  
 If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two until it has been tested by experienced users.  
 
 ## Download 
@@ -67,4 +66,4 @@ NOTE: if you have installed LX13 before, and you enabled ADB debugging and verif
   Note that the CPU is designed for 1.4GHz; SonyEricsson chose to underclock to 1.0 to conserve battery.
 - Bluetooth works, or it doesn't, or it does when it feels like it; this is a known problem.
 - The screen may be a bit dark; some prefer to disable Settings > Display & Lights > Adaptive brightness
-
+- Keyboard swiping ('Gesture Typing') does not work (maybe because of missing dictionary files). Easy workaround is to install Google Keyboard from the Play store.
