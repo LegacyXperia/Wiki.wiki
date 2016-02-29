@@ -13,10 +13,10 @@ Basically, you need a normal SD card; if you repartitioned for Lollipop, you mus
 You MUST have exactly 1 partition on the card. The recovery cannot change the partition layout.  
 The partition type must be "primary" and "not active".
 
-Once you have that:  
-- format to F2FS; or keep unformatted or FAT32 (then it will be formatted to F2FS later), or
-- format to ext4 (this is no longer standard)
-- use Partition Wizard (Win) or GParted (Linux)
+Once you have the 1 partition:  
+- format to F2FS; or keep unformatted (then it will be formatted to F2FS later; the same should work with FAT32, but not all fat variants like vfat/exfat have been tested)
+- alternative: format to ext4 (this is no longer standard and not recommended, but it _may_ be faster for some cards)
+- use Partition Wizard (Win) or GParted (Linux). Note that sometimes Partition Wizard creates a small empty 2nd partition - this could cause problems.
 
 ## Flash LX13 kernel
 - follow the usual procedure:
