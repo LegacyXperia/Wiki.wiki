@@ -8,7 +8,9 @@ If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two u
 
 ## Partition your SD card with exactly 1 partition
 ALL DATA WILL BE LOST. Backup anything you need.  
-Basically, you need a normal SD card; if you repartitioned for Lollipop, you must revert that.  
+Basically, you need a normal SD card; if you repartitioned for Lollipop, you must revert that.
+
+You MUST have exactly 1 partition on the card. The recovery cannot change the partition layout. Once you have that:  
 - format to F2FS; or keep unformatted or FAT32 (then it will be formatted to F2FS later), or
 - format to ext4 (this is no longer standard)
 - use Partition Wizard (Win) or GParted (Linux)
