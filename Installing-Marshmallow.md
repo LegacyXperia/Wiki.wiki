@@ -10,13 +10,17 @@ If everything is unclear, don't install LX13 (Marshmallow). Wait a week or two u
 ALL DATA WILL BE LOST. Backup anything you need.  
 Basically, you need a normal SD card; if you repartitioned for Lollipop, you must revert that.
 
-You MUST have exactly 1 partition on the card. The recovery cannot change the partition layout.  
-The partition type must be "primary" and "not active".
+- You MUST have exactly 1 partition on the card. The recovery cannot change the partition layout.
+- The partition type must be "primary" and "not active".
+- speed matters, this will hold the /data partition. UHS-1 / Class 10 strongly recommended.
+   Note that Class10 cards can still differ a lot; the orange Samsung EVO cards seem to be good for this use case.  
+   See [[Tuning SD Card Speed|Tuning SD Card Speed]]
+- on Windows, use MiniTool partition wizard and an SD card reader (easy). On Linux, use gparted, or see [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]] (not easy)  
+  Note that sometimes Partition Wizard creates a small empty 2nd partition - this could cause problems.
 
 Once you have the 1 partition:  
 - format to F2FS; or keep unformatted (then it will be formatted to F2FS later; the same should work with FAT32, but not all fat variants like vfat/exfat have been tested)
 - alternative: format to ext4 (this is no longer standard and not recommended, but it _may_ be faster for some cards)
-- use Partition Wizard (Win) or GParted (Linux). Note that sometimes Partition Wizard creates a small empty 2nd partition - this could cause problems.
 
 ## Flash LX13 kernel
 - follow the usual procedure:
