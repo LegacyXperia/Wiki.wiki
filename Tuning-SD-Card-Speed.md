@@ -10,12 +10,14 @@ Some benchmark results:
     Sandisk Ultra 32GB UHC-1 random 4k read,  fat32: 3746KB/s
     Sandisk Ultra 32GB UHC-1 random 4k read,  ext4 : 2594KB/s
     Sandisk Ultra 32GB UHC-1 random 4k write, fat32: 2095KB/s
-    Sandisk Ultra 32GB UHC-1 random 4k write,  ext4 :  220KB/s
+    Sandisk Ultra 32GB UHC-1 random 4k write, ext4 :  220KB/s
 
     Samsung Evo+  32GB UHC-1 random 4k read,  fat32: 7450KB/s
     Samsung Evo+  32GB UHC-1 random 4k read,  ext4 : 7400KB/s
+    Samsung Evo+  32GB UHC-1 random 4k read,  f2fs : 4900KB/s
     Samsung Evo+  32GB UHC-1 random 4k write, fat32: 4300KB/s
-    Samsung Evo+  32GB UHC-1 random 4k write,  ext4 : 1000KB/s
+    Samsung Evo+  32GB UHC-1 random 4k write, ext4 : 1000KB/s
+    Samsung Evo+  32GB UHC-1 random 4k write, f2fs :  820KB/s
 
 
 In general, random write is slower on ext4 than on fat32 due to journaling and meta data.
