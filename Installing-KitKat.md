@@ -11,6 +11,8 @@ or here http://forum.android.com.pl/f308/oprogramowanie-dla-sony-ericsson-xperia
 
 If you are sure you never changed partitions since you were running stock ICS, you may skip this step.
 
+Note: Downgrading from CM12.x or CM13.0 from LegacyXperia is possible without reflashing stock: execute `flashboot erase system` and `flashboot erase userdata` just after flashing the kernel and later on in recovery wipe system, data and cache as described below.
+
 ### Installation
 1. backup (Titanium or Helium; not NANDroid/CWM or anything that stores entire partiton images)
 1. get ROM and matching lite GApps here: http://legacyxperia.github.io
