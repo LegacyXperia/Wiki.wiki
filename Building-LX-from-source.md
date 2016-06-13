@@ -55,7 +55,7 @@ sudo apt-get install lzop
 
 The ``sudo`` upfront means that you are going to be running the command as "superuser" or admin.
 
-**NOTE:** If the _Java 1.7 packages_ ``openjdk-7-jdk``and ``openjdk-7-jre`` fail to download you will have to grab them from another software repository. This issue is quite common and you will find many posts about how to solve this on the internet. Just make sure you install OpenJDK 7 and not Sun Java 7.
+**NOTE:** If the _Java 1.7 packages_ ``openjdk-7-jdk``and ``openjdk-7-jre`` fail to download you will have to grab them from another software repository. This issue is quite common and you will find many posts about how to solve this on the internet. Just make sure you install OpenJDK 7 and not Sun Java 7. Tutorial on how to install openjdk on Ubuntu 16.04 included below.
 
 **NOTE 2:** OpenJDK 7 is not officially supported when building CM11 but compiles it just fine. Officially OpenJDK 6 is needed for CyanogenMod 11. Consider installing it instead, if you plan to build CyanogenMod 11 only. It is also possible to have multiple Java versions installed and switch between them.
 
