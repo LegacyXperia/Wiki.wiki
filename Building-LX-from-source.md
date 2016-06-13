@@ -214,17 +214,13 @@ Check the path displayed in the ``Project path`` line (line 3) and delete that f
 and
 ### Package openjdk-7-jdk has no installation candidate
 To fix this you need to:
+```
 1. Open your sources.list which is located in 
-```
 /etc/apt/sources.list
-```
-2. Add the following string to the end of file
-```
+2. Add the following strings to the end of file
 deb http://ppa.launchpad.net/openjdk-r/ppa/ubuntu xenial main
 deb-src http://ppa.launchpad.net/openjdk-r/ppa/ubuntu xenial main
-```
 3. Save it. Now go to your terminal and type
-```
 sudo apt-get update
 sudo apt-get install openjdk-7-jre openjdk-7-jdk -y
 ```
