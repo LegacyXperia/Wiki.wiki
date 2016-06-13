@@ -209,3 +209,22 @@ If you get a error like the following one while syncing
 14 fatal: cherry-pick failed
 ```
 Check the path displayed in the ``Project path`` line (line 3) and delete that folder. In this case we want to delete the ``/android/system/frameworks/av`` folder.
+
+### Package openjdk-7-jre has no installation candidate
+and
+### Package openjdk-7-jdk has no installation candidate
+To fix this you need to:
+1. Open your sources.list which is located in 
+```
+/etc/apt/sources.list
+```
+2. Add the following string to the end of file
+```
+deb http://ppa.launchpad.net/openjdk-r/ppa/ubuntu xenial main
+deb-src http://ppa.launchpad.net/openjdk-r/ppa/ubuntu xenial main
+```
+3. Save it. Now go to your terminal and type
+```
+sudo apt-get update
+sudo apt-get install openjdk-7-jre openjdk-7-jdk -y
+```
