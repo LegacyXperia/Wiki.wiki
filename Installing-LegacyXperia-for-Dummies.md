@@ -71,7 +71,7 @@ This is very rare (I have never heard of such a case with LegacyXperia, I don't 
 This is a summary of what you will do below:  
 
 1. Unlock the bootloader  
-   (this gives you more boot options than "load Android", for example, boot to fastboot mode or recovery. This is like the Windows F8 boot menu)
+   (this gives you more boot options than "load Android", for example, boot to fastboot mode or recovery. This is like the PC F8 boot menu)
 2. Install the Android SDK on your PC  
    (this gives you the required drivers and tools to talk to your phone via USB, on a low level)
 3. Install an LX kernel  
@@ -91,7 +91,7 @@ If you run into problems, you can try
 
 ## Unlock the Bootloader, Install SDK
 - remember the "fastboot button": if you have a physical **Menu** button, that is the fastboot button; otherwise it is **Volume-Up**.
-- follow the Sony unlock guide:  http://unlockbootloader.sonymobile.com/unlocking-boot-loader
+- follow the Sony unlock guide: http://developer.sonymobile.com/unlockbootloader/unlock-yourboot-loader/
 
 > INFO  
 > During the Sony guide, you install the Android SDK. This gives you the adb and fastboot tools, and (hopefully) installs the required adb and fastboot drivers.  
