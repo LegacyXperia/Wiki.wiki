@@ -12,7 +12,7 @@ If you are new to this, also read the basics here: [Installing LegacyXperia for 
    Note that Class10 cards can still differ a lot; the orange Samsung EVO cards seem to be good for this use case.  
    See [[Tuning SD Card Speed|Tuning SD Card Speed]]
  - on Windows, use MiniTool partition wizard and an SD card reader (easy). On Linux, use gparted, or see [[Partitioning the SD Card using ADB|Partitioning the SD Card using ADB]] (not easy)
- - partition 1: FAT32 (must be bigger than the ROM.zip (+optional GAPPs.zip), 500 MB should be sufficient)
+ - partition 1: FAT32 (must be bigger than the ROM.zip (+optional GAPPs.zip))
  - partition 2: ext4 (at least 4GB recommended, this will hold all apps and data)
  - both partitions must be primary, and not active
  - you will not need tools like link2sd, int2ext. This ROM automatically mounts partition 2 as /data.
