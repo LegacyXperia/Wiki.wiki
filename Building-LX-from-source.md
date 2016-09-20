@@ -48,6 +48,15 @@ openjdk-7-jre phablet-tools pngcrush schedtool squashfs-tools xsltproc zip
 zlib1g-dev g++-multilib gcc-multilib lib32ncurses5-dev lib32readline-gplv2-dev 
 lib32z1-dev
 ```
+For Ubuntu 15.10 (wily) and newer, substitute:
+
+    lib32readline-gplv2-dev → lib32readline6-dev
+
+For Ubuntu 16.04 (xenial) and newer, substitute (additionally see java notes below):
+
+    libwxgtk2.8-dev → libwxgtk3.0-dev
+    openjdk-7-jdk → openjdk-8-jdk
+```
 An example to install a package would look like this:
 ```
 sudo apt-get install lzop
