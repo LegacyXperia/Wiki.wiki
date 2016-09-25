@@ -123,7 +123,7 @@ If you're not sure, I would start with 13.
 
 > INFO  
 > AOSP is the official Google Android ("Android Open Source Project") that runs on Nexus phones.  
-> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and bugs, and supports more phones.  
+> CM (www.CyanogenMod.org) builds on top of AOSP, adds features and bugfixes, and supports more phones.  
 > LX builds on top of CM, to support the 2011 Xperias (official CM support for our phones ends with v4.1).  
 
 
