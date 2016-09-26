@@ -56,7 +56,7 @@ For Ubuntu 16.04 (xenial) and newer, substitute (additionally see java notes bel
 
     libwxgtk2.8-dev → libwxgtk3.0-dev
     openjdk-7-jdk → openjdk-8-jdk
-```
+
 An example to install a package would look like this:
 ```
 sudo apt-get install lzop
