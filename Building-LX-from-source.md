@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [[ Introduction|Building-LX-from-source#1-introduction]]
 1. [[ Prepare the Build Environment|Building-LX-from-source#2-prepare-the-build-environment]]
-1. [[ Building CyanogenMod 11|Building-LX-from-source#3-building-cyanogenmod-11]]
+1. [[ Building LineageOS 11|Building-LX-from-source#3-building-lineageos-11]]
 1. [[Building CyanogenMod 12.x|Building-LX-from-source#4-building-cyanogenmod-12]]
 1. [[Building CyanogenMod 13.x|Building-LX-from-source#5-building-cyanogenmod-13]]
 1. [[Building AOSP 5.x|Building-LX-from-source#5-building-aosp-5x]]
@@ -10,7 +10,7 @@
 
 ## 1. Introduction
 
-The following guide is a compilation of the necessary steps needed to set up the build environment and compile CyanogenMod 11/12, AOSP 5.x for the Sony Ericsson Xperia 2011 Smartphone line. The first part of this guide will cover the needed steps to configure the build environment to compile CyanogenMod and/or AOSP. In a subsequent part the specific steps to compile either CyanogenMod 11, 12.x and/or AOSP 5.x will be covered.
+The following guide is a compilation of the necessary steps needed to set up the build environment and compile CyanogenMod/LineageOS 11/12, AOSP 5.x for the Sony Ericsson Xperia 2011 Smartphone line. The first part of this guide will cover the needed steps to configure the build environment to compile CyanogenMod/LineageOS and/or AOSP. In a subsequent part the specific steps to compile either CyanogenMod/LineageOS 11, 12.x and/or AOSP 5.x will be covered.
 
 > The following posts/guides were used:
 - Mike's CM11 XDA thread: [\{All 2011\}\[GUIDE\]\[DEV\] How to build CyanogenMod 11.0 ](http://forum.xda-developers.com/showthread.php?t=2543328)
@@ -34,11 +34,11 @@ _You will be building the ROM using Linux. You can either install a Linux distri
 
 ## 2. Prepare the Build Environment
 
-The following has to be done only once. If you already installed the build packages you are set to compile the Android/CyanogenMod version of your liking.
+The following has to be done only once. If you already installed the build packages you are set to compile the Android/CyanogenMod/LineageOS version of your liking.
 
 ### Install the Build Packages
 
-Several "build packages" are needed to build CyanogenMod. You can install these using the package manager of your choice. A fast and common way to do this is by using the Linux Terminal and typing the ``apt-get install`` command.
+Several "build packages" are needed to build CyanogenMod/LineageOS. You can install these using the package manager of your choice. A fast and common way to do this is by using the Linux Terminal and typing the ``apt-get install`` command.
 
 The following packages are needed:
 ```
@@ -66,7 +66,7 @@ The ``sudo`` upfront means that you are going to be running the command as "supe
 
 **NOTE:** If the _Java 1.7 packages_ ``openjdk-7-jdk``and ``openjdk-7-jre`` fail to download you will have to grab them from another software repository. This issue is quite common and you will find many posts about how to solve this on the internet. Just make sure you install OpenJDK 7 and not Sun Java 7. Tutorial on how to install openjdk on Ubuntu 16.04 included below.
 
-**NOTE 2:** OpenJDK 7 is not officially supported when building CM11 but compiles it just fine. Officially OpenJDK 6 is needed for CyanogenMod 11. Consider installing it instead, if you plan to build CyanogenMod 11 only. It is also possible to have multiple Java versions installed and switch between them.
+**NOTE 2:** OpenJDK 7 is not officially supported when building CM11 but compiles it just fine. Officially OpenJDK 6 is needed for CyanogenMod/LineageOS 11. Consider installing it instead, if you plan to build CyanogenMod/LineageOS 11 only. It is also possible to have multiple Java versions installed and switch between them.
 
 ### Create the directories
 You will need to set up some directories in your build environment.
@@ -78,18 +78,18 @@ mkdir -p ~/bin
 mkdir -p ~/android/system
 ```
 
-**NOTE:** If you plan to build different versions of CyanogenMod/AOSP I'd suggest to make different folders for each, i.e ``~/android/cm-11/`` and ``~/android/aosp-lp/`` respectively. Remember to adjust the commands in this guide accordingly to reflect your folder configuration.
+**NOTE:** If you plan to build different versions of CyanogenMod/LineageOS/AOSP I'd suggest to make different folders for each, i.e ``~/android/cm-11/`` and ``~/android/aosp-lp/`` respectively. Remember to adjust the commands in this guide accordingly to reflect your folder configuration.
 
-## 3. Building CyanogenMod 11
+## 3. Building LineageOS 11
 
-The following steps describe the needed steps to compile CyanogenMod 11 from source. You only need to do these steps the first time you build. If have already downloaded the sources and set up your environment continue [[here|Building-LX-from-source#the-next-times-you-want-to-build-you-only-need-to-do-the-following]].
+The following steps describe the needed steps to compile LineageOS 11 from source. You only need to do these steps the first time you build. If have already downloaded the sources and set up your environment continue [[here|Building-LX-from-source#the-next-times-you-want-to-build-you-only-need-to-do-the-following]].
 
-### Initialize the CyanogenMod source repository
+### Initialize the LineageOS source repository
 
 Enter the following to initialize the repository:
 ```
 cd ~/android/system/
-repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0
+repo init -u git://github.com/LineageOS/android.git -b cm-11.0
 ```
 ### Get the required local manifest
 
@@ -105,7 +105,7 @@ _Setup the build environment_
 ```
 . build/envsetup.sh
 ```
-_Download some commits from CyanogenMod gerrit which are not accepted yet_
+_Download some commits from LineageOS gerrit which are not accepted yet_
 ```
 ln -s vendor/extra/updates.sh updates.sh
 ./updates.sh
@@ -146,7 +146,7 @@ _Setup the environment_
 ```
 . build/envsetup.sh
 ```
-_Download some commits from CyanogenMod gerrit which are not accepted yet_
+_Download some commits from LineageOS gerrit which are not accepted yet_
 ```
 ./updates.sh
 ```
@@ -169,7 +169,7 @@ _Setup the environment_
 ```
 . build/envsetup.sh
 ```
-_Download some commits from CyanogenMod gerrit which are not accepted yet_
+_Download some commits from LineageOS gerrit which are not accepted yet_
 ```
 ./updates.sh
 ```
